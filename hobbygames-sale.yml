@@ -7241,7 +7241,7 @@
         <custom_label_0>30385/62801/62850/62911/42892/42890/62744/28588/28764/28773/28775/28778/28763</custom_label_0>
         <custom_label_1>3</custom_label_1>
         <custom_label_2>Настольная игра</custom_label_2>
-      <custom_label_3>Effektivnye tovary</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="137416" available="true">
         <name>Настольная игра Побег из Нью-Йорка</name>
         <model>Побег из Нью-Йорка</model>
