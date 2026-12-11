@@ -3,20 +3,20 @@ offer_id,custom_label_3,custom_label_4
 100018,base,Age of Sigmar
 100020,base,Age of Sigmar
 100021,base,Age of Sigmar
-100022,base,Age of Sigmar
+100022,base,exclude
 100023,base,Age of Sigmar
-100024,base,Age of Sigmar
+100024,base,exclude
 100025,base,Age of Sigmar
 100026,base,base
 100030,base,base
 100032,base,Warhammer 40000
-100034,base,base
+100034,base,Warhammer Underworlds
 100039,base,Warhammer 40000
-100040,Ticket To Ride,base
+100040,Ticket To Ride,Ticket To Ride
 100041,base,base
 100042,base,base
-100045,base,base
-100046,base,base
+100045,base,Pathfinder
+100046,base,Pathfinder
 100047,base,base
 100048,base,base
 100049,base,base
@@ -85,8 +85,8 @@ offer_id,custom_label_3,custom_label_4
 100580,base,base
 100618,base,base
 100624,base,Age of Sigmar
-100625,base,Age of Sigmar
-100626,base,Age of Sigmar
+100625,base,exclude
+100626,base,exclude
 100628,base,Age of Sigmar
 100631,base,base
 100632,base,base
@@ -104,7 +104,7 @@ offer_id,custom_label_3,custom_label_4
 100684,Funko POP,Funko POP
 100685,base,base
 100686,base,base
-100689,base,base
+100689,base,Kosmicheskiy kontakt
 100703,base,base
 100705,base,base
 100710,base,base
@@ -112,16 +112,16 @@ offer_id,custom_label_3,custom_label_4
 100722,base,base
 100725,base,base
 100726,base,base
-100727,base,Warhammer 40000
-100730,base,Warhammer 40000
+100727,Warhammer 40000,Warhammer 40000
+100730,Warhammer 40000,Warhammer 40000
 100731,base,Warhammer 40000
-100732,base,exclude
+100732,Warhammer 40000,exclude
 100733,base,Warhammer 40000
 100734,base,base
 100735,base,base
 100756,base,base
 101009,Funko POP,Funko POP
-101010,Manchkin,base
+101010,Manchkin,exclude
 101026,base,base
 101027,base,base
 101028,base,base
@@ -147,10 +147,10 @@ offer_id,custom_label_3,custom_label_4
 101156,base,base
 101309,base,base
 101316,base,base
-101348,Funko POP,Funko POP
+101348,Funko POP,exclude
 101368,base,base
 101373,Funko POP,Funko POP
-101375,Funko POP,Funko POP
+101375,Funko POP,exclude
 101407,base,base
 101408,base,base
 101410,base,base
@@ -174,8 +174,8 @@ offer_id,custom_label_3,custom_label_4
 101432,base,base
 101433,base,base
 101434,base,base
-101442,Ticket To Ride,base
-101443,base,base
+101442,Ticket To Ride,Ticket To Ride
+101443,base,Sumerki Imperii
 101462,base,base
 101473,base,base
 101491,base,base
@@ -203,7 +203,7 @@ offer_id,custom_label_3,custom_label_4
 101596,base,base
 101609,base,base
 101615,Uzhas Arkhema,Uzhas Arkhema
-101653,base,base
+101653,base,Blood Bowl
 101656,base,base
 101660,base,base
 101661,base,base
@@ -211,8 +211,8 @@ offer_id,custom_label_3,custom_label_4
 101663,base,base
 101665,base,Berserk Geroi
 101666,base,Berserk Geroi
-101667,base,Berserk Geroi
-101668,base,Berserk Geroi
+101667,Berserk Geroi,Berserk Geroi
+101668,Berserk Geroi,Berserk Geroi
 101669,base,Berserk Geroi
 101670,base,base
 101671,base,base
@@ -221,7 +221,7 @@ offer_id,custom_label_3,custom_label_4
 101692,base,base
 101695,base,base
 101696,base,base
-101708,base,base
+101708,base,Warhammer Underworlds
 101709,base,base
 101710,base,exclude
 101715,base,base
@@ -238,20 +238,20 @@ offer_id,custom_label_3,custom_label_4
 101736,base,base
 101742,base,base
 101760,base,Warhammer 40000
-101769,base,Age of Sigmar
+101769,base,exclude
 101773,base,base
 101780,base,base
 101782,base,base
 101785,base,base
 101787,base,base
-101792,Zombi v dome,base
+101792,Zombi v dome,Zombi v dome
 101795,Zombi v dome,base
 101799,base,base
 101811,base,base
 101814,base,base
-101817,base,base
-101818,base,base
-101819,base,base
+101817,base,Pathfinder
+101818,base,Pathfinder
+101819,base,Pathfinder
 101824,Funko POP,Funko POP
 101827,base,base
 101829,Funko POP,Funko POP
@@ -273,22 +273,22 @@ offer_id,custom_label_3,custom_label_4
 101875,base,Warhammer 40000
 101876,base,base
 101877,base,exclude
-101878,base,Warhammer 40000
+101878,base,exclude
 101880,base,base
-101881,base,base
+101881,base,Middle earth LotR
 101883,base,Warhammer 40000
 101884,base,exclude
 101890,base,base
 101892,base,base
 101895,base,Age of Sigmar
-101896,base,Age of Sigmar
+101896,base,exclude
 101909,base,Warhammer 40000
 101910,base,Age of Sigmar
 101913,base,base
 101914,base,base
-101917,base,Age of Sigmar
-101945,base,base
-101947,base,base
+101917,base,exclude
+101945,exclude,base
+101947,base,Vremya kofe
 101948,base,Ost-Indskaya kompaniya
 101951,base,base
 101955,base,base
@@ -412,34 +412,34 @@ offer_id,custom_label_3,custom_label_4
 102442,base,base
 102446,base,base
 102452,base,base
-102453,base,Drevnee znanie
+102453,base,exclude
 102458,base,base
 102460,base,base
 102462,base,base
 102465,base,base
 102475,base,base
 102521,base,base
-102534,base,base
+102534,base,Vzryvnye kotyata
 102539,base,base
 102540,base,base
 102544,base,base
 102557,base,Age of Sigmar
 102558,base,Age of Sigmar
 102559,base,Age of Sigmar
-102560,base,Age of Sigmar
+102560,base,exclude
 102561,base,Warhammer 40000
 102562,base,Age of Sigmar
-102564,base,Warhammer 40000
-102565,base,Warhammer 40000
+102564,Warhammer 40000,Warhammer 40000
+102565,Warhammer 40000,Warhammer 40000
 102566,base,Warhammer 40000
 102567,base,Warhammer 40000
 102568,base,Warhammer 40000
 102569,base,Warhammer 40000
 102570,base,Warhammer 40000
 102571,base,Warhammer 40000
-102572,base,base
+102572,base,Blood Bowl
 102574,Uzhas Arkhema,Uzhas Arkhema
-102576,base,base
+102576,Berserk klassicheskiy,Berserk klassicheskiy
 102578,base,base
 102637,base,base
 102687,base,base
@@ -454,7 +454,7 @@ offer_id,custom_label_3,custom_label_4
 102713,base,Infinity CB
 102718,base,Infinity CB
 102719,base,Infinity CB
-102727,Dungeons and Dragons,base
+102727,Dungeons and Dragons,exclude
 102738,base,base
 102741,base,base
 102743,base,base
@@ -623,7 +623,7 @@ offer_id,custom_label_3,custom_label_4
 103192,base,base
 103193,base,Infinity CB
 103194,base,Infinity CB
-103195,Ticket To Ride,base
+103195,Ticket To Ride,Ticket To Ride
 103199,base,base
 103201,base,base
 103202,base,Infinity CB
@@ -743,8 +743,8 @@ offer_id,custom_label_3,custom_label_4
 103600,base,base
 103621,base,base
 103625,base,base
-103649,base,base
-103654,base,base
+103649,base,Effektivnye tovary
+103654,exclude,base
 103657,base,base
 103658,base,base
 103659,base,base
@@ -759,14 +759,14 @@ offer_id,custom_label_3,custom_label_4
 103676,base,base
 103677,base,base
 103679,base,base
-103680,base,Bushido
+103680,base,exclude
 103681,base,Bushido
-103686,base,Bushido
+103686,base,exclude
 103687,base,Bushido
 103688,base,Bushido
 103689,base,Bushido
 103690,base,Bushido
-103691,base,Bushido
+103691,base,exclude
 103692,base,Bushido
 103694,base,Bushido
 103695,base,Bushido
@@ -777,10 +777,10 @@ offer_id,custom_label_3,custom_label_4
 103704,base,Bushido
 103705,base,Bushido
 103706,base,Bushido
-103707,base,Bushido
+103707,base,exclude
 103708,base,Bushido
-103709,base,Bushido
-103710,base,base
+103709,base,exclude
+103710,base,Sumerki Imperii
 103711,base,Bushido
 103712,base,Bushido
 103713,base,Bushido
@@ -798,16 +798,16 @@ offer_id,custom_label_3,custom_label_4
 103729,base,Bushido
 103731,base,Bushido
 103732,base,Bushido
-103733,base,Bushido
+103733,base,exclude
 103734,base,Bushido
 103735,base,Bushido
 103736,base,Bushido
 103737,base,Bushido
 103738,base,Bushido
 103739,base,Bushido
-103740,base,Bushido
-103741,base,Bushido
-103742,base,Bushido
+103740,base,exclude
+103741,base,exclude
+103742,base,exclude
 103743,base,Bushido
 103747,Funko POP,Funko POP
 103748,Funko POP,Funko POP
@@ -826,22 +826,22 @@ offer_id,custom_label_3,custom_label_4
 103797,base,base
 103799,base,base
 103800,base,base
-103803,base,Warhammer 40000
+103803,Warhammer 40000,Warhammer 40000
 103807,Funko POP,Funko POP
 103811,Funko POP,Funko POP
 103852,base,Bushido
 103853,base,Bushido
 103854,base,Bushido
 103855,base,base
-103856,base,Bushido
+103856,base,exclude
 103857,base,Bushido
 103858,base,Bushido
-103859,base,Bushido
-103860,base,Bushido
+103859,base,exclude
+103860,base,exclude
 103861,base,Bushido
 103862,base,Bushido
 103863,base,Bushido
-103864,base,Bushido
+103864,base,exclude
 103866,base,Bushido
 103874,base,Bushido
 103875,base,Bushido
@@ -857,15 +857,15 @@ offer_id,custom_label_3,custom_label_4
 103886,base,Bushido
 103887,base,Bushido
 103888,base,Bushido
-103890,base,Bushido
+103890,base,exclude
 103891,base,Bushido
 103892,base,Bushido
 103893,base,Bushido
 103894,base,Bushido
 103895,base,Bushido
 103896,base,Bushido
-103897,base,Bushido
-103898,base,Bushido
+103897,base,exclude
+103898,base,exclude
 103899,base,Bushido
 104061,base,base
 104062,base,base
@@ -874,7 +874,7 @@ offer_id,custom_label_3,custom_label_4
 104066,base,base
 104068,base,base
 104069,base,base
-104070,base,base
+104070,base,Zhurnal Mir fantastiki
 104071,base,base
 104079,base,base
 104080,base,base
@@ -888,24 +888,24 @@ offer_id,custom_label_3,custom_label_4
 104349,base,base
 104350,base,base
 104355,base,base
-113004,base,base
+113004,Berserk klassicheskiy,Berserk klassicheskiy
 113014,base,base
 113024,base,base
 113026,base,base
-113136,base,Age of Sigmar
+113136,base,exclude
 113140,base,base
 113143,base,base
 113145,base,base
 113147,base,Warhammer 40000
-113148,base,Age of Sigmar
-113150,base,Age of Sigmar
+113148,base,exclude
+113150,base,exclude
 113151,base,Age of Sigmar
 113152,base,Age of Sigmar
 113153,base,Age of Sigmar
 113154,base,Age of Sigmar
-113156,base,Age of Sigmar
-113158,base,Age of Sigmar
-113176,Funko POP,Funko POP
+113156,base,exclude
+113158,base,exclude
+113176,Funko POP,exclude
 113421,Funko POP,Funko POP
 113422,base,base
 113423,Funko POP,Funko POP
@@ -2392,7 +2392,7 @@ offer_id,custom_label_3,custom_label_4
 124170,base,base
 124173,base,base
 124247,base,Warhammer 40000
-124254,base,base
+124254,base,exclude
 124275,base,base
 124277,base,base
 124278,base,base
@@ -2400,29 +2400,29 @@ offer_id,custom_label_3,custom_label_4
 124298,Funko POP,Funko POP
 124299,Funko POP,Funko POP
 124304,Funko POP,Funko POP
-124305,Funko POP,Funko POP
+124305,Funko POP,exclude
 124309,Funko POP,Funko POP
 124310,base,base
 124311,Funko POP,Funko POP
 124312,Funko POP,Funko POP
 124316,base,base
-124318,Funko POP,Funko POP
+124318,Funko POP,exclude
 124320,base,base
 124334,base,base
 124352,base,base
 124355,base,base
-124357,base,base
+124357,base,Kosmicheskiy kontakt
 124364,base,base
 124365,base,Kraski Vallejo
 124368,base,base
 124370,base,Kraski Vallejo
 124375,base,Kraski Vallejo
-124381,base,base
+124381,exclude,base
 124387,base,Kraski Vallejo
 124389,base,Kraski Vallejo
 124393,base,Kraski Vallejo
 124394,base,Kraski Vallejo
-124395,base,Kraski Vallejo
+124395,exclude,Kraski Vallejo
 124396,base,Kraski Vallejo
 124398,base,Kraski Vallejo
 124400,base,base
@@ -2434,14 +2434,14 @@ offer_id,custom_label_3,custom_label_4
 124406,base,Kraski Vallejo
 124407,base,Kraski Vallejo
 124408,base,Kraski Vallejo
-124409,base,Kraski Vallejo
+124409,exclude,Kraski Vallejo
 124410,base,base
 124411,base,Kraski Vallejo
 124414,base,Kraski Vallejo
 124415,base,base
 124416,base,base
 124417,base,base
-124418,base,base
+124418,exclude,base
 124419,base,base
 124420,base,base
 124421,base,Kraski Vallejo
@@ -2455,18 +2455,18 @@ offer_id,custom_label_3,custom_label_4
 124440,base,base
 124441,base,base
 124442,base,base
-124443,base,base
+124443,exclude,base
 124445,base,base
 124453,base,Kraski Vallejo
 124455,base,base
 124456,base,Kraski Vallejo
-124459,base,Kraski Vallejo
+124459,exclude,Kraski Vallejo
 124460,base,Kraski Vallejo
 124461,base,Kraski Vallejo
-124462,base,Kraski Vallejo
+124462,exclude,Kraski Vallejo
 124577,base,base
 124578,base,base
-124581,base,base
+124581,base,Loskutnoe korolevstvo
 124582,base,base
 124583,base,base
 124584,base,base
@@ -2483,7 +2483,7 @@ offer_id,custom_label_3,custom_label_4
 124899,base,base
 124902,base,base
 124906,base,Legions Imperialis
-124910,base,Warhammer 40000
+124910,Warhammer 40000,Warhammer 40000
 124922,base,base
 124925,base,base
 124929,base,base
@@ -2580,10 +2580,10 @@ offer_id,custom_label_3,custom_label_4
 125905,base,base
 125907,Zombitsid,Zombitsid
 125913,base,base
-125916,base,base
+125916,base,Pathfinder
 125921,base,base
-125922,base,base
-125923,base,base
+125922,base,Pathfinder
+125923,base,Pathfinder
 125926,base,base
 125927,base,base
 125935,Uzhas Arkhema,Uzhas Arkhema
@@ -2651,15 +2651,15 @@ offer_id,custom_label_3,custom_label_4
 129205,base,base
 129206,base,base
 129207,base,base
-129209,base,base
+129209,base,exclude
 129211,base,base
 129215,base,base
-129217,base,base
+129217,base,Effektivnye tovary
 129219,base,base
 129220,base,base
 129222,base,base
 129225,base,base
-129230,base,base
+129230,base,Modeli Aviatsiya
 129231,base,base
 129243,base,Modeli Bronetekhnika i avtotransport
 129245,base,base
@@ -2686,12 +2686,12 @@ offer_id,custom_label_3,custom_label_4
 130799,base,base
 130800,base,base
 130837,base,Kraski Vallejo
-130838,base,Kraski Vallejo
+130838,exclude,Kraski Vallejo
 130840,base,Kraski Vallejo
 130841,base,base
 130848,base,Kraski Vallejo
 130851,base,base
-130880,base,Kraski Vallejo
+130880,exclude,Kraski Vallejo
 130885,base,base
 130887,base,base
 130888,base,base
@@ -2740,7 +2740,7 @@ offer_id,custom_label_3,custom_label_4
 133849,base,base
 133850,base,base
 133872,base,base
-134122,base,base
+134122,base,Zhurnal Mir fantastiki
 134159,Funko POP,Funko POP
 134160,Funko POP,Funko POP
 134169,base,base
@@ -2885,25 +2885,25 @@ offer_id,custom_label_3,custom_label_4
 135200,base,base
 135207,base,base
 135447,base,base
-135454,base,Warhammer 40000
+135454,Warhammer 40000,Warhammer 40000
 135455,base,Warhammer 40000
 135457,base,Warhammer 40000
 135458,base,Warhammer 40000
 135459,base,Warhammer 40000
 135461,base,Warhammer 40000
 135462,base,exclude
-135463,base,Age of Sigmar
-135465,base,Age of Sigmar
-135467,base,base
+135463,base,exclude
+135465,base,exclude
+135467,base,Warhammer Underworlds
 135468,base,Warhammer 40000
-135470,base,Warhammer 40000
+135470,Warhammer 40000,Warhammer 40000
 135471,base,base
 135472,base,Warhammer 40000
-135473,base,Warhammer 40000
+135473,Warhammer 40000,Warhammer 40000
 135476,base,base
-135478,base,base
+135478,base,exclude
 135479,base,base
-135480,base,base
+135480,base,exclude
 135482,base,base
 135680,base,base
 135681,base,base
@@ -2923,7 +2923,7 @@ offer_id,custom_label_3,custom_label_4
 135756,Funko POP,Funko POP
 135759,base,base
 135762,base,base
-135769,Funko POP,Funko POP
+135769,Funko POP,exclude
 135771,base,base
 135775,base,base
 135777,base,base
@@ -2987,19 +2987,19 @@ offer_id,custom_label_3,custom_label_4
 136158,base,base
 136166,base,base
 136168,base,base
-136171,base,base
-136172,base,base
-136173,base,base
+136171,base,PolyHero
+136172,base,exclude
+136173,base,PolyHero
 136175,base,base
-136176,base,base
-136180,base,base
-136181,base,base
-136182,base,base
-136183,base,base
+136176,base,PolyHero
+136180,base,PolyHero
+136181,base,PolyHero
+136182,base,PolyHero
+136183,base,PolyHero
 136184,base,base
 136188,base,base
 136205,base,base
-136208,base,base
+136208,base,PolyHero
 136209,base,base
 136210,base,base
 136230,base,base
@@ -3029,25 +3029,25 @@ offer_id,custom_label_3,custom_label_4
 136422,base,base
 136431,base,base
 136446,base,base
-136466,base,base
+136466,base,exclude
 136467,base,base
 136470,base,Warhammer 40000
 136471,base,Warhammer 40000
 136472,base,Warhammer 40000
-136473,base,Age of Sigmar
+136473,base,exclude
 136474,base,Age of Sigmar
 136475,base,Age of Sigmar
 136476,base,Age of Sigmar
 136477,base,exclude
 136479,base,Age of Sigmar
 136480,base,Warhammer 40000
-136481,base,Warhammer 40000
+136481,Warhammer 40000,Warhammer 40000
 136482,base,Warhammer 40000
-136483,base,Warhammer 40000
+136483,Warhammer 40000,Warhammer 40000
 136484,base,Warhammer 40000
 136486,base,Legions Imperialis
 136487,base,Legions Imperialis
-136488,base,Age of Sigmar
+136488,base,exclude
 136496,base,base
 136505,base,base
 136880,base,base
@@ -3093,7 +3093,7 @@ offer_id,custom_label_3,custom_label_4
 137119,base,base
 137129,Funko POP,Funko POP
 137140,base,base
-137141,base,base
+137141,base,Pathfinder
 137142,base,base
 137143,base,base
 137146,base,base
@@ -3103,7 +3103,7 @@ offer_id,custom_label_3,custom_label_4
 137167,base,base
 137169,base,base
 137178,Funko POP,Funko POP
-137183,Funko POP,Funko POP
+137183,Funko POP,exclude
 137185,Funko POP,Funko POP
 137186,Funko POP,Funko POP
 137187,Funko POP,Funko POP
@@ -3115,18 +3115,18 @@ offer_id,custom_label_3,custom_label_4
 137201,base,base
 137228,base,base
 137250,base,base
-137255,base,base
+137255,base,exclude
 137262,base,base
 137263,base,base
 137264,base,base
 137266,base,base
 137267,base,base
 137268,base,base
-137294,Funko POP,Funko POP
+137294,Funko POP,exclude
 137341,base,base
 137342,base,base
 137348,base,base
-137384,base,base
+137384,base,Berserk klassicheskiy
 137394,base,base
 137395,base,base
 137400,base,base
@@ -3226,7 +3226,7 @@ offer_id,custom_label_3,custom_label_4
 138099,base,Infinity CB
 138105,base,base
 138110,base,base
-138122,base,Berserk Geroi
+138122,Berserk Geroi,Berserk Geroi
 138126,base,base
 138127,base,Infinity CB
 138128,base,Infinity CB
@@ -3240,15 +3240,15 @@ offer_id,custom_label_3,custom_label_4
 138148,base,base
 138149,base,base
 138150,base,base
-138158,Ticket To Ride,base
+138158,Ticket To Ride,Ticket To Ride
 138161,base,Kraski Vallejo
 138182,base,Kraski Vallejo
-138193,base,Kraski Vallejo
+138193,exclude,Kraski Vallejo
 138196,base,Kraski Vallejo
 138205,base,base
 138206,base,base
 138207,base,base
-138230,base,Kraski Vallejo
+138230,exclude,Kraski Vallejo
 138232,base,Kraski Vallejo
 138233,base,Kraski Vallejo
 138244,base,base
@@ -3269,7 +3269,7 @@ offer_id,custom_label_3,custom_label_4
 138413,base,Legions Imperialis
 138414,base,Legions Imperialis
 138415,base,Legions Imperialis
-138416,base,base
+138416,base,Warhammer Underworlds
 138417,base,base
 138420,base,base
 138421,base,base
@@ -3282,10 +3282,10 @@ offer_id,custom_label_3,custom_label_4
 138429,base,base
 138430,base,base
 138434,base,base
-138435,base,Age of Sigmar
-138438,base,Age of Sigmar
-138439,base,Age of Sigmar
-138440,base,Warhammer 40000
+138435,base,exclude
+138438,base,exclude
+138439,base,exclude
+138440,Warhammer 40000,Warhammer 40000
 138442,base,base
 138450,base,base
 138487,base,base
@@ -3300,14 +3300,14 @@ offer_id,custom_label_3,custom_label_4
 138516,base,base
 138528,Uzhas Arkhema,Uzhas Arkhema
 138530,base,Kraski Vallejo
-138534,base,base
-138535,base,base
+138534,base,Pathfinder
+138535,base,Pathfinder
 138536,base,base
-138537,base,base
+138537,base,Pathfinder
 138538,base,base
-138540,base,base
-138541,base,base
-138542,base,base
+138540,base,Pathfinder
+138541,base,Pathfinder
+138542,base,Pathfinder
 138569,base,base
 138570,base,base
 138573,base,base
@@ -3646,7 +3646,7 @@ offer_id,custom_label_3,custom_label_4
 139569,base,Bushido
 139570,base,Bushido
 139571,base,Bushido
-139572,base,Bushido
+139572,base,exclude
 139573,base,Bushido
 139574,base,Bushido
 139575,base,Bushido
@@ -3654,7 +3654,7 @@ offer_id,custom_label_3,custom_label_4
 139577,base,Bushido
 139578,base,Bushido
 139579,base,Bushido
-139580,base,Bushido
+139580,base,exclude
 139581,base,Bushido
 139582,base,Bushido
 139583,base,Bushido
@@ -3667,7 +3667,7 @@ offer_id,custom_label_3,custom_label_4
 139594,base,Bushido
 139596,base,Bushido
 139599,base,Bushido
-139600,base,Bushido
+139600,base,exclude
 139601,base,Bushido
 139603,base,Bushido
 139607,base,Bushido
@@ -3677,10 +3677,10 @@ offer_id,custom_label_3,custom_label_4
 139615,base,Bushido
 139617,base,Bushido
 139628,base,Bushido
-139630,base,Bushido
-139631,base,Bushido
+139630,base,exclude
+139631,base,exclude
 139632,base,Bushido
-139634,base,Bushido
+139634,base,exclude
 139635,base,Bushido
 139636,base,Bushido
 139638,base,Bushido
@@ -3689,10 +3689,10 @@ offer_id,custom_label_3,custom_label_4
 139644,base,Bushido
 139645,base,Bushido
 139695,base,Bushido
-139696,base,Bushido
+139696,base,exclude
 139697,base,Bushido
 139700,base,Bushido
-139705,base,Bushido
+139705,base,exclude
 139707,base,Bushido
 139708,base,Bushido
 139710,base,Bushido
@@ -3715,12 +3715,12 @@ offer_id,custom_label_3,custom_label_4
 139736,base,Bushido
 139737,base,Bushido
 139738,base,Bushido
-139739,base,Bushido
+139739,base,exclude
 139740,base,Bushido
 139742,base,Bushido
 139743,base,Bushido
 139744,base,Bushido
-139745,base,Bushido
+139745,base,exclude
 139747,base,Bushido
 139748,base,Bushido
 139749,base,Bushido
@@ -3730,13 +3730,13 @@ offer_id,custom_label_3,custom_label_4
 139763,base,Bushido
 139764,base,Bushido
 139765,base,Bushido
-139768,base,Bushido
+139768,base,exclude
 139770,base,Bushido
-139771,base,Bushido
+139771,base,exclude
 139773,base,Bushido
 139775,base,Bushido
 139777,base,Bushido
-139779,base,Bushido
+139779,base,exclude
 139783,base,Bushido
 139784,base,Bushido
 139787,base,Bushido
@@ -3753,7 +3753,7 @@ offer_id,custom_label_3,custom_label_4
 139800,base,Bushido
 139801,base,Bushido
 139802,base,Bushido
-139804,base,Bushido
+139804,base,exclude
 139805,base,Bushido
 139806,base,Bushido
 139807,base,Bushido
@@ -3771,7 +3771,7 @@ offer_id,custom_label_3,custom_label_4
 139819,base,Bushido
 139820,base,Bushido
 139821,base,Bushido
-139822,base,Bushido
+139822,base,exclude
 139823,base,Bushido
 139824,base,Bushido
 139825,base,Bushido
@@ -3804,7 +3804,7 @@ offer_id,custom_label_3,custom_label_4
 139862,base,Bushido
 139863,base,Bushido
 139866,base,Bushido
-139867,base,Bushido
+139867,base,exclude
 139868,base,Bushido
 139870,base,Bushido
 139872,base,Bushido
@@ -3827,7 +3827,7 @@ offer_id,custom_label_3,custom_label_4
 139891,base,Bushido
 139892,base,Bushido
 139893,base,Bushido
-139895,base,Bushido
+139895,base,exclude
 139896,base,Bushido
 139897,base,Bushido
 139898,base,Bushido
@@ -3849,11 +3849,11 @@ offer_id,custom_label_3,custom_label_4
 140126,base,base
 140355,base,base
 140359,base,base
-140370,base,base
-140371,base,base
-140374,base,base
-140375,base,base
-140376,base,base
+140370,base,Kromeshnaya tma
+140371,base,Kromeshnaya tma
+140374,base,Kromeshnaya tma
+140375,base,Kromeshnaya tma
+140376,base,Kromeshnaya tma
 140377,base,base
 140379,base,base
 140380,base,base
@@ -3896,7 +3896,7 @@ offer_id,custom_label_3,custom_label_4
 140564,base,base
 140571,base,base
 140581,base,base
-140583,base,base
+140583,base,Berserk klassicheskiy
 140591,base,base
 140592,base,base
 140797,base,exclude
@@ -3926,7 +3926,7 @@ offer_id,custom_label_3,custom_label_4
 141254,base,base
 141460,base,base
 141463,base,base
-141520,base,base
+141520,base,Geroi
 141524,base,base
 141525,base,base
 141526,base,base
@@ -4017,7 +4017,7 @@ offer_id,custom_label_3,custom_label_4
 142188,base,base
 142189,base,Infinity CB
 142190,base,base
-142191,base,base
+142191,base,exclude
 142201,base,base
 142202,base,base
 142207,base,base
@@ -4026,7 +4026,7 @@ offer_id,custom_label_3,custom_label_4
 142210,base,base
 142211,base,base
 142245,base,base
-142249,base,base
+142249,Berserk klassicheskiy,Berserk klassicheskiy
 142269,base,base
 142272,base,base
 142273,base,base
@@ -4065,7 +4065,7 @@ offer_id,custom_label_3,custom_label_4
 142922,base,base
 142934,base,base
 143018,base,base
-143019,base,base
+143019,base,Blood Bowl
 143020,base,base
 143021,base,Warhammer 40000
 143023,base,base
@@ -4172,7 +4172,7 @@ offer_id,custom_label_3,custom_label_4
 144032,Funko POP,Funko POP
 144033,Funko POP,Funko POP
 144034,Funko POP,Funko POP
-144037,base,base
+144037,base,Pathfinder
 144038,base,base
 144039,base,base
 144042,base,base
@@ -4190,7 +4190,7 @@ offer_id,custom_label_3,custom_label_4
 144073,base,base
 144074,base,base
 144075,base,base
-144078,base,base
+144078,Berserk klassicheskiy,Berserk klassicheskiy
 144082,base,base
 144083,base,base
 144122,base,base
@@ -4220,7 +4220,7 @@ offer_id,custom_label_3,custom_label_4
 144166,Funko POP,Funko POP
 144167,base,base
 144168,base,base
-144169,Funko POP,Funko POP
+144169,Funko POP,exclude
 144173,base,base
 144176,Funko POP,Funko POP
 144177,Funko POP,Funko POP
@@ -4312,7 +4312,7 @@ offer_id,custom_label_3,custom_label_4
 144768,base,Legions Imperialis
 144770,base,Legions Imperialis
 144772,base,Legions Imperialis
-144774,base,Age of Sigmar
+144774,base,exclude
 144776,base,exclude
 144779,base,Warhammer 40000
 144780,base,Warhammer 40000
@@ -4324,13 +4324,13 @@ offer_id,custom_label_3,custom_label_4
 144809,base,base
 144811,Funko POP,Funko POP
 144815,Funko POP,Funko POP
-144816,Funko POP,Funko POP
+144816,Funko POP,exclude
 144820,base,base
 144823,base,base
 144824,base,base
 144825,base,base
 144827,base,base
-144829,Funko POP,Funko POP
+144829,Funko POP,exclude
 144832,base,base
 144834,Funko POP,Funko POP
 144842,base,base
@@ -4360,10 +4360,10 @@ offer_id,custom_label_3,custom_label_4
 144917,base,base
 144918,base,base
 144938,base,base
-145040,base,base
+145040,base,Pathfinder
 145041,base,base
 145042,base,base
-145043,base,base
+145043,base,Pathfinder
 145079,base,base
 145080,base,Age of Sigmar
 145085,base,base
@@ -4426,20 +4426,20 @@ offer_id,custom_label_3,custom_label_4
 145523,base,base
 145526,Funko POP,Funko POP
 145542,base,base
-145545,Funko POP,Funko POP
+145545,Funko POP,exclude
 145557,base,base
 145562,base,base
 145566,base,base
-145570,base,Kraski Vallejo
+145570,exclude,Kraski Vallejo
 145571,base,Kraski Vallejo
 145572,base,Kraski Vallejo
 145573,base,Kraski Vallejo
-145575,base,Kraski Vallejo
+145575,exclude,Kraski Vallejo
 145576,base,Kraski Vallejo
 145580,base,base
 145581,base,Kraski Vallejo
 145582,base,Kraski Vallejo
-145583,base,Kraski Vallejo
+145583,exclude,Kraski Vallejo
 145585,base,base
 145587,base,Kraski Vallejo
 145588,base,Kraski Vallejo
@@ -4461,9 +4461,9 @@ offer_id,custom_label_3,custom_label_4
 145604,base,base
 145605,base,base
 145606,base,base
-145607,base,Kraski Vallejo
-145608,base,Kraski Vallejo
-145609,base,Kraski Vallejo
+145607,exclude,Kraski Vallejo
+145608,exclude,Kraski Vallejo
+145609,exclude,Kraski Vallejo
 145610,base,Kraski Vallejo
 145611,base,Kraski Vallejo
 145612,base,base
@@ -4482,7 +4482,7 @@ offer_id,custom_label_3,custom_label_4
 145714,base,base
 145715,base,base
 145719,base,base
-145733,base,base
+145733,base,exclude
 145758,base,base
 145773,base,base
 145775,base,base
@@ -4503,7 +4503,7 @@ offer_id,custom_label_3,custom_label_4
 145828,base,base
 145833,base,base
 145834,base,base
-145835,base,base
+145835,base,Kraski AK Interactive
 145843,base,base
 145844,base,base
 145847,base,base
@@ -4515,7 +4515,7 @@ offer_id,custom_label_3,custom_label_4
 145872,base,base
 145875,base,base
 145876,base,base
-145877,base,base
+145877,base,Kraski AK Interactive
 145878,base,base
 145879,base,base
 145880,base,base
@@ -4526,7 +4526,7 @@ offer_id,custom_label_3,custom_label_4
 145894,base,base
 145898,base,base
 145901,base,base
-145910,base,base
+145910,base,Kraski AK Interactive
 145912,base,base
 145916,base,base
 145918,base,base
@@ -4534,37 +4534,37 @@ offer_id,custom_label_3,custom_label_4
 145922,base,base
 145925,base,base
 145927,base,base
-145930,base,base
-145931,base,base
+145930,base,Kraski AK Interactive
+145931,base,Kraski AK Interactive
 145932,base,base
 145935,base,base
-145943,base,base
+145943,base,Kraski AK Interactive
 145944,base,base
 145945,base,base
-145949,base,base
+145949,base,Kraski AK Interactive
 145950,base,base
 145951,base,base
 145953,base,base
 145957,base,base
 145958,base,base
-145959,base,base
-145963,base,base
-145964,base,base
+145959,base,Kraski AK Interactive
+145963,base,Kraski AK Interactive
+145964,base,Kraski AK Interactive
 145965,base,base
 145969,base,base
-145974,base,base
-145975,base,base
+145974,base,Kraski AK Interactive
+145975,base,Kraski AK Interactive
 145976,base,base
-145979,base,base
+145979,base,Kraski AK Interactive
 145998,base,base
 145999,base,base
 146000,base,base
 146001,base,base
 146002,base,base
-146003,base,base
+146003,base,Kraski AK Interactive
 146004,base,base
 146005,base,base
-146006,base,base
+146006,base,Kraski AK Interactive
 146007,base,base
 146011,base,base
 146014,base,base
@@ -4572,18 +4572,18 @@ offer_id,custom_label_3,custom_label_4
 146018,base,base
 146022,base,base
 146032,base,base
-146033,base,base
+146033,base,Kraski AK Interactive
 146034,base,base
 146047,base,base
 146048,base,base
 146049,base,base
 146050,base,base
 146051,base,base
-146052,base,base
+146052,base,Kraski AK Interactive
 146053,base,base
 146056,base,base
 146057,base,base
-146058,base,base
+146058,base,Kraski AK Interactive
 146060,base,base
 146062,base,base
 146063,base,base
@@ -4606,7 +4606,7 @@ offer_id,custom_label_3,custom_label_4
 146094,base,base
 146095,base,base
 146096,base,base
-146097,base,base
+146097,base,Kraski AK Interactive
 146098,base,base
 146100,base,base
 146103,base,base
@@ -4615,7 +4615,7 @@ offer_id,custom_label_3,custom_label_4
 146117,base,base
 146119,base,base
 146120,base,base
-146121,base,base
+146121,base,Kraski AK Interactive
 146127,base,base
 146129,base,base
 146134,base,base
@@ -4632,7 +4632,7 @@ offer_id,custom_label_3,custom_label_4
 146192,base,base
 146193,base,base
 146196,base,base
-146197,base,base
+146197,base,Kraski AK Interactive
 146201,base,base
 146202,base,base
 146204,base,base
@@ -4648,7 +4648,7 @@ offer_id,custom_label_3,custom_label_4
 146224,base,base
 146226,base,base
 146229,base,base
-146232,base,base
+146232,base,Kraski AK Interactive
 146237,base,base
 146242,base,base
 146243,base,base
@@ -4676,7 +4676,7 @@ offer_id,custom_label_3,custom_label_4
 146283,base,base
 146284,base,base
 146285,base,base
-146286,base,base
+146286,base,Kraski AK Interactive
 146287,base,base
 146289,base,base
 146290,base,base
@@ -4692,7 +4692,7 @@ offer_id,custom_label_3,custom_label_4
 146306,base,base
 146309,base,base
 146310,base,base
-146311,base,base
+146311,base,Kraski AK Interactive
 146370,base,base
 146381,base,base
 146400,base,base
@@ -4711,9 +4711,9 @@ offer_id,custom_label_3,custom_label_4
 146858,base,Kraski Vallejo
 146859,base,Kraski Vallejo
 146860,base,Kraski Vallejo
-146861,base,Kraski Vallejo
+146861,exclude,Kraski Vallejo
 146862,base,Kraski Vallejo
-146863,base,Kraski Vallejo
+146863,exclude,Kraski Vallejo
 146864,base,Kraski Vallejo
 146865,base,Kraski Vallejo
 146866,base,Kraski Vallejo
@@ -4723,18 +4723,18 @@ offer_id,custom_label_3,custom_label_4
 146870,base,Kraski Vallejo
 146871,base,Kraski Vallejo
 146872,base,Kraski Vallejo
-146873,base,Kraski Vallejo
+146873,exclude,Kraski Vallejo
 146875,base,base
-146876,base,Kraski Vallejo
-146877,base,Kraski Vallejo
+146876,exclude,Kraski Vallejo
+146877,exclude,Kraski Vallejo
 146878,base,Kraski Vallejo
 146879,base,Kraski Vallejo
 146880,base,base
 146881,base,Kraski Vallejo
-146884,base,Kraski Vallejo
+146884,exclude,Kraski Vallejo
 146885,base,base
 146886,base,Kraski Vallejo
-146888,base,Kraski Vallejo
+146888,exclude,Kraski Vallejo
 146889,base,base
 146890,base,Kraski Vallejo
 146891,base,Kraski Vallejo
@@ -4742,11 +4742,11 @@ offer_id,custom_label_3,custom_label_4
 146896,base,base
 146897,base,Kraski Vallejo
 146898,base,Kraski Vallejo
-146899,base,Kraski Vallejo
+146899,exclude,Kraski Vallejo
 146900,base,Kraski Vallejo
 146901,base,Kraski Vallejo
 146902,base,Kraski Vallejo
-146904,base,Kraski Vallejo
+146904,exclude,Kraski Vallejo
 146905,base,Kraski Vallejo
 146906,base,Kraski Vallejo
 146907,base,Kraski Vallejo
@@ -4762,7 +4762,7 @@ offer_id,custom_label_3,custom_label_4
 146917,base,base
 146918,base,Kraski Vallejo
 146919,base,base
-146920,base,Kraski Vallejo
+146920,exclude,Kraski Vallejo
 146921,base,base
 146922,base,Kraski Vallejo
 146923,base,Kraski Vallejo
@@ -4777,7 +4777,7 @@ offer_id,custom_label_3,custom_label_4
 146934,base,base
 146936,base,Kraski Vallejo
 146937,base,Kraski Vallejo
-146938,base,Kraski Vallejo
+146938,exclude,Kraski Vallejo
 146939,base,base
 146941,base,base
 146942,base,Kraski Vallejo
@@ -4802,10 +4802,10 @@ offer_id,custom_label_3,custom_label_4
 147009,base,base
 147010,base,base
 147050,base,base
-147060,base,Berserk Geroi
-147061,base,Berserk Geroi
+147060,Berserk Geroi,Berserk Geroi
+147061,Berserk Geroi,Berserk Geroi
 147062,base,Berserk Geroi
-147063,base,Berserk Geroi
+147063,Berserk Geroi,Berserk Geroi
 147064,base,base
 147075,base,base
 147103,base,Berserk Geroi
@@ -4819,7 +4819,7 @@ offer_id,custom_label_3,custom_label_4
 147112,base,base
 147123,base,base
 147127,base,base
-147153,base,base
+147153,base,exclude
 147155,base,base
 147156,base,base
 147160,base,base
@@ -4848,14 +4848,14 @@ offer_id,custom_label_3,custom_label_4
 147494,base,base
 147495,base,base
 147496,base,base
-147497,Karkasson,base
+147497,Karkasson,Karkasson
 147545,base,base
 147547,base,base
 147550,base,Age of Sigmar
 147551,base,base
-147552,base,Age of Sigmar
-147553,base,Age of Sigmar
-147554,base,Age of Sigmar
+147552,base,exclude
+147553,base,exclude
+147554,base,exclude
 147555,base,Age of Sigmar
 147556,base,base
 147557,base,base
@@ -4872,7 +4872,7 @@ offer_id,custom_label_3,custom_label_4
 147575,base,base
 147576,base,base
 147577,base,base
-147579,base,base
+147579,base,exclude
 147580,base,base
 147581,base,base
 147582,base,base
@@ -4884,18 +4884,18 @@ offer_id,custom_label_3,custom_label_4
 147592,base,base
 147593,base,base
 147594,base,base
-147595,base,base
-147596,base,base
-147597,base,base
-147598,base,base
+147595,base,Necromunda
+147596,base,Necromunda
+147597,base,Necromunda
+147598,base,Necromunda
 147599,base,base
 147601,base,base
 147602,base,base
 147604,base,Warhammer 40000
 147606,base,Warhammer 40000
-147608,base,Warhammer 40000
-147610,base,Age of Sigmar
-147611,base,Age of Sigmar
+147608,Warhammer 40000,Warhammer 40000
+147610,base,exclude
+147611,base,exclude
 147612,base,Age of Sigmar
 147613,base,Age of Sigmar
 147617,base,base
@@ -4905,7 +4905,7 @@ offer_id,custom_label_3,custom_label_4
 147661,base,base
 147666,base,base
 147670,base,Infinity CB
-147671,base,base
+147671,base,exclude
 147674,base,Infinity CB
 147675,base,base
 147676,base,base
@@ -4940,10 +4940,10 @@ offer_id,custom_label_3,custom_label_4
 147800,base,base
 147801,base,base
 147832,base,base
-147833,base,base
-147834,base,base
-147835,base,base
-147836,base,base
+147833,base,Doroga Yarosti Vendetta
+147834,base,Doroga Yarosti Vendetta
+147835,base,Doroga Yarosti Vendetta
+147836,base,Doroga Yarosti Vendetta
 147840,base,base
 147879,base,base
 147881,base,base
@@ -4971,7 +4971,7 @@ offer_id,custom_label_3,custom_label_4
 148020,base,base
 148029,base,base
 148033,base,base
-148034,base,base
+148034,base,Vremya kofe
 148035,base,base
 148044,base,base
 148045,base,base
@@ -5034,13 +5034,13 @@ offer_id,custom_label_3,custom_label_4
 148256,base,base
 148258,base,base
 148265,Funko POP,Funko POP
-148266,Funko POP,Funko POP
+148266,Funko POP,exclude
 148267,Funko POP,Funko POP
 148275,Funko POP,Funko POP
-148276,Funko POP,Funko POP
+148276,Funko POP,exclude
 148277,Funko POP,Funko POP
 148280,Funko POP,Funko POP
-148282,Funko POP,Funko POP
+148282,Funko POP,exclude
 148283,base,base
 148289,Funko POP,Funko POP
 148296,Funko POP,Funko POP
@@ -5063,7 +5063,7 @@ offer_id,custom_label_3,custom_label_4
 148345,base,base
 148351,base,base
 148352,base,Berserk Geroi
-148353,base,Berserk Geroi
+148353,Berserk Geroi,Berserk Geroi
 148354,base,Berserk Geroi
 148355,base,Berserk Geroi
 148356,base,Berserk Geroi
@@ -5071,11 +5071,11 @@ offer_id,custom_label_3,custom_label_4
 148360,base,base
 148368,base,Bushido
 148370,base,Bushido
-148371,base,Bushido
+148371,base,exclude
 148372,base,Bushido
 148373,base,Bushido
 148374,base,Bushido
-148375,base,Bushido
+148375,base,exclude
 148377,base,Bushido
 148379,base,Bushido
 148382,base,Age of Sigmar
@@ -5110,25 +5110,25 @@ offer_id,custom_label_3,custom_label_4
 148611,base,base
 148612,base,exclude
 148613,base,exclude
-148617,base,Age of Sigmar
-148618,base,Age of Sigmar
-148619,base,Age of Sigmar
+148617,base,exclude
+148618,base,exclude
+148619,base,exclude
 148620,base,Age of Sigmar
-148622,base,Age of Sigmar
-148623,base,Age of Sigmar
-148624,base,Age of Sigmar
-148626,base,Age of Sigmar
+148622,base,exclude
+148623,base,exclude
+148624,base,exclude
+148626,base,exclude
 148627,base,Age of Sigmar
 148629,base,Age of Sigmar
-148630,base,Warhammer 40000
+148630,Warhammer 40000,Warhammer 40000
 148631,base,Warhammer 40000
 148633,base,Age of Sigmar
-148635,base,Age of Sigmar
+148635,base,exclude
 148636,base,Age of Sigmar
 148637,base,Age of Sigmar
 148638,base,Warhammer 40000
 148639,base,Warhammer 40000
-148641,base,Warhammer 40000
+148641,Warhammer 40000,Warhammer 40000
 148642,base,Age of Sigmar
 148643,base,base
 148644,base,base
@@ -5142,10 +5142,10 @@ offer_id,custom_label_3,custom_label_4
 148664,base,base
 148667,base,base
 148669,base,base
-148670,base,base
+148670,base,Zhurnal Mir fantastiki
 148687,base,base
 148704,base,base
-148719,base,base
+148719,base,Pathfinder
 148728,base,base
 148730,base,base
 148732,base,base
@@ -5167,9 +5167,9 @@ offer_id,custom_label_3,custom_label_4
 148898,base,base
 148900,base,base
 148901,base,Kraski Vallejo
-148902,base,Kraski Vallejo
+148902,exclude,Kraski Vallejo
 148903,base,Kraski Vallejo
-148905,base,Kraski Vallejo
+148905,exclude,Kraski Vallejo
 148906,base,base
 148907,base,base
 148915,base,base
@@ -5187,9 +5187,9 @@ offer_id,custom_label_3,custom_label_4
 150342,base,base
 150345,base,base
 150347,Funko POP,Funko POP
-150349,Funko POP,Funko POP
+150349,Funko POP,exclude
 150350,base,base
-150359,Funko POP,Funko POP
+150359,Funko POP,exclude
 150360,Funko POP,Funko POP
 150362,Funko POP,Funko POP
 150364,Funko POP,Funko POP
@@ -5245,26 +5245,26 @@ offer_id,custom_label_3,custom_label_4
 150672,base,base
 150673,base,base
 150674,base,base
-150675,base,base
+150675,base,Modeli Aviatsiya
 150678,base,Modeli Bronetekhnika i avtotransport
 150679,base,base
 150680,base,base
 150681,base,base
-150682,base,base
+150682,base,Modeli Aviatsiya
 150683,base,base
 150684,base,base
 150685,base,base
-150686,base,base
+150686,base,Modeli Aviatsiya
 150687,base,base
 150689,base,base
-150690,base,base
+150690,base,Modeli Aviatsiya
 150691,base,base
 150692,base,Modeli Bronetekhnika i avtotransport
 150693,base,base
 150694,base,base
 150695,base,base
 150696,base,Modeli Bronetekhnika i avtotransport
-150697,base,base
+150697,base,Modeli Aviatsiya
 150698,base,base
 150699,base,base
 150700,base,base
@@ -5274,13 +5274,13 @@ offer_id,custom_label_3,custom_label_4
 150704,base,base
 150705,base,base
 150706,base,base
-150709,base,base
+150709,base,Modeli Aviatsiya
 150710,base,base
 150711,base,base
-150712,base,base
+150712,base,Modeli Aviatsiya
 150713,base,base
 150714,base,base
-150715,base,base
+150715,base,Modeli Aviatsiya
 150716,base,base
 150717,base,Modeli Bronetekhnika i avtotransport
 150719,base,Modeli Bronetekhnika i avtotransport
@@ -5293,11 +5293,11 @@ offer_id,custom_label_3,custom_label_4
 150860,base,base
 150861,base,base
 150862,base,base
-150863,base,base
-150864,base,base
+150863,base,Modeli Aviatsiya
+150864,base,Modeli Aviatsiya
 150865,base,base
 150866,base,base
-150867,base,base
+150867,base,Modeli Aviatsiya
 150869,base,base
 150870,base,base
 150871,base,base
@@ -5366,15 +5366,15 @@ offer_id,custom_label_3,custom_label_4
 150981,base,base
 150982,base,base
 150983,base,base
-150984,base,base
+150984,base,Modeli Aviatsiya
 150986,base,base
 150987,base,base
-150988,base,base
+150988,base,Modeli Aviatsiya
 150989,base,base
 150990,base,base
-150991,base,base
-150992,base,base
-150993,base,base
+150991,base,Modeli Aviatsiya
+150992,base,Modeli Aviatsiya
+150993,base,Modeli Aviatsiya
 150994,base,base
 150995,base,base
 150996,base,base
@@ -5407,18 +5407,18 @@ offer_id,custom_label_3,custom_label_4
 151030,base,base
 151031,base,base
 151032,base,base
-151033,base,base
+151033,base,Modeli Aviatsiya
 151034,base,base
-151035,base,base
+151035,base,Modeli Aviatsiya
 151036,base,base
 151037,base,base
 151038,base,base
-151039,base,base
+151039,base,Modeli Aviatsiya
 151040,base,base
 151041,base,base
 151042,base,base
-151043,base,base
-151044,base,base
+151043,base,Modeli Aviatsiya
+151044,base,Modeli Aviatsiya
 151085,base,base
 151086,base,base
 151087,base,base
@@ -5430,7 +5430,7 @@ offer_id,custom_label_3,custom_label_4
 151095,base,base
 151096,base,base
 151097,base,Modeli Bronetekhnika i avtotransport
-151098,base,base
+151098,base,Modeli Aviatsiya
 151099,base,base
 151100,base,Modeli Bronetekhnika i avtotransport
 151101,base,Modeli Bronetekhnika i avtotransport
@@ -5459,7 +5459,7 @@ offer_id,custom_label_3,custom_label_4
 151126,base,base
 151127,base,base
 151128,base,base
-151129,base,base
+151129,base,Modeli Aviatsiya
 151130,base,base
 151131,base,Modeli Bronetekhnika i avtotransport
 151132,base,Modeli Bronetekhnika i avtotransport
@@ -5487,7 +5487,7 @@ offer_id,custom_label_3,custom_label_4
 151154,base,base
 151155,base,base
 151156,base,base
-151157,base,base
+151157,base,Modeli Aviatsiya
 151158,base,Modeli Bronetekhnika i avtotransport
 151159,base,Modeli Bronetekhnika i avtotransport
 151160,base,Modeli Bronetekhnika i avtotransport
@@ -5512,55 +5512,55 @@ offer_id,custom_label_3,custom_label_4
 151180,base,Modeli Bronetekhnika i avtotransport
 151181,base,base
 151182,base,base
-151183,base,base
+151183,base,Modeli Aviatsiya
 151184,base,base
-151185,base,base
-151186,base,base
+151185,base,Modeli Aviatsiya
+151186,base,Modeli Aviatsiya
 151187,base,base
 151188,base,base
 151189,base,base
 151190,base,base
-151191,base,base
+151191,base,Modeli Aviatsiya
 151192,base,base
 151193,base,base
 151194,base,base
 151195,base,base
-151196,base,base
-151197,base,base
-151198,base,base
+151196,base,Modeli Aviatsiya
+151197,base,Modeli Aviatsiya
+151198,base,Modeli Aviatsiya
 151199,base,base
-151200,base,base
+151200,base,Modeli Aviatsiya
 151201,base,base
 151212,base,base
 151213,base,base
-151214,base,base
+151214,base,Modeli Aviatsiya
 151215,base,base
-151216,base,base
+151216,base,Modeli Aviatsiya
 151217,base,base
-151218,base,base
-151219,base,base
+151218,base,Modeli Aviatsiya
+151219,base,Modeli Aviatsiya
 151220,base,base
 151221,base,base
-151222,base,base
-151223,base,base
+151222,base,Modeli Aviatsiya
+151223,base,Modeli Aviatsiya
 151224,base,base
-151225,base,base
-151226,base,base
-151227,base,base
+151225,base,Modeli Aviatsiya
+151226,base,Modeli Aviatsiya
+151227,base,Modeli Aviatsiya
 151228,base,base
 151229,base,base
-151230,base,base
-151231,base,base
+151230,base,Modeli Aviatsiya
+151231,base,Modeli Aviatsiya
 151232,base,base
-151233,base,base
-151234,base,base
+151233,base,Modeli Aviatsiya
+151234,base,Modeli Aviatsiya
 151235,base,base
-151236,base,base
+151236,base,Modeli Aviatsiya
 151237,base,base
-151238,base,base
+151238,base,Modeli Aviatsiya
 151239,base,base
 151240,base,base
-151241,base,base
+151241,base,Modeli Aviatsiya
 151242,base,base
 151243,base,base
 151244,base,base
@@ -5569,12 +5569,12 @@ offer_id,custom_label_3,custom_label_4
 151247,base,base
 151248,base,base
 151249,base,base
-151250,base,base
-151251,base,base
-151252,base,base
-151253,base,base
+151250,base,Modeli Aviatsiya
+151251,base,Modeli Aviatsiya
+151252,base,Modeli Aviatsiya
+151253,base,Modeli Aviatsiya
 151254,base,base
-151255,base,base
+151255,base,Modeli Aviatsiya
 151256,base,base
 151257,base,base
 151258,base,base
@@ -5650,7 +5650,7 @@ offer_id,custom_label_3,custom_label_4
 151364,base,base
 151365,base,base
 151366,base,Modeli Bronetekhnika i avtotransport
-151367,base,base
+151367,base,Modeli Aviatsiya
 151368,base,base
 151369,base,base
 151370,base,base
@@ -5682,12 +5682,12 @@ offer_id,custom_label_3,custom_label_4
 151397,base,base
 151398,base,base
 151399,base,base
-151400,base,base
+151400,base,Modeli Aviatsiya
 151401,base,base
 151402,base,base
 151403,base,base
 151404,base,base
-151405,base,base
+151405,base,Modeli Aviatsiya
 151406,base,base
 151407,base,base
 151408,base,base
@@ -5715,7 +5715,7 @@ offer_id,custom_label_3,custom_label_4
 151430,base,base
 151431,base,base
 151432,base,base
-151433,base,base
+151433,base,Modeli Aviatsiya
 151434,base,base
 151435,base,base
 151436,base,base
@@ -5728,7 +5728,7 @@ offer_id,custom_label_3,custom_label_4
 151456,base,base
 151457,base,base
 151458,base,base
-151483,base,base
+151483,base,Modeli Aviatsiya
 151490,base,base
 151493,base,base
 151503,base,base
@@ -5736,7 +5736,7 @@ offer_id,custom_label_3,custom_label_4
 151517,base,base
 151519,base,base
 151520,base,base
-151538,base,base
+151538,base,Pathfinder
 151542,base,base
 151546,base,base
 151547,base,base
@@ -5782,20 +5782,20 @@ offer_id,custom_label_3,custom_label_4
 151695,base,Infinity CB
 151696,base,Infinity CB
 151697,base,base
-151698,base,base
+151698,base,exclude
 151699,base,base
 151700,base,base
 151701,base,base
 151707,base,Infinity CB
 151708,base,base
 151730,base,base
-151731,base,base
+151731,base,Pathfinder
 151732,base,base
 151734,base,base
 151735,base,base
 151740,base,base
 151762,base,base
-151778,base,base
+151778,Effektivnye tovary,base
 151779,base,base
 151827,base,base
 151833,base,base
@@ -5830,7 +5830,7 @@ offer_id,custom_label_3,custom_label_4
 151916,Funko POP,Funko POP
 151917,Funko POP,Funko POP
 151926,Funko POP,Funko POP
-151927,Funko POP,Funko POP
+151927,Funko POP,exclude
 151928,Funko POP,Funko POP
 151940,base,base
 151951,base,Bushido
@@ -5841,7 +5841,7 @@ offer_id,custom_label_3,custom_label_4
 151966,base,exclude
 151968,base,exclude
 151970,base,Age of Sigmar
-151972,base,Age of Sigmar
+151972,base,exclude
 151973,base,Age of Sigmar
 151974,base,base
 151980,base,Bushido
@@ -5849,21 +5849,21 @@ offer_id,custom_label_3,custom_label_4
 152018,base,base
 152019,base,base
 152020,base,base
-152028,base,Age of Sigmar
+152028,base,exclude
 152029,base,Age of Sigmar
 152030,base,Age of Sigmar
 152031,base,Age of Sigmar
 152033,base,base
 152034,base,base
 152035,base,base
-152036,base,base
+152036,base,Warhammer Underworlds
 152037,base,base
-152038,base,Warhammer 40000
-152041,base,Warhammer 40000
+152038,Warhammer 40000,Warhammer 40000
+152041,Warhammer 40000,Warhammer 40000
 152045,base,base
 152046,base,Age of Sigmar
-152047,base,Age of Sigmar
-152049,base,base
+152047,base,exclude
+152049,base,Warhammer Underworlds
 152052,base,exclude
 152053,base,exclude
 152054,base,Warhammer 40000
@@ -5941,9 +5941,9 @@ offer_id,custom_label_3,custom_label_4
 152248,base,base
 152257,base,base
 152258,base,base
-152259,base,base
-152264,base,base
-152267,base,base
+152259,base,Berserk klassicheskiy
+152264,base,Middle earth LotR
+152267,base,Middle earth LotR
 152268,base,base
 152272,Funko POP,Funko POP
 152278,base,base
@@ -5951,7 +5951,7 @@ offer_id,custom_label_3,custom_label_4
 152282,base,base
 152288,base,base
 152290,base,base
-152291,Funko POP,Funko POP
+152291,Funko POP,exclude
 152292,Funko POP,Funko POP
 152299,base,base
 152300,base,base
@@ -5960,7 +5960,7 @@ offer_id,custom_label_3,custom_label_4
 152308,base,base
 152338,base,base
 152341,base,base
-152345,base,base
+152345,base,Modeli Aviatsiya
 152346,base,base
 152351,base,base
 152353,base,base
@@ -5969,7 +5969,7 @@ offer_id,custom_label_3,custom_label_4
 152371,Funko POP,Funko POP
 152374,base,base
 152379,base,base
-152400,base,base
+152400,base,Zov Ktulkhu
 152405,base,base
 152410,base,base
 152413,base,base
@@ -6117,7 +6117,7 @@ offer_id,custom_label_3,custom_label_4
 152956,base,base
 152957,base,base
 152960,base,base
-153039,base,Kraski Vallejo
+153039,exclude,Kraski Vallejo
 153040,base,base
 153041,base,base
 153055,base,Infinity CB
@@ -6126,11 +6126,11 @@ offer_id,custom_label_3,custom_label_4
 153058,base,Infinity CB
 153059,base,Infinity CB
 153060,base,Infinity CB
-153074,base,base
+153074,Berserk klassicheskiy,Berserk klassicheskiy
 153089,base,base
 153102,Funko POP,Funko POP
-153103,Funko POP,Funko POP
-153106,Funko POP,Funko POP
+153103,Funko POP,exclude
+153106,Funko POP,exclude
 153110,base,base
 153119,Funko POP,Funko POP
 153124,base,base
@@ -6155,7 +6155,7 @@ offer_id,custom_label_3,custom_label_4
 153185,base,base
 153186,base,base
 153187,base,base
-153188,base,Age of Sigmar
+153188,base,exclude
 153189,base,Age of Sigmar
 153190,base,Age of Sigmar
 153191,base,Age of Sigmar
@@ -6189,8 +6189,8 @@ offer_id,custom_label_3,custom_label_4
 153277,base,base
 153282,base,base
 153297,base,base
-153301,base,base
-153335,base,base
+153301,base,exclude
+153335,base,Kosmicheskiy kontakt
 153340,base,base
 153344,base,base
 153369,base,base
@@ -6208,10 +6208,10 @@ offer_id,custom_label_3,custom_label_4
 153412,base,base
 153413,base,base
 153414,base,base
-153415,base,Warhammer 40000
-153416,base,Warhammer 40000
-153417,base,base
-153418,base,base
+153415,Warhammer 40000,exclude
+153416,Warhammer 40000,Warhammer 40000
+153417,base,Middle earth LotR
+153418,base,Middle earth LotR
 153427,base,base
 153428,base,base
 153431,base,base
@@ -6233,7 +6233,7 @@ offer_id,custom_label_3,custom_label_4
 153471,base,base
 153473,base,base
 153476,base,base
-153490,base,base
+153490,base,exclude
 153491,base,base
 153503,base,base
 153504,base,base
@@ -6249,9 +6249,9 @@ offer_id,custom_label_3,custom_label_4
 153542,base,Infinity CB
 153543,base,Infinity CB
 153544,base,Infinity CB
-153545,base,base
-153546,base,base
-153547,base,base
+153545,base,exclude
+153546,base,exclude
+153547,Iznanka,base
 153549,base,base
 153551,base,base
 153553,base,base
@@ -6293,8 +6293,8 @@ offer_id,custom_label_3,custom_label_4
 153664,base,base
 153665,base,base
 153670,base,base
-153673,Funko POP,Funko POP
-153681,Funko POP,Funko POP
+153673,Funko POP,exclude
+153681,Funko POP,exclude
 153691,base,base
 153694,base,base
 153700,base,base
@@ -6361,8 +6361,8 @@ offer_id,custom_label_3,custom_label_4
 154001,base,base
 154002,base,Modeli Bronetekhnika i avtotransport
 154015,base,base
-154016,base,Age of Sigmar
-154018,base,base
+154016,base,exclude
+154018,base,Warhammer Underworlds
 154019,base,Warhammer 40000
 154020,base,Warhammer 40000
 154022,base,Warhammer 40000
@@ -6418,17 +6418,17 @@ offer_id,custom_label_3,custom_label_4
 154510,base,Infinity CB
 154511,base,Infinity CB
 154512,base,Infinity CB
-154513,base,base
-154514,base,base
+154513,base,exclude
+154514,base,exclude
 154515,base,base
 154516,base,base
-154517,base,base
+154517,base,exclude
 154518,base,Infinity CB
 154519,base,Infinity CB
 154522,base,base
 154523,base,base
 154539,base,base
-154540,base,exclude
+154540,base,Zov Ktulkhu
 154542,base,base
 154543,base,base
 154544,base,exclude
@@ -6456,8 +6456,8 @@ offer_id,custom_label_3,custom_label_4
 154598,base,Bushido
 154599,base,Bushido
 154600,base,Bushido
-154601,base,Bushido
-154602,base,Bushido
+154601,base,exclude
+154602,base,exclude
 154603,base,Bushido
 154604,base,Bushido
 154606,base,base
@@ -6478,14 +6478,14 @@ offer_id,custom_label_3,custom_label_4
 154650,base,Warhammer 40000
 154651,base,Warhammer 40000
 154652,base,Warhammer 40000
-154653,base,Warhammer 40000
+154653,Warhammer 40000,Warhammer 40000
 154654,base,Warhammer 40000
-154655,base,Warhammer 40000
+154655,Warhammer 40000,Warhammer 40000
 154656,base,base
 154657,base,base
 154658,base,base
 154661,base,base
-154664,base,base
+154664,base,Berserk klassicheskiy
 154665,base,base
 154666,base,base
 154671,base,base
@@ -6515,7 +6515,7 @@ offer_id,custom_label_3,custom_label_4
 154704,base,base
 154705,base,base
 154706,base,base
-154707,base,Armiboks Safe and Sound Strike Force Box Fantasy
+154707,base,exclude
 154708,base,base
 154711,base,base
 154712,base,base
@@ -6664,12 +6664,12 @@ offer_id,custom_label_3,custom_label_4
 154990,base,base
 154991,base,base
 154992,base,base
-155125,base,base
+155125,base,Machi Koro
 155193,base,base
 160199,base,base
 160289,base,base
-161307,Magic The Gathering,base
-161308,base,base
+161307,Magic The Gathering,Magic The Gathering
+161308,base,Magic The Gathering
 161313,Magic The Gathering,base
 161314,base,base
 161341,base,base
@@ -6704,7 +6704,7 @@ offer_id,custom_label_3,custom_label_4
 173165,base,base
 174059,base,base
 174181,base,base
-174259,base,base
+174259,base,Modeli Aviatsiya
 175886,base,base
 175888,base,base
 175889,base,base
@@ -6763,7 +6763,7 @@ offer_id,custom_label_3,custom_label_4
 176003,base,base
 176004,base,base
 176005,base,base
-176006,base,Age of Sigmar
+176006,base,exclude
 176007,base,Age of Sigmar
 176008,base,Age of Sigmar
 176009,base,Age of Sigmar
@@ -6771,8 +6771,8 @@ offer_id,custom_label_3,custom_label_4
 176012,base,exclude
 176013,base,exclude
 176014,base,exclude
-176015,base,base
-176017,base,base
+176015,base,Necromunda
+176017,base,Necromunda
 176023,base,base
 176024,base,base
 176037,base,base
@@ -6858,11 +6858,11 @@ offer_id,custom_label_3,custom_label_4
 176332,base,base
 176336,base,base
 176338,base,base
-176345,base,base
+176345,base,Middle earth LotR
 176346,base,base
 176358,base,Kraski Vallejo
 176359,base,base
-176361,base,Kraski Vallejo
+176361,exclude,Kraski Vallejo
 176362,base,Kraski Vallejo
 176363,base,base
 176364,base,base
@@ -6888,7 +6888,7 @@ offer_id,custom_label_3,custom_label_4
 176464,base,base
 176465,base,base
 176468,base,base
-176477,base,base
+176477,base,exclude
 176479,base,base
 176490,base,base
 176491,base,base
@@ -6910,7 +6910,7 @@ offer_id,custom_label_3,custom_label_4
 176534,base,Modeli Bronetekhnika i avtotransport
 176535,base,base
 176536,base,base
-176537,base,base
+176537,base,Modeli Aviatsiya
 176538,base,base
 176539,base,base
 176546,base,base
@@ -6955,7 +6955,7 @@ offer_id,custom_label_3,custom_label_4
 176648,base,Modeli Bronetekhnika i avtotransport
 176650,base,Modeli Bronetekhnika i avtotransport
 176651,base,base
-176652,base,base
+176652,base,Modeli Aviatsiya
 176653,base,base
 176654,base,base
 176655,base,Modeli Bronetekhnika i avtotransport
@@ -6991,7 +6991,7 @@ offer_id,custom_label_3,custom_label_4
 176752,base,base
 176753,base,Berserk Geroi
 176754,base,Berserk Geroi
-176755,base,Berserk Geroi
+176755,Berserk Geroi,Berserk Geroi
 176759,base,Warhammer 40000
 176760,base,Warhammer 40000
 176762,base,Warhammer 40000
@@ -7009,7 +7009,7 @@ offer_id,custom_label_3,custom_label_4
 176778,base,base
 176781,base,base
 176782,base,Infinity CB
-176783,base,base
+176783,base,exclude
 176784,base,base
 176785,base,Infinity CB
 176786,base,base
@@ -7061,8 +7061,8 @@ offer_id,custom_label_3,custom_label_4
 177020,base,base
 177033,base,base
 177039,base,base
-177040,base,base
-177041,base,base
+177040,base,Pathfinder
+177041,base,Pathfinder
 177042,base,base
 177070,base,base
 177074,base,base
@@ -7189,14 +7189,14 @@ offer_id,custom_label_3,custom_label_4
 177483,base,base
 177485,base,base
 177489,base,Age of Sigmar
-177490,base,Age of Sigmar
-177491,base,Age of Sigmar
-177492,base,Age of Sigmar
-177493,base,Age of Sigmar
+177490,base,exclude
+177491,base,exclude
+177492,base,exclude
+177493,base,exclude
 177494,base,Age of Sigmar
 177495,base,Age of Sigmar
 177496,base,base
-177498,base,base
+177498,base,Warhammer Underworlds
 177499,base,Bushido
 177502,base,Bushido
 177503,base,Bushido
@@ -7209,7 +7209,7 @@ offer_id,custom_label_3,custom_label_4
 177528,base,base
 177529,base,base
 177534,base,base
-177535,base,base
+177535,base,Kraski AK Interactive
 177536,base,base
 177537,base,base
 177540,base,base
@@ -7219,9 +7219,9 @@ offer_id,custom_label_3,custom_label_4
 177549,base,base
 177550,base,base
 177555,base,base
-177557,base,base
+177557,base,Kraski AK Interactive
 177558,base,base
-177559,base,base
+177559,base,Kraski AK Interactive
 177566,base,base
 177568,base,base
 177570,base,base
@@ -7230,21 +7230,21 @@ offer_id,custom_label_3,custom_label_4
 177575,base,base
 177577,base,base
 177580,base,base
-177581,base,base
+177581,base,Kraski AK Interactive
 177582,base,base
-177583,base,base
-177584,base,base
-177586,base,base
-177623,base,base
+177583,base,Kraski AK Interactive
+177584,base,Kraski AK Interactive
+177586,base,Kraski AK Interactive
+177623,base,Kraski AK Interactive
 177624,base,base
 177626,base,base
 177627,base,base
 177628,base,base
-177631,base,base
+177631,base,Kraski AK Interactive
 177635,base,base
 177636,base,base
 177638,base,base
-177640,base,base
+177640,base,Kraski AK Interactive
 177641,base,base
 177642,base,base
 177643,base,base
@@ -7254,8 +7254,8 @@ offer_id,custom_label_3,custom_label_4
 177649,base,base
 177650,base,base
 177651,base,base
-177652,base,base
-177653,base,base
+177652,base,Kraski AK Interactive
+177653,base,Kraski AK Interactive
 177654,base,base
 177656,base,base
 177658,base,base
@@ -7272,9 +7272,9 @@ offer_id,custom_label_3,custom_label_4
 177675,base,base
 177676,base,base
 177679,base,base
-177680,base,base
+177680,base,Kraski AK Interactive
 177684,base,base
-177685,base,base
+177685,base,Kraski AK Interactive
 177686,base,base
 177687,base,base
 177688,base,base
@@ -7285,7 +7285,7 @@ offer_id,custom_label_3,custom_label_4
 177694,base,base
 177695,base,base
 177696,base,base
-177697,base,base
+177697,base,Kraski AK Interactive
 177705,base,base
 177707,base,base
 177710,base,base
@@ -7304,20 +7304,20 @@ offer_id,custom_label_3,custom_label_4
 177726,base,base
 177727,base,base
 177728,base,base
-177736,base,base
-177743,base,base
+177736,base,Kraski AK Interactive
+177743,base,Kraski AK Interactive
 177744,base,base
 177745,base,base
-177747,base,base
+177747,base,Kraski AK Interactive
 177748,base,base
-177749,base,base
+177749,base,Kraski AK Interactive
 177750,base,base
 177754,base,base
 177760,base,base
 177764,base,base
 177765,base,base
 177766,base,base
-177767,base,base
+177767,base,Kraski AK Interactive
 177768,base,base
 177770,base,base
 177776,base,base
@@ -7351,20 +7351,20 @@ offer_id,custom_label_3,custom_label_4
 177817,base,base
 177818,base,base
 177819,base,base
-177820,base,base
-177821,base,base
+177820,base,Kraski AK Interactive
+177821,base,Kraski AK Interactive
 177822,base,base
 177823,base,base
 177825,base,base
 177826,base,base
 177827,base,base
-177828,base,base
-177829,base,base
-177834,base,base
-177840,base,base
+177828,base,Kraski AK Interactive
+177829,base,Kraski AK Interactive
+177834,base,Kraski AK Interactive
+177840,base,Kraski AK Interactive
 177846,base,base
 177848,base,base
-177850,Funko POP,Funko POP
+177850,Funko POP,exclude
 177858,base,base
 177864,base,Modeli Bronetekhnika i avtotransport
 177870,base,base
@@ -7388,7 +7388,7 @@ offer_id,custom_label_3,custom_label_4
 177913,base,base
 177914,base,base
 177915,base,base
-177916,base,base
+177916,base,exclude
 177917,base,base
 177918,base,Infinity CB
 177919,base,Infinity CB
@@ -7438,11 +7438,11 @@ offer_id,custom_label_3,custom_label_4
 178007,base,base
 178008,base,base
 178009,base,base
-178010,base,Age of Sigmar
-178011,base,Age of Sigmar
-178014,base,Age of Sigmar
+178010,base,exclude
+178011,base,exclude
+178014,base,exclude
 178016,base,base
-178018,base,base
+178018,base,Middle earth LotR
 178019,base,base
 178020,base,base
 178025,base,Warhammer 40000
@@ -7451,9 +7451,9 @@ offer_id,custom_label_3,custom_label_4
 178030,base,base
 178032,base,base
 178034,base,base
-178041,base,exclude
+178041,base,Zov Ktulkhu
 178044,Zombitsid,Zombitsid
-178045,Zombitsid,Zombitsid
+178045,Zombitsid,exclude
 178046,Zombitsid,Zombitsid
 178047,Zombitsid,Zombitsid
 178048,Zombitsid,Zombitsid
@@ -7491,7 +7491,7 @@ offer_id,custom_label_3,custom_label_4
 178141,base,base
 178148,base,base
 178150,base,base
-178162,base,base
+178162,base,Pathfinder
 178164,base,base
 178170,base,base
 178173,base,base
@@ -7639,12 +7639,12 @@ offer_id,custom_label_3,custom_label_4
 178410,base,base
 178417,base,base
 178418,base,base
-178419,base,base
-178420,base,base
-178421,base,base
-178423,base,base
+178419,base,Modeli Aviatsiya
+178420,base,Modeli Aviatsiya
+178421,base,Modeli Aviatsiya
+178423,base,Modeli Aviatsiya
 178424,base,base
-178426,base,base
+178426,base,Modeli Aviatsiya
 178427,base,Modeli Bronetekhnika i avtotransport
 178428,base,base
 178429,base,base
@@ -7660,30 +7660,30 @@ offer_id,custom_label_3,custom_label_4
 178439,base,Modeli Bronetekhnika i avtotransport
 178440,base,base
 178441,base,base
-178442,base,base
-178443,base,base
+178442,base,Modeli Aviatsiya
+178443,base,Modeli Aviatsiya
 178444,base,base
 178445,base,base
 178446,base,base
 178447,base,base
 178448,base,base
-178449,base,base
+178449,base,Modeli Aviatsiya
 178450,base,base
-178451,base,base
+178451,base,Modeli Aviatsiya
 178453,base,base
-178454,base,base
+178454,base,Modeli Aviatsiya
 178455,base,base
 178456,base,base
 178457,base,base
 178458,base,base
 178459,base,base
-178460,base,base
+178460,base,Modeli Aviatsiya
 178461,base,base
 178462,base,base
 178463,base,base
 178464,base,base
 178466,base,base
-178467,base,base
+178467,base,Modeli Aviatsiya
 178468,base,base
 178470,base,base
 178471,base,base
@@ -7700,18 +7700,18 @@ offer_id,custom_label_3,custom_label_4
 178487,base,base
 178488,base,base
 178489,base,base
-178490,base,base
-178491,base,base
+178490,base,Modeli Aviatsiya
+178491,base,Modeli Aviatsiya
 178492,base,base
 178493,base,base
-178494,base,base
-178495,base,base
-178497,base,base
+178494,base,Modeli Aviatsiya
+178495,base,Modeli Aviatsiya
+178497,base,Modeli Aviatsiya
 178498,base,base
 178499,base,base
 178500,base,base
 178501,base,base
-178502,base,base
+178502,base,Modeli Aviatsiya
 178503,base,base
 178504,base,base
 178505,base,base
@@ -7720,17 +7720,17 @@ offer_id,custom_label_3,custom_label_4
 178508,base,Modeli Bronetekhnika i avtotransport
 178509,base,base
 178510,base,base
-178511,base,base
+178511,base,Modeli Aviatsiya
 178512,base,base
 178513,base,base
-178514,base,base
+178514,base,Modeli Aviatsiya
 178515,base,base
 178516,base,base
 178517,base,base
 178518,base,base
 178519,base,base
 178520,base,base
-178521,base,base
+178521,base,Modeli Aviatsiya
 178522,base,base
 178523,base,base
 178524,base,base
@@ -7907,15 +7907,15 @@ offer_id,custom_label_3,custom_label_4
 178757,base,base
 178759,base,base
 178760,base,base
-178761,base,base
-178762,base,base
+178761,base,Effektivnye tovary
+178762,base,exclude
 178763,base,base
 178764,base,base
 178765,base,base
 178788,base,base
 178789,base,base
 178790,base,base
-178791,base,base
+178791,base,Geroi
 178794,base,base
 178796,base,base
 178797,base,base
@@ -7935,7 +7935,7 @@ offer_id,custom_label_3,custom_label_4
 178990,base,base
 178991,base,base
 179001,base,exclude
-179006,base,base
+179006,base,Kosmicheskiy kontakt
 179020,base,base
 179030,base,base
 179031,base,base
@@ -7957,7 +7957,7 @@ offer_id,custom_label_3,custom_label_4
 179075,base,base
 179078,base,base
 179079,base,base
-179080,base,base
+179080,base,exclude
 179082,base,base
 179090,base,base
 179091,base,base
@@ -8026,7 +8026,7 @@ offer_id,custom_label_3,custom_label_4
 179212,base,base
 179213,base,base
 179214,base,base
-179224,Funko POP,Funko POP
+179224,Funko POP,exclude
 179227,base,base
 179228,Funko POP,Funko POP
 179231,base,base
@@ -8043,8 +8043,8 @@ offer_id,custom_label_3,custom_label_4
 179258,base,base
 179266,base,base
 179267,base,base
-179285,base,base
-179288,base,base
+179285,Berserk klassicheskiy,Berserk klassicheskiy
+179288,base,Geroi
 179291,base,base
 179292,Everdell,Everdell
 179293,base,base
@@ -8065,7 +8065,7 @@ offer_id,custom_label_3,custom_label_4
 179338,base,Warhammer 40000
 179339,base,Warhammer 40000
 179340,base,Warhammer 40000
-179341,base,Warhammer 40000
+179341,base,exclude
 179342,base,Warhammer 40000
 179343,base,Warhammer 40000
 179344,base,Warhammer 40000
@@ -8092,13 +8092,13 @@ offer_id,custom_label_3,custom_label_4
 179391,base,Infinity CB
 179392,base,Infinity CB
 179393,base,base
-179394,base,base
-179395,base,base
+179394,base,exclude
+179395,base,exclude
 179396,base,base
 179397,base,base
 179398,base,base
 179399,base,base
-179400,base,base
+179400,base,exclude
 179401,base,Infinity CB
 179402,base,Infinity CB
 179403,base,base
@@ -8152,7 +8152,7 @@ offer_id,custom_label_3,custom_label_4
 179475,base,base
 179476,base,base
 179479,base,base
-179480,base,base
+179480,base,exclude
 179482,base,Malifaux
 179483,base,base
 179493,base,base
@@ -8165,17 +8165,17 @@ offer_id,custom_label_3,custom_label_4
 179517,base,base
 179540,base,Bushido
 179541,base,Bushido
-179542,base,Bushido
-179543,base,Bushido
+179542,base,exclude
+179543,base,exclude
 179544,base,Bushido
 179545,base,Bushido
 179546,base,Bushido
-179547,base,Bushido
-179548,base,Bushido
+179547,base,exclude
+179548,base,exclude
 179550,base,Bushido
 179551,base,Bushido
 179552,base,Bushido
-179553,base,Bushido
+179553,base,exclude
 179554,base,Bushido
 179586,base,base
 179588,base,base
@@ -8199,7 +8199,7 @@ offer_id,custom_label_3,custom_label_4
 179616,base,base
 179617,base,base
 179618,base,base
-179623,Zombitsid,Zombitsid
+179623,Zombitsid,exclude
 179624,base,base
 179625,base,base
 179627,base,base
@@ -8216,10 +8216,10 @@ offer_id,custom_label_3,custom_label_4
 179655,base,base
 179661,base,base
 179662,base,base
-179665,base,base
+179665,base,Doroga Yarosti Vendetta
 179667,base,base
 179670,base,base
-179675,base,Voyny Chyornoy Rozy Vozrozhdenie
+179675,base,exclude
 179676,base,base
 179682,Zombitsid,Zombitsid
 179713,base,base
@@ -8228,7 +8228,7 @@ offer_id,custom_label_3,custom_label_4
 179758,base,base
 179760,base,base
 179762,base,base
-179764,base,Warhammer 40000
+179764,Warhammer 40000,Warhammer 40000
 179765,base,base
 179766,base,Warhammer 40000
 179767,base,Warhammer 40000
@@ -8241,10 +8241,10 @@ offer_id,custom_label_3,custom_label_4
 179775,base,Age of Sigmar
 179777,base,Age of Sigmar
 179778,base,Age of Sigmar
-179779,base,Age of Sigmar
-179780,base,Age of Sigmar
+179779,base,exclude
+179780,base,exclude
 179782,base,base
-179783,base,base
+179783,base,Warhammer Underworlds
 179784,base,base
 179785,base,base
 179786,base,base
@@ -8263,7 +8263,7 @@ offer_id,custom_label_3,custom_label_4
 179950,base,base
 179952,base,base
 179953,base,base
-179965,base,base
+179965,base,exclude
 179966,base,base
 179967,base,base
 179993,base,base
@@ -8277,7 +8277,7 @@ offer_id,custom_label_3,custom_label_4
 180010,base,base
 180011,base,base
 180012,base,base
-180013,base,base
+180013,exclude,base
 180014,base,base
 180015,base,base
 180016,base,base
@@ -8339,7 +8339,7 @@ offer_id,custom_label_3,custom_label_4
 180584,base,base
 180585,base,base
 180610,base,base
-180611,base,Warhammer 40000
+180611,base,exclude
 180612,base,Warhammer 40000
 180614,base,Warhammer 40000
 180615,base,Warhammer 40000
@@ -8362,7 +8362,7 @@ offer_id,custom_label_3,custom_label_4
 181605,base,base
 181612,base,base
 181783,base,base
-181805,base,base
+181805,exclude,base
 181808,base,base
 181836,base,base
 181917,base,base
@@ -8426,9 +8426,9 @@ offer_id,custom_label_3,custom_label_4
 183789,base,Legions Imperialis
 183791,base,Age of Sigmar
 183792,base,Age of Sigmar
-183794,base,Age of Sigmar
+183794,base,exclude
 183797,base,Age of Sigmar
-183799,base,Warhammer 40000
+183799,Warhammer 40000,Warhammer 40000
 183801,base,exclude
 183838,base,base
 183839,base,base
@@ -8443,13 +8443,13 @@ offer_id,custom_label_3,custom_label_4
 184356,base,base
 184357,base,base
 184369,base,base
-184370,base,base
+184370,base,Modeli Aviatsiya
 184371,base,base
 184372,base,Modeli Bronetekhnika i avtotransport
 184373,base,base
 184377,base,base
 184379,base,Modeli Bronetekhnika i avtotransport
-184380,base,base
+184380,base,Modeli Aviatsiya
 184381,base,Modeli Bronetekhnika i avtotransport
 184382,base,base
 184383,base,base
@@ -8458,7 +8458,7 @@ offer_id,custom_label_3,custom_label_4
 184386,base,Modeli Bronetekhnika i avtotransport
 184387,base,base
 184389,base,base
-184390,base,base
+184390,base,Modeli Aviatsiya
 184391,base,base
 184392,base,Modeli Bronetekhnika i avtotransport
 184393,base,Modeli Bronetekhnika i avtotransport
@@ -8494,7 +8494,7 @@ offer_id,custom_label_3,custom_label_4
 184428,base,base
 184429,base,base
 184430,base,base
-184431,base,base
+184431,base,Modeli Aviatsiya
 184432,base,base
 184433,base,base
 184434,base,base
@@ -8532,10 +8532,10 @@ offer_id,custom_label_3,custom_label_4
 184472,base,base
 184473,base,base
 184474,base,base
-184475,base,base
-184476,base,base
+184475,base,Modeli Aviatsiya
+184476,base,Modeli Aviatsiya
 184477,base,base
-184478,base,base
+184478,base,Modeli Aviatsiya
 184480,base,base
 184481,base,base
 184482,base,base
@@ -8547,13 +8547,13 @@ offer_id,custom_label_3,custom_label_4
 184489,base,base
 184490,base,base
 184491,base,base
-184493,base,base
+184493,base,Modeli Aviatsiya
 184494,base,base
 184495,base,base
-184496,base,base
+184496,base,Modeli Aviatsiya
 184497,base,base
 184498,base,base
-184499,base,base
+184499,base,Modeli Aviatsiya
 184500,base,Modeli Bronetekhnika i avtotransport
 184501,base,base
 184502,base,base
@@ -8592,10 +8592,10 @@ offer_id,custom_label_3,custom_label_4
 184543,base,base
 184544,base,base
 184588,base,base
-184959,Uzhas Arkhema,Uzhas Arkhema
-184962,base,Drevniy uzhas
-184963,base,Drevniy uzhas
-184964,base,Drevniy uzhas
+184959,Uzhas Arkhema,exclude
+184962,Drevniy uzhas,Drevniy uzhas
+184963,Drevniy uzhas,Drevniy uzhas
+184964,Drevniy uzhas,Drevniy uzhas
 184965,base,Warhammer 40000
 184983,base,base
 185100,base,base
@@ -8613,8 +8613,8 @@ offer_id,custom_label_3,custom_label_4
 185144,base,base
 185145,base,base
 185146,base,base
-185149,base,base
-185151,base,Warhammer 40000
+185149,base,Zhurnal Mir fantastiki
+185151,Warhammer 40000,Warhammer 40000
 185156,base,base
 185157,base,base
 185191,base,base
@@ -8623,12 +8623,12 @@ offer_id,custom_label_3,custom_label_4
 185196,base,Age of Sigmar
 185197,base,Age of Sigmar
 185199,base,Age of Sigmar
-185203,Funko POP,Funko POP
+185203,Funko POP,exclude
 185225,base,Effektivnye tovary
-185226,base,Berserk Geroi
+185226,Berserk Geroi,Berserk Geroi
 185229,base,base
-185232,base,Berserk Geroi
-185233,base,Berserk Geroi
+185232,Berserk Geroi,Berserk Geroi
+185233,Berserk Geroi,Berserk Geroi
 185238,base,base
 185325,base,base
 185328,base,base
@@ -8644,7 +8644,7 @@ offer_id,custom_label_3,custom_label_4
 185359,base,base
 185431,base,base
 185435,base,base
-185485,base,base
+185485,base,Modeli Aviatsiya
 185508,base,base
 185518,base,base
 185525,base,base
@@ -8671,11 +8671,11 @@ offer_id,custom_label_3,custom_label_4
 185668,base,base
 185858,base,base
 185860,base,base
-185918,base,base
+185918,base,Modeli Aviatsiya
 185921,base,base
 185923,base,Modeli Bronetekhnika i avtotransport
 185957,base,base
-186028,base,Berserk Geroi
+186028,Berserk Geroi,Berserk Geroi
 186029,base,base
 186099,base,base
 186101,base,base
@@ -8692,8 +8692,8 @@ offer_id,custom_label_3,custom_label_4
 186376,base,base
 186508,base,base
 186509,base,base
-186510,base,base
-186512,base,base
+186510,base,Modeli Aviatsiya
+186512,base,Modeli Aviatsiya
 186514,base,base
 186518,base,Modeli Bronetekhnika i avtotransport
 186521,base,Modeli Bronetekhnika i avtotransport
@@ -8864,15 +8864,15 @@ offer_id,custom_label_3,custom_label_4
 187130,base,base
 187131,base,base
 187132,base,base
-187166,base,Warhammer 40000
+187166,Warhammer 40000,Warhammer 40000
 187167,base,base
 187168,base,Warhammer 40000
 187169,base,base
 187171,base,base
-187172,base,Warhammer 40000
+187172,Warhammer 40000,Warhammer 40000
 187173,base,base
 187175,base,Warhammer 40000
-187176,base,Age of Sigmar
+187176,base,exclude
 187178,base,base
 187181,base,base
 187182,base,base
@@ -8976,7 +8976,7 @@ offer_id,custom_label_3,custom_label_4
 187427,base,base
 187545,base,base
 187546,base,Warhammer 40000
-187547,base,Warhammer 40000
+187547,Warhammer 40000,Warhammer 40000
 187551,base,base
 187554,base,base
 187555,base,base
@@ -9016,8 +9016,8 @@ offer_id,custom_label_3,custom_label_4
 187702,base,base
 187714,base,base
 187719,base,base
-187728,Magic The Gathering,base
-187731,Magic The Gathering,base
+187728,Magic The Gathering,Magic The Gathering
+187731,Magic The Gathering,Magic The Gathering
 187735,base,base
 187736,base,base
 187738,base,base
@@ -9035,7 +9035,7 @@ offer_id,custom_label_3,custom_label_4
 187791,base,Infinity CB
 187792,base,Infinity CB
 187793,base,Infinity CB
-187794,base,base
+187794,base,exclude
 187795,base,base
 187796,base,Infinity CB
 187799,base,Infinity CB
@@ -9044,14 +9044,14 @@ offer_id,custom_label_3,custom_label_4
 187802,base,Infinity CB
 187803,base,Infinity CB
 187804,base,Infinity CB
-187805,base,base
+187805,base,exclude
 187806,base,Infinity CB
 187807,base,base
-187808,base,base
+187808,base,exclude
 187809,base,Infinity CB
 187810,base,base
 187811,base,base
-187814,base,base
+187814,base,exclude
 187825,base,Bushido
 187826,base,Bushido
 187827,base,Bushido
@@ -9061,12 +9061,12 @@ offer_id,custom_label_3,custom_label_4
 187844,base,base
 187871,Funko POP,Funko POP
 187874,base,base
-187875,Funko POP,Funko POP
+187875,Funko POP,exclude
 187876,base,base
 187886,base,base
 187887,base,base
 187888,base,base
-187892,base,Middara
+187892,Middara,Middara
 187893,base,base
 187898,base,base
 187900,base,base
@@ -9091,15 +9091,15 @@ offer_id,custom_label_3,custom_label_4
 187992,base,base
 187995,base,base
 188006,base,base
-188007,base,Berserk Geroi
+188007,Berserk Geroi,Berserk Geroi
 188008,base,Berserk Geroi
-188009,base,Berserk Geroi
+188009,Berserk Geroi,Berserk Geroi
 188013,base,Berserk Geroi
 188014,base,base
 188015,base,base
 188023,base,base
 188031,base,base
-188032,Manchkin,base
+188032,Manchkin,exclude
 188039,base,base
 188040,base,base
 188041,base,base
@@ -9117,10 +9117,10 @@ offer_id,custom_label_3,custom_label_4
 188056,base,base
 188059,base,base
 188076,base,base
-188085,Zombi v dome,base
+188085,Zombi v dome,Zombi v dome
 188089,base,base
 188092,base,Modeli Bronetekhnika i avtotransport
-188093,base,base
+188093,base,Modeli Aviatsiya
 188108,base,base
 188124,base,base
 188129,base,base
@@ -9173,8 +9173,8 @@ offer_id,custom_label_3,custom_label_4
 188279,base,base
 188361,base,base
 188383,base,base
-188388,base,base
-188390,base,base
+188388,base,Warhammer Underworlds
+188390,base,Warhammer Underworlds
 188393,base,base
 188394,base,base
 188395,base,base
@@ -9245,12 +9245,12 @@ offer_id,custom_label_3,custom_label_4
 188834,base,Warhammer 40000
 188836,base,Warhammer 40000
 188837,base,Warhammer 40000
-188838,base,Warhammer 40000
+188838,Warhammer 40000,Warhammer 40000
 188839,base,Warhammer 40000
-188840,base,Warhammer 40000
+188840,Warhammer 40000,Warhammer 40000
 188842,base,base
 188843,base,exclude
-188847,Ticket To Ride,base
+188847,Ticket To Ride,Ticket To Ride
 188848,base,base
 188853,base,base
 188889,base,base
@@ -9274,7 +9274,7 @@ offer_id,custom_label_3,custom_label_4
 189211,base,exclude
 189212,base,base
 189233,base,base
-189251,base,Drevniy uzhas
+189251,Drevniy uzhas,Drevniy uzhas
 189272,base,base
 189276,base,base
 189277,base,base
@@ -9304,7 +9304,7 @@ offer_id,custom_label_3,custom_label_4
 189343,base,base
 189347,base,base
 189374,base,base
-189379,base,base
+189379,base,exclude
 189384,base,base
 189389,base,base
 189391,base,base
@@ -9332,7 +9332,7 @@ offer_id,custom_label_3,custom_label_4
 189477,base,base
 189478,base,base
 189479,base,base
-189483,base,base
+189483,base,Pathfinder
 189487,base,base
 189489,base,base
 189501,base,base
@@ -9341,7 +9341,7 @@ offer_id,custom_label_3,custom_label_4
 189504,base,base
 189505,base,base
 189506,base,base
-189507,base,base
+189507,base,exclude
 189508,base,base
 189509,base,Infinity CB
 189510,base,Infinity CB
@@ -9349,10 +9349,10 @@ offer_id,custom_label_3,custom_label_4
 189512,base,base
 189514,base,base
 189521,base,base
-189526,base,base
+189526,base,Pathfinder
 189527,base,base
 189530,base,base
-189537,base,base
+189537,base,Pathfinder
 189540,base,base
 189541,base,base
 189543,base,base
@@ -9381,8 +9381,8 @@ offer_id,custom_label_3,custom_label_4
 189606,base,Kraski Vallejo
 189610,base,Kraski Vallejo
 189614,base,Age of Sigmar
-189615,base,Age of Sigmar
-189616,base,Age of Sigmar
+189615,base,exclude
+189616,base,exclude
 189617,base,Age of Sigmar
 189627,base,base
 189628,base,base
@@ -9397,7 +9397,7 @@ offer_id,custom_label_3,custom_label_4
 189658,base,base
 189661,base,base
 189666,base,base
-189679,Funko POP,Funko POP
+189679,Funko POP,exclude
 189681,Funko POP,Funko POP
 189684,base,base
 189687,base,base
@@ -9409,8 +9409,8 @@ offer_id,custom_label_3,custom_label_4
 189726,base,base
 189728,base,base
 189730,base,base
-189731,base,exclude
-189741,base,base
+189731,Komitet,exclude
+189741,base,Modeli Aviatsiya
 189742,base,Modeli Bronetekhnika i avtotransport
 189744,base,base
 189746,base,base
@@ -9434,7 +9434,7 @@ offer_id,custom_label_3,custom_label_4
 190003,base,base
 190004,base,base
 190006,base,base
-190009,base,Bushido
+190009,base,exclude
 190010,base,Bushido
 190012,base,Bushido
 190018,base,Bushido
@@ -9492,18 +9492,18 @@ offer_id,custom_label_3,custom_label_4
 190186,base,base
 190187,base,base
 190190,base,Warhammer 40000
-190192,base,Warhammer 40000
-190193,base,Warhammer 40000
+190192,Warhammer 40000,Warhammer 40000
+190193,Warhammer 40000,Warhammer 40000
 190194,base,base
 190195,base,base
 190196,base,Legions Imperialis
 190198,base,base
 190199,base,base
 190200,base,base
-190202,base,base
+190202,base,Necromunda
 190203,base,base
 190204,base,base
-190205,base,base
+190205,base,Necromunda
 190215,base,base
 190236,base,base
 190237,base,base
@@ -9538,14 +9538,14 @@ offer_id,custom_label_3,custom_label_4
 190370,base,Infinity CB
 190371,base,base
 190372,base,Infinity CB
-190373,base,base
+190373,base,exclude
 190374,base,base
 190375,base,base
 190376,base,Infinity CB
 190377,base,Infinity CB
 190378,base,Infinity CB
 190379,base,base
-190380,base,base
+190380,base,exclude
 190381,base,base
 190386,base,base
 190387,base,base
@@ -9568,27 +9568,27 @@ offer_id,custom_label_3,custom_label_4
 190467,Funko POP,Funko POP
 190469,base,base
 190567,base,base
-190600,base,base
+190600,base,Kraski AK Interactive
 190602,base,base
 190605,base,base
 190606,base,base
-190611,base,base
+190611,base,Kraski AK Interactive
 190612,base,base
-190613,base,base
-190614,base,base
-190615,base,base
-190616,base,base
+190613,base,Kraski AK Interactive
+190614,base,Kraski AK Interactive
+190615,base,Kraski AK Interactive
+190616,base,Kraski AK Interactive
 190617,base,base
 190618,base,base
 190619,base,base
 190621,base,base
 190630,base,base
 190631,base,base
-190632,base,base
+190632,base,Kraski AK Interactive
 190633,base,base
 190635,base,base
 190639,base,base
-190640,base,base
+190640,base,Kraski AK Interactive
 190644,base,base
 190645,base,base
 190646,base,base
@@ -9596,7 +9596,7 @@ offer_id,custom_label_3,custom_label_4
 190651,base,base
 190652,base,base
 190654,base,base
-190657,base,base
+190657,base,Kraski AK Interactive
 190658,base,base
 190659,base,base
 190665,base,base
@@ -9604,13 +9604,13 @@ offer_id,custom_label_3,custom_label_4
 190667,base,base
 190668,base,base
 190669,base,base
-190670,base,base
+190670,base,Kraski AK Interactive
 190672,base,base
 190674,base,base
 190675,base,base
-190677,base,base
+190677,base,Kraski AK Interactive
 190678,base,base
-190684,base,base
+190684,base,Kraski AK Interactive
 190685,base,base
 190689,base,base
 190690,base,base
@@ -9621,50 +9621,50 @@ offer_id,custom_label_3,custom_label_4
 190699,base,base
 190700,base,base
 190701,base,base
-190704,base,base
+190704,base,Kraski AK Interactive
 190705,base,base
 190708,base,base
 190710,base,base
-190711,base,base
+190711,base,Kraski AK Interactive
 190712,base,base
 190714,base,base
 190715,base,base
 190718,base,base
 190720,base,base
 190722,base,base
-190723,base,base
+190723,base,Kraski AK Interactive
 190724,base,base
-190725,base,base
-190726,base,base
+190725,base,Kraski AK Interactive
+190726,base,Kraski AK Interactive
 190727,base,base
 190728,base,base
 190729,base,base
 190730,base,base
-190732,base,base
-190733,base,base
-190734,base,base
-190735,base,base
+190732,base,Kraski AK Interactive
+190733,base,Kraski AK Interactive
+190734,base,Kraski AK Interactive
+190735,base,Kraski AK Interactive
 190736,base,base
-190737,base,base
-190738,base,base
-190739,base,base
+190737,base,Kraski AK Interactive
+190738,base,Kraski AK Interactive
+190739,base,Kraski AK Interactive
 190740,base,base
-190741,base,base
-190742,base,base
-190744,base,base
-190746,base,base
+190741,base,Kraski AK Interactive
+190742,base,Kraski AK Interactive
+190744,base,Kraski AK Interactive
+190746,base,Kraski AK Interactive
 190747,base,base
 190748,base,base
-190750,base,base
-190754,base,base
-190757,base,base
+190750,base,exclude
+190754,base,Kraski AK Interactive
+190757,base,Kraski AK Interactive
 190758,base,base
 190759,base,base
-190760,base,base
+190760,base,Kraski AK Interactive
 190762,base,base
 190764,base,base
 190771,base,base
-190772,base,base
+190772,base,Kraski AK Interactive
 190774,base,base
 190775,base,base
 190776,base,base
@@ -9676,20 +9676,20 @@ offer_id,custom_label_3,custom_label_4
 190784,base,base
 190785,base,base
 190787,base,base
-190791,base,base
+190791,base,Kraski AK Interactive
 190795,base,base
 190796,base,base
-190805,base,base
+190805,base,Kraski AK Interactive
 190815,base,base
 190817,base,base
 190820,base,base
 190822,base,base
 190823,base,base
 190824,base,base
-190826,base,base
+190826,base,Kraski AK Interactive
 190829,base,base
-190832,base,base
-190833,base,base
+190832,base,Kraski AK Interactive
+190833,base,Kraski AK Interactive
 190850,base,base
 190851,base,base
 190852,base,base
@@ -9698,7 +9698,7 @@ offer_id,custom_label_3,custom_label_4
 190861,base,base
 190862,base,base
 190914,base,base
-190916,base,base
+190916,base,Zhurnal Mir fantastiki
 190923,base,base
 190934,base,base
 190935,base,base
@@ -9719,7 +9719,7 @@ offer_id,custom_label_3,custom_label_4
 191711,base,base
 191747,base,base
 191748,base,base
-191776,base,base
+191776,exclude,base
 191777,base,base
 191780,base,base
 191781,base,base
@@ -9731,13 +9731,13 @@ offer_id,custom_label_3,custom_label_4
 191802,base,base
 191804,base,base
 191805,base,base
-191806,base,base
+191806,exclude,base
 191809,base,base
 191810,base,base
 191811,base,Kraski Vallejo
-191812,base,Kraski Vallejo
+191812,exclude,Kraski Vallejo
 191813,base,base
-191814,base,Kraski Vallejo
+191814,exclude,Kraski Vallejo
 191815,base,base
 191816,base,Kraski Vallejo
 191817,base,base
@@ -9746,13 +9746,13 @@ offer_id,custom_label_3,custom_label_4
 191831,base,base
 191884,base,base
 191885,base,Age of Sigmar
-191886,base,Age of Sigmar
-191888,base,Age of Sigmar
-191889,base,Age of Sigmar
+191886,base,exclude
+191888,base,exclude
+191889,base,exclude
 191891,base,Age of Sigmar
-191894,base,Warhammer 40000
+191894,Warhammer 40000,Warhammer 40000
 191896,base,Warhammer 40000
-191897,base,Warhammer 40000
+191897,Warhammer 40000,Warhammer 40000
 191898,base,base
 191899,base,base
 191932,base,base
@@ -9828,7 +9828,7 @@ offer_id,custom_label_3,custom_label_4
 192809,base,Modeli Bronetekhnika i avtotransport
 192810,base,Modeli Bronetekhnika i avtotransport
 192811,base,base
-192816,base,base
+192816,base,Geroi
 192820,base,base
 192827,base,base
 192837,base,base
@@ -9854,17 +9854,17 @@ offer_id,custom_label_3,custom_label_4
 193225,base,base
 193230,base,base
 193231,base,base
-193232,base,base
+193232,base,Modeli Aviatsiya
 193233,base,base
 193234,base,base
 193235,base,base
-193236,base,base
+193236,base,Modeli Aviatsiya
 193238,base,base
-193239,base,base
+193239,base,Modeli Aviatsiya
 193240,base,Modeli Bronetekhnika i avtotransport
 193241,base,Modeli Bronetekhnika i avtotransport
 193242,base,Modeli Bronetekhnika i avtotransport
-193243,base,base
+193243,base,Modeli Aviatsiya
 193244,base,base
 193245,base,base
 193246,base,Modeli Bronetekhnika i avtotransport
@@ -9894,7 +9894,7 @@ offer_id,custom_label_3,custom_label_4
 193330,base,base
 193331,base,base
 193332,base,base
-193333,Everdell,Everdell
+193333,exclude,Everdell
 193334,base,base
 193335,base,base
 193340,base,base
@@ -9911,21 +9911,21 @@ offer_id,custom_label_3,custom_label_4
 193398,base,base
 193399,base,base
 193400,base,Age of Sigmar
-193401,base,Age of Sigmar
+193401,base,exclude
 193403,base,Age of Sigmar
-193404,base,Age of Sigmar
+193404,base,exclude
 193405,base,base
 193406,base,Age of Sigmar
 193407,base,Age of Sigmar
-193408,base,Age of Sigmar
-193409,base,Age of Sigmar
-193410,base,Age of Sigmar
+193408,base,exclude
+193409,base,exclude
+193410,base,exclude
 193411,base,base
 193412,base,base
 193414,base,base
 193415,base,base
 193416,base,base
-193417,base,base
+193417,base,exclude
 193418,base,base
 193419,base,base
 193421,base,base
@@ -9958,7 +9958,7 @@ offer_id,custom_label_3,custom_label_4
 193458,base,base
 193459,base,base
 193460,base,base
-193461,base,base
+193461,base,exclude
 193464,base,base
 193465,base,base
 193466,base,base
@@ -10000,10 +10000,10 @@ offer_id,custom_label_3,custom_label_4
 193531,base,base
 193540,base,base
 193554,base,Modeli Bronetekhnika i avtotransport
-193555,base,base
-193560,base,base
-193561,base,base
-193562,base,base
+193555,base,Modeli Aviatsiya
+193560,base,exclude
+193561,base,exclude
+193562,base,exclude
 193563,base,base
 193585,base,base
 193590,base,base
@@ -10021,9 +10021,9 @@ offer_id,custom_label_3,custom_label_4
 193627,base,Lordy Vaaly Svyaz Drakonov
 193631,base,base
 193632,base,base
-193635,Ticket To Ride,base
+193635,Ticket To Ride,Ticket To Ride
 193636,base,Modeli Bronetekhnika i avtotransport
-193637,base,base
+193637,base,Modeli Aviatsiya
 193700,base,base
 193702,base,base
 193703,base,base
@@ -10061,17 +10061,17 @@ offer_id,custom_label_3,custom_label_4
 195114,base,base
 195220,base,base
 195277,base,base
-195283,base,Warhammer 40000
+195283,Warhammer 40000,Warhammer 40000
 195284,base,Warhammer 40000
-195285,base,Warhammer 40000
+195285,Warhammer 40000,Warhammer 40000
 195288,base,Age of Sigmar
 195289,base,base
 195290,base,Age of Sigmar
 195291,base,Age of Sigmar
 195292,base,Age of Sigmar
-195293,base,Age of Sigmar
+195293,base,exclude
 195294,base,Age of Sigmar
-195295,base,base
+195295,base,Warhammer Underworlds
 195296,base,base
 195297,base,base
 195298,base,base
@@ -10110,26 +10110,26 @@ offer_id,custom_label_3,custom_label_4
 195850,base,Trench Crusade
 195851,base,Trench Crusade
 195852,base,Trench Crusade
-195853,base,StarCraft
+195853,StarCraft,exclude
 195854,base,StarCraft
-195855,base,StarCraft
-195856,base,StarCraft
+195855,StarCraft,StarCraft
+195856,StarCraft,StarCraft
 195857,base,StarCraft
 195858,base,StarCraft
-195859,base,StarCraft
+195859,StarCraft,StarCraft
 195861,base,StarCraft
 195862,base,StarCraft
 195863,base,StarCraft
 195864,base,StarCraft
 195865,base,StarCraft
-195867,base,StarCraft
+195867,StarCraft,StarCraft
 195868,base,StarCraft
 195869,base,StarCraft
 195870,base,base
 195873,base,base
 195874,base,base
 195883,base,Warhammer 40000
-195884,base,Warhammer 40000
+195884,Warhammer 40000,Warhammer 40000
 195885,base,Warhammer 40000
 195886,base,Warhammer 40000
 195887,base,Warhammer 40000
@@ -10138,8 +10138,8 @@ offer_id,custom_label_3,custom_label_4
 195891,base,Warhammer 40000
 195892,base,Warhammer 40000
 195893,base,Warhammer 40000
-195894,base,Warhammer 40000
-195895,base,Warhammer 40000
+195894,Warhammer 40000,Warhammer 40000
+195895,Warhammer 40000,Warhammer 40000
 195896,base,Warhammer 40000
 195898,base,Warhammer 40000
 195910,base,base
@@ -10147,7 +10147,7 @@ offer_id,custom_label_3,custom_label_4
 196358,base,base
 196359,base,base
 196360,base,base
-196369,base,base
+196369,base,exclude
 196399,base,base
 196406,base,base
 196692,base,base
@@ -10170,7 +10170,7 @@ offer_id,custom_label_3,custom_label_4
 196966,base,Infinity CB
 196967,base,Infinity CB
 196968,base,base
-196969,base,base
+196969,base,exclude
 196970,base,Infinity CB
 196971,base,Infinity CB
 196972,base,base
@@ -10194,7 +10194,7 @@ offer_id,custom_label_3,custom_label_4
 197351,Funko POP,Funko POP
 197352,Funko POP,Funko POP
 197356,base,base
-197363,Funko POP,Funko POP
+197363,Funko POP,exclude
 197365,base,base
 197377,Funko POP,Funko POP
 197380,base,base
@@ -10266,8 +10266,8 @@ offer_id,custom_label_3,custom_label_4
 197886,base,base
 197892,base,base
 197960,base,base
-198007,Dungeons and Dragons,base
-198008,Dungeons and Dragons,base
+198007,Dungeons and Dragons,exclude
+198008,Dungeons and Dragons,exclude
 198036,base,base
 198037,Funko POP,Funko POP
 198039,base,base
@@ -10291,7 +10291,7 @@ offer_id,custom_label_3,custom_label_4
 198303,base,base
 198305,base,base
 198307,base,base
-198317,base,Drevniy uzhas
+198317,Drevniy uzhas,Drevniy uzhas
 198330,base,base
 198335,base,base
 198413,Funko POP,Funko POP
@@ -10299,7 +10299,7 @@ offer_id,custom_label_3,custom_label_4
 198427,base,base
 198428,base,base
 198441,base,base
-198466,base,exclude
+198466,Komitet,Komitet
 198474,base,base
 198476,base,base
 198480,base,base
@@ -10325,13 +10325,13 @@ offer_id,custom_label_3,custom_label_4
 198533,base,base
 198546,base,base
 198610,base,Bushido
-198612,base,Bushido
+198612,base,exclude
 198613,base,Bushido
 198614,base,Bushido
 198615,base,Bushido
 198632,base,base
 198634,base,base
-198637,base,base
+198637,base,Pathfinder
 198638,base,base
 198658,base,base
 198677,base,base
@@ -10358,7 +10358,7 @@ offer_id,custom_label_3,custom_label_4
 198715,base,base
 198728,base,base
 198729,base,base
-198733,base,base
+198733,base,Blood Bowl
 198738,base,base
 198739,base,Age of Sigmar
 198741,base,Age of Sigmar
@@ -10366,17 +10366,17 @@ offer_id,custom_label_3,custom_label_4
 198743,base,Age of Sigmar
 198745,base,Age of Sigmar
 198746,base,Age of Sigmar
-198747,base,Age of Sigmar
-198748,base,Age of Sigmar
+198747,base,exclude
+198748,base,exclude
 198749,base,Age of Sigmar
 198752,base,base
 198753,base,Warhammer 40000
 198754,base,Warhammer 40000
-198755,base,Warhammer 40000
-198757,base,Warhammer 40000
+198755,Warhammer 40000,Warhammer 40000
+198757,Warhammer 40000,Warhammer 40000
 198758,base,Warhammer 40000
 198759,base,Warhammer 40000
-198760,base,Warhammer 40000
+198760,Warhammer 40000,Warhammer 40000
 198762,base,base
 198794,base,base
 198800,base,base
@@ -10396,7 +10396,7 @@ offer_id,custom_label_3,custom_label_4
 199022,base,Kovarnyy
 199030,base,base
 199040,base,base
-199041,base,base
+199041,base,Modeli Aviatsiya
 199043,base,Modeli Bronetekhnika i avtotransport
 199045,base,base
 199047,base,Modeli Bronetekhnika i avtotransport
@@ -10410,8 +10410,8 @@ offer_id,custom_label_3,custom_label_4
 199103,base,Infinity CB
 199105,base,base
 199106,base,base
-199107,base,base
-199108,base,base
+199107,base,exclude
+199108,base,exclude
 199109,base,base
 199116,base,base
 199119,base,base
@@ -10422,14 +10422,14 @@ offer_id,custom_label_3,custom_label_4
 199128,base,base
 199133,base,base
 199135,base,Bushido
-199136,base,Bushido
+199136,base,exclude
 199137,base,Bushido
 199138,base,Bushido
 199139,base,Bushido
 199141,base,Bushido
 199142,base,Bushido
-199143,base,Bushido
-199144,base,Bushido
+199143,base,exclude
+199144,base,exclude
 199145,base,Bushido
 199146,base,Bushido
 199147,base,Bushido
@@ -10446,7 +10446,7 @@ offer_id,custom_label_3,custom_label_4
 199178,base,base
 199179,base,base
 199205,base,base
-199206,base,base
+199206,base,Sumerki Imperii
 199207,base,base
 199208,base,base
 199209,base,base
@@ -10495,23 +10495,23 @@ offer_id,custom_label_3,custom_label_4
 199367,base,base
 199368,base,base
 199369,base,base
-199379,base,base
+199379,base,exclude
 199422,base,base
 199438,base,base
-199445,base,Berserk Geroi
-199447,base,base
-199448,base,base
-199449,base,base
-199450,base,base
-199451,base,base
-199452,base,base
+199445,Berserk Geroi,Berserk Geroi
+199447,base,Novoe vremya
+199448,base,Novoe vremya
+199449,base,Novoe vremya
+199450,base,Novoe vremya
+199451,base,Novoe vremya
+199452,base,Novoe vremya
 199457,base,base
-199459,base,Berserk Geroi
-199466,base,base
-199467,base,base
+199459,Berserk Geroi,Berserk Geroi
+199466,base,Novoe vremya
+199467,base,Novoe vremya
 199468,base,base
 199471,base,base
-199498,base,base
+199498,base,exclude
 199501,base,base
 199502,base,Infinity CB
 199503,base,Infinity CB
@@ -10523,11 +10523,11 @@ offer_id,custom_label_3,custom_label_4
 30512,base,base
 31039,base,base
 31040,base,base
-31458,Ticket To Ride,base
+31458,Ticket To Ride,Ticket To Ride
 31604,base,Warhammer 40000
 31627,Manchkin,base
 31768,base,base
-31772,base,base
+31772,base,exclude
 32060,base,base
 32323,base,base
 32456,base,base
@@ -10535,8 +10535,8 @@ offer_id,custom_label_3,custom_label_4
 33026,base,base
 33168,base,base
 33214,base,base
-33357,base,base
-33887,base,base
+33357,Beng,base
+33887,base,Igra Prestolov
 34819,base,base
 35905,base,base
 35970,base,base
@@ -10547,7 +10547,7 @@ offer_id,custom_label_3,custom_label_4
 36029,base,base
 36074,base,base
 36076,base,base
-36301,Manchkin,base
+36301,exclude,exclude
 36470,base,base
 36494,Manchkin,base
 36525,base,base
@@ -10560,18 +10560,18 @@ offer_id,custom_label_3,custom_label_4
 37773,base,base
 38981,Effektivnye tovary,base
 39188,base,base
-39238,Manchkin,base
+39238,Manchkin,exclude
 39344,base,base
 39353,base,base
 39487,base,base
-39507,Manchkin,base
-39637,Manchkin,base
+39507,Manchkin,exclude
+39637,Manchkin,exclude
 39654,base,base
 39655,base,base
 39656,base,base
 39658,base,base
 39746,base,base
-39755,base,base
+39755,exclude,base
 39768,base,base
 39769,base,base
 39776,base,Kraski Vallejo
@@ -10583,11 +10583,11 @@ offer_id,custom_label_3,custom_label_4
 39790,base,base
 39793,base,base
 39794,base,Kraski Vallejo
-39796,base,Kraski Vallejo
-39799,base,Kraski Vallejo
+39796,exclude,Kraski Vallejo
+39799,exclude,Kraski Vallejo
 39801,base,Kraski Vallejo
 39814,base,base
-39820,base,base
+39820,exclude,base
 39824,base,base
 39826,base,Kraski Vallejo
 39827,base,base
@@ -10595,12 +10595,12 @@ offer_id,custom_label_3,custom_label_4
 39833,base,base
 39836,base,Kraski Vallejo
 39837,base,base
-39838,base,Kraski Vallejo
+39838,exclude,Kraski Vallejo
 39839,base,base
 39841,base,base
 39842,base,Kraski Vallejo
 39844,base,Kraski Vallejo
-39845,base,Kraski Vallejo
+39845,exclude,Kraski Vallejo
 39846,base,Kraski Vallejo
 39847,base,Kraski Vallejo
 39848,base,base
@@ -10608,7 +10608,7 @@ offer_id,custom_label_3,custom_label_4
 39852,base,Kraski Vallejo
 39853,base,Kraski Vallejo
 39854,base,Kraski Vallejo
-39855,base,Kraski Vallejo
+39855,exclude,Kraski Vallejo
 39857,base,base
 39858,base,base
 39859,base,Kraski Vallejo
@@ -10633,23 +10633,23 @@ offer_id,custom_label_3,custom_label_4
 39931,base,base
 39932,base,Kraski Vallejo
 39937,base,base
-39938,base,Kraski Vallejo
+39938,exclude,Kraski Vallejo
 39947,base,base
 39948,base,Kraski Vallejo
-39949,base,Kraski Vallejo
+39949,exclude,Kraski Vallejo
 39952,base,base
 39954,base,Kraski Vallejo
 39955,base,Kraski Vallejo
 39957,base,Kraski Vallejo
 39960,base,Kraski Vallejo
-39962,base,Kraski Vallejo
+39962,exclude,Kraski Vallejo
 39963,base,base
 39964,base,base
 39966,base,base
-39967,base,Kraski Vallejo
+39967,exclude,Kraski Vallejo
 39968,base,Kraski Vallejo
 39973,base,base
-39975,base,Kraski Vallejo
+39975,exclude,Kraski Vallejo
 39977,base,base
 39979,base,Kraski Vallejo
 39983,base,Kraski Vallejo
@@ -10659,23 +10659,23 @@ offer_id,custom_label_3,custom_label_4
 40489,Manchkin,base
 40516,base,base
 40535,base,base
-40669,Manchkin,base
-40796,base,Warhammer 40000
+40669,Manchkin,exclude
+40796,Warhammer 40000,Warhammer 40000
 40974,base,base
-40993,base,base
-40994,base,base
+40993,base,Machi Koro
+40994,Beng,base
 41001,base,base
-41057,base,Drevniy uzhas
+41057,Drevniy uzhas,Drevniy uzhas
 41058,Manchkin,base
 41062,base,base
 41334,base,base
 41454,base,base
-41540,base,base
-41718,base,base
-41786,base,Warhammer 40000
+41540,Beng,base
+41718,base,Podzemelye
+41786,Warhammer 40000,Warhammer 40000
 41815,base,base
 41945,base,base
-42004,base,base
+42004,base,exclude
 42066,base,base
 42174,base,base
 42203,base,base
@@ -10684,7 +10684,7 @@ offer_id,custom_label_3,custom_label_4
 47950,base,base
 47951,base,base
 47952,base,base
-47968,base,Warhammer 40000
+47968,Warhammer 40000,Warhammer 40000
 48077,base,base
 48156,base,base
 48245,base,base
@@ -10705,15 +10705,15 @@ offer_id,custom_label_3,custom_label_4
 49174,base,base
 49743,base,base
 50136,base,base
-50141,Manchkin,base
-50142,Manchkin,base
-50143,Manchkin,base
+50141,Manchkin,exclude
+50142,Manchkin,exclude
+50143,Manchkin,exclude
 50231,base,base
 50424,Strashnye skazki,base
 50795,base,base
 50797,base,base
 50981,base,base
-51008,Manchkin,base
+51008,Manchkin,exclude
 51034,Manchkin,base
 51272,base,base
 51371,base,Kraski Vallejo
@@ -10730,11 +10730,11 @@ offer_id,custom_label_3,custom_label_4
 51929,base,base
 51932,base,base
 51940,base,base
-51953,base,base
+51953,base,Machi Koro
 52121,base,base
 52131,base,base
 52314,base,base
-52475,base,base
+52475,Beng,base
 52484,base,base
 52570,base,base
 52846,base,base
@@ -10765,7 +10765,7 @@ offer_id,custom_label_3,custom_label_4
 53890,base,exclude
 53899,base,exclude
 53940,base,base
-54060,Ticket To Ride,base
+54060,Ticket To Ride,Ticket To Ride
 54181,base,base
 54183,base,base
 54278,base,base
@@ -10779,7 +10779,7 @@ offer_id,custom_label_3,custom_label_4
 54737,base,base
 54743,base,base
 54755,base,base
-55025,base,base
+55025,base,Pathfinder
 55254,base,base
 55266,base,base
 55288,base,base
@@ -10795,7 +10795,7 @@ offer_id,custom_label_3,custom_label_4
 55770,base,base
 55815,base,base
 55816,base,base
-55866,base,base
+55866,Codenames,base
 55868,base,base
 55954,base,base
 56263,base,base
@@ -10808,7 +10808,7 @@ offer_id,custom_label_3,custom_label_4
 56376,base,base
 56416,base,base
 56417,base,base
-56423,base,Age of Sigmar
+56423,base,exclude
 56459,base,base
 56500,base,base
 56505,base,exclude
@@ -10838,16 +10838,16 @@ offer_id,custom_label_3,custom_label_4
 57475,base,base
 57515,base,base
 57652,base,exclude
-57714,Manchkin,base
-57715,Manchkin,base
+57714,Manchkin,exclude
+57715,Manchkin,exclude
 57752,base,base
 57781,base,base
 57846,base,base
 57852,Manchkin,base
-57853,Manchkin,base
+57853,Manchkin,exclude
 57873,Manchkin,base
-57918,base,base
-58102,base,Drevniy uzhas
+57918,Codenames,base
+58102,Drevniy uzhas,Drevniy uzhas
 58187,base,base
 58242,base,Age of Sigmar
 58248,base,base
@@ -10866,15 +10866,15 @@ offer_id,custom_label_3,custom_label_4
 58834,base,base
 58835,base,base
 58838,base,base
-58877,base,base
-58878,base,base
+58877,base,Igra Prestolov
+58878,base,Igra Prestolov
 58879,base,base
 58995,base,base
 59074,base,base
-59075,base,base
+59075,base,exclude
 59076,base,base
-59111,base,base
-59112,base,base
+59111,base,Pathfinder
+59112,base,Pathfinder
 59161,base,base
 59288,base,base
 59410,base,base
@@ -10895,13 +10895,13 @@ offer_id,custom_label_3,custom_label_4
 60140,base,base
 62062,base,base
 62508,base,base
-62527,base,base
+62527,base,exclude
 62565,base,base
 62566,base,base
 62630,base,Drevniy uzhas
 62830,base,base
 62921,base,base
-62990,base,base
+62990,Codenames,base
 63004,base,base
 63086,base,base
 63104,base,base
@@ -10911,9 +10911,9 @@ offer_id,custom_label_3,custom_label_4
 63267,base,base
 63329,base,base
 63341,base,base
-63367,base,base
-63519,Manchkin,base
-63591,Manchkin,base
+63367,base,Effektivnye tovary
+63519,Manchkin,exclude
+63591,Manchkin,exclude
 63612,base,base
 63657,base,base
 63663,base,base
@@ -10935,7 +10935,7 @@ offer_id,custom_label_3,custom_label_4
 65895,base,base
 65949,base,base
 66126,base,Age of Sigmar
-66228,base,base
+66228,base,exclude
 66299,base,Age of Sigmar
 66333,base,base
 66373,base,base
@@ -10944,7 +10944,7 @@ offer_id,custom_label_3,custom_label_4
 66939,base,base
 66941,base,base
 67031,base,base
-67147,base,Age of Sigmar
+67147,base,exclude
 67289,base,base
 67293,base,base
 67335,base,base
@@ -10971,21 +10971,21 @@ offer_id,custom_label_3,custom_label_4
 68355,base,base
 68358,base,base
 68364,base,Drevniy uzhas
-68375,Fallout,base
+68375,Fallout,exclude
 68457,base,base
 68495,base,base
-68502,base,base
+68502,base,exclude
 68508,base,base
 68519,base,base
 68599,base,base
-68605,base,base
+68605,base,Necromunda
 68613,base,base
 68619,base,base
 68631,base,base
 68731,base,base
 68732,base,base
 68771,base,Warhammer 40000
-68789,base,base
+68789,base,Sumerki Imperii
 68829,base,base
 68830,base,base
 68834,Strashnye skazki,base
@@ -10994,7 +10994,7 @@ offer_id,custom_label_3,custom_label_4
 68937,base,base
 69015,base,base
 69026,base,base
-69030,base,base
+69030,base,exclude
 69033,base,base
 69040,base,Effektivnye tovary
 69042,base,base
@@ -11007,13 +11007,13 @@ offer_id,custom_label_3,custom_label_4
 69086,base,base
 69088,base,base
 69089,base,base
-69090,Zombi v dome,base
-69124,base,base
-69125,base,base
-69126,base,base
-69155,base,base
+69090,Zombi v dome,Zombi v dome
+69124,base,Igra Prestolov
+69125,base,Pathfinder
+69126,base,Pathfinder
+69155,base,Pathfinder
 69156,base,base
-69157,base,base
+69157,base,Pathfinder
 69161,base,base
 69164,base,base
 69186,Uzhas Arkhema,base
@@ -11023,7 +11023,7 @@ offer_id,custom_label_3,custom_label_4
 69224,base,base
 69225,base,base
 69226,base,base
-69227,base,base
+69227,base,exclude
 69231,base,base
 69335,base,exclude
 69363,base,base
@@ -11046,19 +11046,19 @@ offer_id,custom_label_3,custom_label_4
 69593,base,base
 69595,base,base
 69638,base,base
-69643,base,base
+69643,base,Vzryvnye kotyata
 69645,base,base
 69648,base,base
 69660,base,base
-69671,base,exclude
+69671,exclude,exclude
 69771,base,base
-69780,base,base
+69780,base,Podzemelye
 69782,base,base
 69792,base,base
 69793,base,base
 69796,base,base
 69824,base,base
-69825,base,base
+69825,base,Pathfinder
 69826,base,base
 69854,base,base
 69855,base,base
@@ -11071,7 +11071,7 @@ offer_id,custom_label_3,custom_label_4
 70087,base,base
 70129,base,base
 70130,base,base
-70156,Dungeons and Dragons,base
+70156,Dungeons and Dragons,exclude
 70517,base,base
 70527,base,base
 70601,base,base
@@ -11130,7 +11130,7 @@ offer_id,custom_label_3,custom_label_4
 71717,base,base
 71798,base,base
 71883,base,base
-71935,base,base
+71935,base,Necromunda
 72120,base,base
 72122,base,base
 72159,base,base
@@ -11144,9 +11144,9 @@ offer_id,custom_label_3,custom_label_4
 72385,Manchkin,base
 72388,base,base
 72399,base,base
-72420,base,base
-72421,base,base
-72557,Karkasson,base
+72420,base,Pathfinder
+72421,base,Pathfinder
+72557,Karkasson,Karkasson
 72577,base,base
 72586,base,base
 72591,base,base
@@ -11166,38 +11166,38 @@ offer_id,custom_label_3,custom_label_4
 72773,base,base
 72784,base,base
 72803,base,base
-72808,base,Drevniy uzhas
+72808,Drevniy uzhas,Drevniy uzhas
 72813,base,base
 72814,base,Kraski Vallejo
 72819,base,Kraski Vallejo
 72822,base,base
 72824,base,base
-72825,base,Kraski Vallejo
+72825,exclude,Kraski Vallejo
 72829,base,Kraski Vallejo
-72830,base,Kraski Vallejo
-72832,base,Kraski Vallejo
+72830,exclude,Kraski Vallejo
+72832,exclude,Kraski Vallejo
 72833,base,Kraski Vallejo
 72834,base,Kraski Vallejo
 72835,base,Kraski Vallejo
 72837,base,base
 72839,base,base
 72845,base,Kraski Vallejo
-72852,Dungeons and Dragons,base
+72852,Dungeons and Dragons,exclude
 72854,base,Kraski Vallejo
 72855,base,Kraski Vallejo
 72906,base,base
 72928,base,base
-72971,base,Kraski Vallejo
-72972,base,Kraski Vallejo
+72971,exclude,Kraski Vallejo
+72972,exclude,Kraski Vallejo
 72974,base,base
 72975,base,Kraski Vallejo
 72977,base,Kraski Vallejo
 72978,base,base
 72979,base,Kraski Vallejo
-72980,base,Kraski Vallejo
+72980,exclude,Kraski Vallejo
 72992,base,Kraski Vallejo
 72993,base,base
-72995,base,Kraski Vallejo
+72995,exclude,Kraski Vallejo
 72996,base,base
 73006,base,Kraski Vallejo
 73008,base,base
@@ -11213,7 +11213,7 @@ offer_id,custom_label_3,custom_label_4
 73203,base,base
 73282,base,base
 73285,base,base
-73288,Dungeons and Dragons,base
+73288,Dungeons and Dragons,exclude
 73295,base,base
 73302,base,base
 73311,base,base
@@ -11248,10 +11248,10 @@ offer_id,custom_label_3,custom_label_4
 73688,base,base
 73698,base,base
 73702,base,base
-73730,Fallout,base
+73730,Fallout,Fallout
 73756,base,base
 73757,base,base
-73834,Karkasson,base
+73834,Karkasson,Karkasson
 73895,base,base
 73912,base,base
 73915,base,base
@@ -11268,18 +11268,18 @@ offer_id,custom_label_3,custom_label_4
 73998,base,base
 73999,base,base
 74013,base,base
-74038,Dungeons and Dragons,base
-74039,Dungeons and Dragons,base
+74038,Dungeons and Dragons,exclude
+74039,Dungeons and Dragons,exclude
 74040,Dungeons and Dragons,base
-74041,Dungeons and Dragons,base
-74042,Dungeons and Dragons,base
-74043,Dungeons and Dragons,base
-74044,Dungeons and Dragons,base
-74045,Dungeons and Dragons,base
-74058,base,base
+74041,Dungeons and Dragons,exclude
+74042,Dungeons and Dragons,exclude
+74043,Dungeons and Dragons,exclude
+74044,Dungeons and Dragons,exclude
+74045,Dungeons and Dragons,exclude
+74058,base,exclude
 74059,base,base
 74060,base,base
-74178,base,base
+74178,base,exclude
 74180,base,base
 74186,base,base
 74204,base,base
@@ -11291,19 +11291,19 @@ offer_id,custom_label_3,custom_label_4
 74327,base,base
 74346,base,base
 74352,base,base
-74356,Karkasson,base
+74356,Karkasson,Karkasson
 74358,base,base
 74361,base,base
 74478,base,base
 74484,base,base
 74495,base,base
 74530,base,base
-74531,base,base
+74531,base,Necromunda
 74532,base,base
 74562,base,base
 74564,base,base
-74570,base,base
-74606,Karkasson,base
+74570,base,Vzryvnye kotyata
+74606,Karkasson,Karkasson
 74614,base,base
 74618,base,base
 74626,base,base
@@ -11318,20 +11318,20 @@ offer_id,custom_label_3,custom_label_4
 74780,base,base
 74789,base,base
 74846,base,base
-74852,Dungeons and Dragons,base
+74852,Dungeons and Dragons,exclude
 74900,base,base
 74901,base,base
 74982,base,base
-75003,base,Age of Sigmar
+75003,base,exclude
 75085,base,base
 75092,base,exclude
-75165,Karkasson,base
+75165,Karkasson,Karkasson
 75173,base,base
 75179,Uzhas Arkhema,base
 75197,base,base
 75200,base,base
 75251,base,base
-75381,Karkasson,base
+75381,Karkasson,Karkasson
 75448,base,base
 75521,base,base
 75562,base,base
@@ -11343,7 +11343,7 @@ offer_id,custom_label_3,custom_label_4
 756385,Funko POP,Funko POP
 756387,base,base
 756391,base,base
-756396,Funko POP,Funko POP
+756396,Funko POP,exclude
 756397,Funko POP,Funko POP
 756398,base,base
 756399,Funko POP,Funko POP
@@ -11359,7 +11359,7 @@ offer_id,custom_label_3,custom_label_4
 756425,base,Modeli Bronetekhnika i avtotransport
 756426,base,base
 756428,base,base
-756430,base,base
+756430,base,Modeli Aviatsiya
 756431,base,base
 756432,base,base
 756433,base,base
@@ -11378,7 +11378,7 @@ offer_id,custom_label_3,custom_label_4
 756446,base,base
 756448,base,base
 756449,base,base
-756458,base,base
+756458,base,Modeli Aviatsiya
 756459,base,Modeli Bronetekhnika i avtotransport
 756460,base,base
 756461,base,base
@@ -11437,25 +11437,25 @@ offer_id,custom_label_3,custom_label_4
 756619,base,Malifaux
 756620,base,Malifaux
 756621,base,Malifaux
-756624,Magic The Gathering,base
-756625,Magic The Gathering,base
+756624,Magic The Gathering,Magic The Gathering
+756625,Magic The Gathering,Magic The Gathering
 756637,Zombitsid,Zombitsid
 756638,base,Malifaux
 756641,base,base
 756642,base,base
 756646,base,base
 756647,base,base
-756648,base,base
+756648,base,exclude
 756654,base,base
 756655,base,base
 756656,base,exclude
 756657,base,base
 756658,base,base
 756659,base,base
-756661,base,base
-756709,base,base
-756710,base,base
-756711,base,base
+756661,base,Kromeshnaya tma
+756709,base,Priroda
+756710,base,Priroda
+756711,base,Priroda
 75679,base,base
 75685,base,base
 75689,base,base
@@ -11463,19 +11463,19 @@ offer_id,custom_label_3,custom_label_4
 75731,base,base
 75737,Uzhas Arkhema,Uzhas Arkhema
 75743,Uzhas Arkhema,Uzhas Arkhema
-75745,Karkasson,base
+75745,Karkasson,Karkasson
 75769,base,exclude
 75791,base,base
 75797,base,base
 75806,base,base
 75898,base,base
-75899,base,base
+75899,base,Zov Ktulkhu
 75903,base,base
 75904,base,base
 75910,base,base
 75916,base,base
 75919,base,base
-75933,base,base
+75933,base,Pathfinder
 75953,base,base
 75962,base,exclude
 75968,Uzhas Arkhema,Uzhas Arkhema
@@ -11483,7 +11483,7 @@ offer_id,custom_label_3,custom_label_4
 76029,base,base
 76034,base,base
 76131,base,base
-76132,Karkasson,base
+76132,Karkasson,Karkasson
 76133,base,base
 76166,Uzhas Arkhema,Uzhas Arkhema
 76167,base,base
@@ -11522,7 +11522,7 @@ offer_id,custom_label_3,custom_label_4
 76878,base,base
 76956,base,base
 77028,Uzhas Arkhema,Uzhas Arkhema
-77114,Dungeons and Dragons,base
+77114,Dungeons and Dragons,exclude
 77130,base,base
 77132,base,base
 77143,base,base
@@ -11532,14 +11532,14 @@ offer_id,custom_label_3,custom_label_4
 77176,Karkasson,base
 77220,base,base
 77242,base,base
-77249,base,base
-77254,base,base
-77273,Karkasson,base
+77249,base,Necromunda
+77254,base,Blood Bowl
+77273,Karkasson,Karkasson
 77275,base,base
 77283,base,Warhammer 40000
 77284,base,Warhammer 40000
 77303,base,base
-77312,base,base
+77312,base,Kosmicheskiy kontakt
 77316,base,base
 77317,base,base
 77321,base,base
@@ -11547,7 +11547,7 @@ offer_id,custom_label_3,custom_label_4
 77365,base,base
 77368,base,Age of Sigmar
 77371,base,Age of Sigmar
-77372,base,Age of Sigmar
+77372,base,exclude
 77380,base,base
 77397,base,Age of Sigmar
 77398,base,base
@@ -11564,7 +11564,7 @@ offer_id,custom_label_3,custom_label_4
 77565,base,base
 77587,base,Warhammer 40000
 77588,base,Warhammer 40000
-77597,base,Warhammer 40000
+77597,Warhammer 40000,Warhammer 40000
 77598,base,Warhammer 40000
 77611,base,base
 77614,base,base
@@ -11580,11 +11580,11 @@ offer_id,custom_label_3,custom_label_4
 77803,Effektivnye tovary,base
 77806,base,base
 77815,base,base
-77824,base,Warhammer 40000
-77827,base,Warhammer 40000
+77824,Warhammer 40000,Warhammer 40000
+77827,Warhammer 40000,Warhammer 40000
 77844,base,base
-77873,base,base
-77874,base,base
+77873,base,Necromunda
+77874,base,Necromunda
 77888,base,Warhammer 40000
 77905,base,base
 77911,base,Warhammer 40000
@@ -11594,32 +11594,32 @@ offer_id,custom_label_3,custom_label_4
 78021,base,base
 78022,base,base
 78024,base,base
-78025,base,Warhammer 40000
+78025,Warhammer 40000,Warhammer 40000
 78027,base,Warhammer 40000
 78028,base,Warhammer 40000
 78029,base,Warhammer 40000
 78031,base,Warhammer 40000
-78034,base,base
+78034,base,Pathfinder
 78040,base,base
-78067,Karkasson,base
-78069,base,base
+78067,Karkasson,Karkasson
+78069,Stradayushchee Srednevekove,base
 78071,base,base
-78225,base,base
+78225,base,Blood Bowl
 78230,base,base
 78231,base,base
-78232,base,base
+78232,base,Blood Bowl
 78233,base,base
 78234,base,base
-78237,base,base
+78237,base,Blood Bowl
 78271,base,base
 78304,base,base
-78345,Dungeons and Dragons,base
+78345,Dungeons and Dragons,exclude
 78359,base,base
 78396,base,base
 78397,base,Warhammer 40000
-78399,base,Warhammer 40000
+78399,Warhammer 40000,Warhammer 40000
 78400,base,Warhammer 40000
-78402,base,Warhammer 40000
+78402,Warhammer 40000,Warhammer 40000
 78403,base,Warhammer 40000
 78404,base,base
 78405,base,Warhammer 40000
@@ -11671,51 +11671,51 @@ offer_id,custom_label_3,custom_label_4
 78642,base,base
 78690,base,base
 78740,base,base
-78806,Zombi v dome,base
-788377,Ticket To Ride,base
+78806,Zombi v dome,Zombi v dome
+788377,Ticket To Ride,Ticket To Ride
 788385,base,Malifaux
 788386,base,base
 78839,base,base
 788397,base,base
-788398,base,base
+788398,base,Geroi
 78840,base,base
-788427,Manchkin,base
+788427,Manchkin,exclude
 788433,Uzhas Arkhema,Uzhas Arkhema
 788434,Uzhas Arkhema,Uzhas Arkhema
-788437,base,base
-788438,base,base
+788437,base,Pathfinder
+788438,base,Pathfinder
 788440,base,base
-788442,base,base
+788442,base,exclude
 788451,base,base
 788460,base,base
 788462,base,base
 788463,base,base
 788467,base,base
 788468,base,base
-788470,Funko POP,Funko POP
+788470,Funko POP,exclude
 788473,base,base
 78848,base,Warhammer 40000
 78849,base,Warhammer 40000
 788546,base,base
 788547,base,base
 788548,base,base
-78855,base,base
+78855,base,Necromunda
 788554,base,exclude
 788557,base,base
-788569,base,base
+788569,base,Vremya kofe
 788574,base,base
-788577,base,base
+788577,base,exclude
 788579,base,Uzhas Arkhema
 788580,base,base
 788582,base,base
 788583,Uzhas Arkhema,Uzhas Arkhema
 788585,base,base
 788589,base,exclude
-788593,base,base
+788593,base,Podzemelye
 788594,7 Chudes,base
 788597,base,base
 788598,base,base
-788599,base,base
+788599,base,Paleo
 788600,base,base
 788601,base,base
 788603,base,base
@@ -11729,7 +11729,7 @@ offer_id,custom_label_3,custom_label_4
 788618,base,base
 788621,base,base
 788622,base,base
-788625,base,Drevniy uzhas
+788625,Drevniy uzhas,Drevniy uzhas
 788639,base,Infinity CB
 788640,base,Infinity CB
 788641,base,Infinity CB
@@ -11738,7 +11738,7 @@ offer_id,custom_label_3,custom_label_4
 788644,base,Infinity CB
 788645,base,base
 788646,base,base
-788658,base,Warhammer 40000
+788658,Warhammer 40000,Warhammer 40000
 788659,base,base
 788662,base,base
 788671,Uzhas Arkhema,exclude
@@ -11927,7 +11927,7 @@ offer_id,custom_label_3,custom_label_4
 789161,base,base
 789165,base,base
 789167,base,base
-789172,base,Drevnee znanie
+789172,base,exclude
 789181,base,base
 789183,base,base
 789184,base,base
@@ -11948,7 +11948,7 @@ offer_id,custom_label_3,custom_label_4
 78921,base,base
 789260,base,base
 789273,base,base
-789274,base,base
+789274,base,Modeli Aviatsiya
 789275,base,base
 789318,base,base
 789319,base,base
@@ -11960,11 +11960,11 @@ offer_id,custom_label_3,custom_label_4
 789326,base,base
 789328,base,base
 789329,base,base
-789330,Magic The Gathering,base
+789330,Magic The Gathering,Magic The Gathering
 789331,base,base
 789332,base,base
 789335,base,base
-789336,Magic The Gathering,base
+789336,Magic The Gathering,Magic The Gathering
 789360,base,base
 789364,base,base
 789367,base,base
@@ -12060,7 +12060,7 @@ offer_id,custom_label_3,custom_label_4
 789806,base,base
 789808,base,base
 789809,base,base
-789813,base,base
+789813,Berserk klassicheskiy,Berserk klassicheskiy
 789848,base,base
 789865,base,base
 789866,base,base
@@ -12081,14 +12081,14 @@ offer_id,custom_label_3,custom_label_4
 789884,base,base
 789885,base,base
 789887,base,base
-789888,base,Age of Sigmar
-789889,base,Age of Sigmar
-789890,base,Warhammer 40000
-789891,base,Warhammer 40000
-789893,base,Warhammer 40000
+789888,base,exclude
+789889,base,exclude
+789890,Warhammer 40000,exclude
+789891,Warhammer 40000,Warhammer 40000
+789893,Warhammer 40000,Warhammer 40000
 789896,base,Warhammer 40000
 789898,base,Warhammer 40000
-789899,base,Warhammer 40000
+789899,Warhammer 40000,Warhammer 40000
 789900,base,Warhammer 40000
 789901,base,base
 789902,base,base
@@ -12100,28 +12100,28 @@ offer_id,custom_label_3,custom_label_4
 789908,base,exclude
 789909,base,base
 789910,base,base
-789911,base,Age of Sigmar
+789911,base,exclude
 789914,base,Age of Sigmar
 789915,base,Age of Sigmar
-789916,base,Age of Sigmar
+789916,base,exclude
 789919,base,Age of Sigmar
 789920,base,Age of Sigmar
-789922,base,base
-789925,base,Age of Sigmar
+789922,base,Warhammer Underworlds
+789925,base,exclude
 789926,base,Age of Sigmar
 789927,base,Age of Sigmar
 789928,base,Age of Sigmar
-789929,base,Age of Sigmar
-789930,base,Age of Sigmar
+789929,base,exclude
+789930,base,exclude
 789931,base,Warhammer 40000
 789932,base,base
 789934,base,base
-789936,base,Warhammer 40000
-789937,base,Warhammer 40000
+789936,Warhammer 40000,Warhammer 40000
+789937,Warhammer 40000,Warhammer 40000
 789938,base,base
 789939,base,base
 789943,base,base
-789945,base,Age of Sigmar
+789945,base,exclude
 789950,base,base
 789951,base,base
 789952,base,base
@@ -12131,12 +12131,12 @@ offer_id,custom_label_3,custom_label_4
 789964,base,base
 789965,base,base
 789966,base,base
-789967,base,base
+789967,base,Kraski AK Interactive
 789968,base,base
 789969,base,base
 789970,base,base
 789971,base,base
-789972,base,base
+789972,base,Kraski AK Interactive
 789973,base,base
 789974,base,base
 789975,base,base
@@ -12145,7 +12145,7 @@ offer_id,custom_label_3,custom_label_4
 789979,base,base
 789980,base,base
 789981,base,base
-789982,base,base
+789982,base,Kraski AK Interactive
 789983,base,base
 789984,base,base
 789985,base,base
@@ -12156,7 +12156,7 @@ offer_id,custom_label_3,custom_label_4
 789994,base,base
 789995,base,base
 789996,base,Kovarnyy
-789997,base,base
+789997,base,Kraski AK Interactive
 789999,base,base
 790000,base,base
 790001,base,base
@@ -12184,7 +12184,7 @@ offer_id,custom_label_3,custom_label_4
 790025,base,base
 790026,base,base
 790027,base,base
-790028,base,base
+790028,base,Kraski AK Interactive
 79003,base,base
 790030,base,base
 790031,base,base
@@ -12211,29 +12211,29 @@ offer_id,custom_label_3,custom_label_4
 790052,base,base
 790053,base,base
 790054,base,base
-790055,base,base
+790055,base,Kraski AK Interactive
 790056,base,base
 790057,base,base
 790058,base,base
 790059,base,base
-790061,base,base
+790061,base,Kraski AK Interactive
 790062,base,base
 790063,base,base
 790067,base,base
 790068,base,base
 790069,base,base
-79007,base,base
+79007,base,Geroi
 790070,base,base
 790071,base,base
 790072,base,base
 790073,base,base
 790074,base,base
 790075,base,base
-790076,base,base
+790076,base,Kraski AK Interactive
 790077,base,base
 790078,base,base
-790079,base,base
-790080,base,base
+790079,base,Kraski AK Interactive
+790080,base,Kraski AK Interactive
 790081,base,base
 790084,base,base
 790085,base,base
@@ -12252,8 +12252,8 @@ offer_id,custom_label_3,custom_label_4
 790099,base,base
 790100,base,base
 790101,base,base
-790103,base,base
-790105,base,base
+790103,base,Kraski AK Interactive
+790105,base,Kraski AK Interactive
 790106,base,base
 790107,base,base
 790108,base,base
@@ -12289,7 +12289,7 @@ offer_id,custom_label_3,custom_label_4
 790145,base,base
 790146,base,base
 790149,base,base
-790150,base,base
+790150,base,Kraski AK Interactive
 790151,base,base
 790152,base,base
 790153,base,base
@@ -12302,7 +12302,7 @@ offer_id,custom_label_3,custom_label_4
 790160,base,base
 790161,base,base
 790162,base,base
-790163,base,base
+790163,base,Kraski AK Interactive
 790164,base,base
 790165,base,base
 790166,base,base
@@ -12327,7 +12327,7 @@ offer_id,custom_label_3,custom_label_4
 790222,base,base
 790223,base,base
 790224,base,base
-790251,base,Berserk Geroi
+790251,Berserk Geroi,Berserk Geroi
 790253,base,base
 790265,base,base
 790282,base,base
@@ -12429,7 +12429,7 @@ offer_id,custom_label_3,custom_label_4
 790587,base,base
 790588,base,base
 79063,base,Warhammer 40000
-79070,Magic The Gathering,base
+79070,Magic The Gathering,Magic The Gathering
 79086,base,base
 79088,base,base
 79090,base,base
@@ -12446,7 +12446,7 @@ offer_id,custom_label_3,custom_label_4
 790953,base,Infinity CB
 790954,base,Infinity CB
 790956,base,base
-790957,base,base
+790957,base,exclude
 790958,base,base
 790959,base,base
 790960,base,base
@@ -12459,7 +12459,7 @@ offer_id,custom_label_3,custom_label_4
 790973,base,base
 790974,base,base
 790979,base,base
-790982,Funko POP,Funko POP
+790982,Funko POP,exclude
 790986,base,Funko POP
 790987,Funko POP,Funko POP
 790993,base,base
@@ -12520,7 +12520,7 @@ offer_id,custom_label_3,custom_label_4
 791176,base,Heroes of Might and Magic III The Board Game
 791177,base,Heroes of Might and Magic III The Board Game
 791178,base,Heroes of Might and Magic III The Board Game
-791179,base,base
+791179,base,exclude
 791180,base,base
 791204,base,Trench Crusade
 791207,base,base
@@ -12556,7 +12556,7 @@ offer_id,custom_label_3,custom_label_4
 791317,base,base
 791328,base,base
 791330,base,base
-791331,base,base
+791331,base,Geroi
 791332,base,base
 791342,base,base
 79136,base,Warhammer 40000
@@ -12592,7 +12592,7 @@ offer_id,custom_label_3,custom_label_4
 791468,base,base
 791469,base,base
 791503,Magic The Gathering,base
-791505,Magic The Gathering,base
+791505,Magic The Gathering,Magic The Gathering
 791506,Magic The Gathering,base
 791512,base,base
 791513,base,exclude
@@ -12640,15 +12640,15 @@ offer_id,custom_label_3,custom_label_4
 791710,base,Infinity CB
 791711,base,Infinity CB
 791712,base,Infinity CB
-791714,base,base
+791714,base,exclude
 791724,Bunker,base
 791767,base,base
 791769,base,base
-791772,base,Bushido
+791772,base,exclude
 791773,base,Bushido
 791774,base,Bushido
 791775,base,Bushido
-791776,base,Bushido
+791776,base,exclude
 791777,Everdell,Everdell
 791778,Everdell,Everdell
 791787,base,base
@@ -12661,7 +12661,7 @@ offer_id,custom_label_3,custom_label_4
 791819,base,base
 791824,base,base
 791826,base,base
-791829,Fallout,base
+791829,Fallout,Fallout
 791843,base,base
 791850,base,base
 791851,base,base
@@ -12744,7 +12744,7 @@ offer_id,custom_label_3,custom_label_4
 792098,base,base
 792099,base,base
 792100,base,base
-792104,base,base
+792104,base,Modeli Aviatsiya
 792105,base,base
 792106,base,base
 792107,base,base
@@ -12891,42 +12891,42 @@ offer_id,custom_label_3,custom_label_4
 792798,base,base
 792802,base,base
 792805,base,Warhammer 40000
-792806,base,base
+792806,base,exclude
 792807,base,base
 792808,base,base
-792809,base,base
+792809,base,Necromunda
 792811,base,Legions Imperialis
-792812,base,base
-792813,base,base
-792814,base,base
+792812,base,Necromunda
+792813,base,Necromunda
+792814,base,Necromunda
 792815,base,base
 792816,base,base
-792817,base,base
+792817,base,Necromunda
 792818,base,base
 792819,base,base
 792820,base,base
 792821,base,base
 792822,base,exclude
 792823,base,Warhammer 40000
-792824,base,Warhammer 40000
+792824,Warhammer 40000,Warhammer 40000
 792825,base,Warhammer 40000
-792826,base,Warhammer 40000
+792826,Warhammer 40000,Warhammer 40000
 792827,base,Warhammer 40000
 792829,base,Warhammer 40000
 792830,base,base
 792831,base,base
-792832,base,base
+792832,base,exclude
 792836,base,exclude
 792953,base,base
 793017,base,base
 793020,base,base
-793021,base,base
+793021,base,exclude
 793023,base,base
 793024,base,base
 793025,base,base
 793026,base,base
 793027,base,base
-793028,Manchkin,base
+793028,exclude,exclude
 793029,base,base
 793031,base,base
 793033,base,base
@@ -12975,33 +12975,33 @@ offer_id,custom_label_3,custom_label_4
 793163,base,base
 793164,base,base
 793173,base,Warhammer 40000
-793174,base,base
-793176,base,Warhammer 40000
+793174,base,exclude
+793176,Warhammer 40000,exclude
 793177,base,Warhammer 40000
 793178,base,base
 793179,base,base
 793180,base,base
 793181,base,base
-793183,base,Warhammer 40000
-793184,base,Warhammer 40000
-793185,base,Warhammer 40000
-793186,base,Warhammer 40000
+793183,Warhammer 40000,Warhammer 40000
+793184,Warhammer 40000,exclude
+793185,Warhammer 40000,Warhammer 40000
+793186,Warhammer 40000,Warhammer 40000
 793187,base,Warhammer 40000
 793188,base,Warhammer 40000
-793189,base,base
-793190,base,base
-793194,base,base
-793195,base,base
-793196,base,Warhammer 40000
-793197,base,Warhammer 40000
-793198,base,Warhammer 40000
+793189,base,Necromunda
+793190,base,Necromunda
+793194,base,Middle earth LotR
+793195,base,Middle earth LotR
+793196,Warhammer 40000,Warhammer 40000
+793197,Warhammer 40000,Warhammer 40000
+793198,Warhammer 40000,Warhammer 40000
 793199,base,Warhammer 40000
 793200,base,Warhammer 40000
 793201,base,Age of Sigmar
 793202,base,Age of Sigmar
 793203,base,Age of Sigmar
 793204,base,Age of Sigmar
-793205,base,Age of Sigmar
+793205,base,exclude
 793207,base,Age of Sigmar
 793208,base,Age of Sigmar
 793209,base,Age of Sigmar
@@ -13011,12 +13011,12 @@ offer_id,custom_label_3,custom_label_4
 793220,base,base
 793221,base,base
 793222,base,base
-793223,base,exclude
+793223,Warhammer 40000,exclude
 793227,base,base
 793228,base,base
-793229,base,Warhammer 40000
+793229,Warhammer 40000,Warhammer 40000
 793231,base,base
-793232,base,base
+793232,base,Necromunda
 793233,base,base
 793235,base,base
 793237,base,base
@@ -13038,9 +13038,9 @@ offer_id,custom_label_3,custom_label_4
 793365,base,Infinity CB
 793366,base,Infinity CB
 793367,base,Infinity CB
-793368,base,base
-793369,base,base
-793370,base,base
+793368,base,exclude
+793369,base,exclude
+793370,base,exclude
 793371,base,base
 793373,base,base
 793386,base,base
@@ -13102,17 +13102,17 @@ offer_id,custom_label_3,custom_label_4
 793606,base,base
 793642,base,base
 793643,base,base
-793644,base,base
+793644,base,Berserk klassicheskiy
 793645,base,base
-793647,base,Drevnee znanie
+793647,base,exclude
 793656,base,base
-793685,base,exclude
+793685,base,Komitet
 79370,base,Warhammer 40000
 79371,base,Warhammer 40000
 79372,base,Warhammer 40000
 793725,base,base
 79373,base,Warhammer 40000
-793764,base,base
+793764,base,exclude
 793767,base,base
 793768,base,base
 793769,base,base
@@ -13239,7 +13239,7 @@ offer_id,custom_label_3,custom_label_4
 794299,base,base
 794306,base,base
 794316,base,base
-794321,base,base
+794321,base,exclude
 794324,base,base
 794329,base,base
 794344,base,base
@@ -13257,7 +13257,7 @@ offer_id,custom_label_3,custom_label_4
 794396,base,base
 794397,base,base
 794398,base,base
-794424,Ticket To Ride,base
+794424,Ticket To Ride,Ticket To Ride
 794425,base,base
 794426,base,base
 794427,base,base
@@ -13270,7 +13270,7 @@ offer_id,custom_label_3,custom_label_4
 794434,base,base
 794435,base,Warhammer 40000
 794436,base,Warhammer 40000
-794437,base,Warhammer 40000
+794437,Warhammer 40000,Warhammer 40000
 794438,base,Warhammer 40000
 794439,base,base
 794440,base,Warhammer 40000
@@ -13278,19 +13278,19 @@ offer_id,custom_label_3,custom_label_4
 794442,base,Age of Sigmar
 794443,base,Warhammer 40000
 794444,base,Age of Sigmar
-794445,base,base
-794446,base,base
-794447,base,base
+794445,base,Middle earth LotR
+794446,base,Middle earth LotR
+794447,base,Middle earth LotR
 794448,base,base
 794449,base,Age of Sigmar
 794450,base,base
 794453,base,Age of Sigmar
-794454,base,Warhammer 40000
+794454,Warhammer 40000,Warhammer 40000
 794455,base,base
 794456,base,base
 794457,base,Warhammer 40000
 794459,base,Age of Sigmar
-794471,base,base
+794471,base,exclude
 794475,base,base
 794484,base,base
 794485,base,base
@@ -13300,11 +13300,11 @@ offer_id,custom_label_3,custom_label_4
 794492,base,base
 794493,base,base
 794494,base,base
-794495,base,Warhammer 40000
+794495,Warhammer 40000,Warhammer 40000
 794496,base,exclude
 794497,Uzhas Arkhema,Uzhas Arkhema
 794498,Uzhas Arkhema,exclude
-794502,Uzhas Arkhema,Uzhas Arkhema
+794502,Uzhas Arkhema,exclude
 794503,Uzhas Arkhema,Uzhas Arkhema
 794504,Uzhas Arkhema,exclude
 794505,base,base
@@ -13322,8 +13322,8 @@ offer_id,custom_label_3,custom_label_4
 79464,base,Warhammer 40000
 794641,base,base
 794643,base,base
-79465,base,Warhammer 40000
-794657,base,base
+79465,Warhammer 40000,Warhammer 40000
+794657,base,Vzryvnye kotyata
 794659,base,base
 79466,base,Warhammer 40000
 794660,base,base
@@ -13337,7 +13337,7 @@ offer_id,custom_label_3,custom_label_4
 794674,base,base
 794675,base,base
 794678,exclude,base
-794679,base,base
+794679,base,exclude
 794680,base,base
 794681,base,base
 794682,base,base
@@ -13352,16 +13352,16 @@ offer_id,custom_label_3,custom_label_4
 794754,base,Infinity CB
 794755,base,Infinity CB
 794756,base,Infinity CB
-794757,base,base
-794758,base,base
-794759,base,base
-794760,base,base
-794761,base,base
+794757,base,exclude
+794758,base,exclude
+794759,base,exclude
+794760,base,exclude
+794761,base,exclude
 794763,base,base
-794770,base,base
-794776,base,base
-794777,base,Warhammer 40000
-794779,base,Warhammer 40000
+794770,base,exclude
+794776,base,exclude
+794777,Warhammer 40000,Warhammer 40000
+794779,Warhammer 40000,Warhammer 40000
 794780,base,Warhammer 40000
 794781,base,base
 794782,base,base
@@ -13377,7 +13377,7 @@ offer_id,custom_label_3,custom_label_4
 794806,base,base
 794811,base,base
 794813,base,base
-79482,base,base
+79482,base,exclude
 794825,base,base
 79483,base,base
 794836,base,base
@@ -13407,17 +13407,17 @@ offer_id,custom_label_3,custom_label_4
 794917,base,base
 794920,base,base
 794921,base,StarCraft
-794922,base,StarCraft
+794922,StarCraft,StarCraft
 794923,base,StarCraft
 794924,base,base
 794925,base,base
 794926,base,base
 794927,base,base
 794928,base,base
-794929,base,base
+794929,StarCraft,base
 794934,Uzhas Arkhema,Uzhas Arkhema
 794935,Uzhas Arkhema,Uzhas Arkhema
-794946,base,base
+794946,base,Priroda
 794984,base,base
 794986,base,base
 794989,base,base
@@ -13461,7 +13461,7 @@ offer_id,custom_label_3,custom_label_4
 795244,base,base
 795245,base,base
 795246,base,base
-79525,base,Age of Sigmar
+79525,base,exclude
 795250,base,base
 795264,base,base
 795265,base,base
@@ -13480,7 +13480,7 @@ offer_id,custom_label_3,custom_label_4
 79530,base,Age of Sigmar
 795302,base,base
 795304,base,base
-79531,base,Age of Sigmar
+79531,base,exclude
 795340,base,base
 795348,base,base
 795350,base,base
@@ -13488,17 +13488,17 @@ offer_id,custom_label_3,custom_label_4
 795352,base,Berserk Geroi
 795367,base,base
 79539,base,base
-79540,base,base
-795408,base,base
+79540,base,exclude
+795408,base,exclude
 795410,base,exclude
 795412,base,base
-795511,Manchkin,base
+795511,Manchkin,exclude
 795554,base,base
-795556,base,base
+795556,base,exclude
 795562,base,base
 795563,base,base
 795591,base,base
-795592,base,base
+795592,base,exclude
 795593,base,exclude
 795601,base,base
 795609,base,exclude
@@ -13547,9 +13547,9 @@ offer_id,custom_label_3,custom_label_4
 795722,base,base
 795723,base,base
 795724,base,base
-795725,base,base
-795726,base,base
-795727,base,base
+795725,base,exclude
+795726,base,exclude
+795727,base,exclude
 795806,base,base
 795814,base,base
 795815,base,base
@@ -13587,11 +13587,11 @@ offer_id,custom_label_3,custom_label_4
 79799,base,base
 79803,base,base
 79805,base,exclude
-79807,Karkasson,base
+79807,Karkasson,Karkasson
 79811,base,base
 79812,base,base
 79847,base,base
-79867,Unmatched,base
+79867,Unmatched,Unmatched
 79885,base,Warhammer 40000
 79887,base,Warhammer 40000
 79890,base,Warhammer 40000
@@ -13606,7 +13606,7 @@ offer_id,custom_label_3,custom_label_4
 80150,base,base
 80151,base,base
 80154,base,base
-80156,Magic The Gathering,base
+80156,Magic The Gathering,Magic The Gathering
 80180,base,base
 80188,base,base
 80243,base,base
@@ -13617,8 +13617,8 @@ offer_id,custom_label_3,custom_label_4
 80440,base,base
 80441,base,base
 80443,base,base
-80460,base,Age of Sigmar
-80467,base,Age of Sigmar
+80460,base,exclude
+80467,base,exclude
 80527,base,base
 80591,base,base
 80595,base,base
@@ -13626,7 +13626,7 @@ offer_id,custom_label_3,custom_label_4
 80605,base,Warhammer 40000
 80609,Zombitsid,Zombitsid
 80610,base,base
-80646,base,Warhammer 40000
+80646,Warhammer 40000,Warhammer 40000
 80647,base,Warhammer 40000
 80648,base,Warhammer 40000
 80649,base,base
@@ -13636,8 +13636,8 @@ offer_id,custom_label_3,custom_label_4
 80653,base,Warhammer 40000
 80655,base,Warhammer 40000
 80663,base,base
-80690,Zombi v dome,base
-80721,base,base
+80690,Zombi v dome,Zombi v dome
+80721,base,Blood Bowl
 80723,base,base
 80726,base,base
 80741,base,base
@@ -13658,10 +13658,10 @@ offer_id,custom_label_3,custom_label_4
 80990,base,base
 80991,base,base
 80994,base,base
-81046,base,Warhammer 40000
+81046,Warhammer 40000,Warhammer 40000
 81050,base,Warhammer 40000
 81053,base,base
-81066,base,base
+81066,base,Sumerki Imperii
 81067,base,base
 81071,base,base
 81072,base,base
@@ -13670,10 +13670,10 @@ offer_id,custom_label_3,custom_label_4
 81086,base,Warhammer 40000
 81087,base,Warhammer 40000
 81090,base,Warhammer 40000
-81091,base,Warhammer 40000
+81091,Warhammer 40000,Warhammer 40000
 81092,base,Warhammer 40000
-81093,base,Warhammer 40000
-81095,base,Warhammer 40000
+81093,Warhammer 40000,Warhammer 40000
+81095,Warhammer 40000,Warhammer 40000
 81097,base,Warhammer 40000
 81109,base,base
 81120,base,base
@@ -13683,7 +13683,7 @@ offer_id,custom_label_3,custom_label_4
 81138,base,base
 81141,base,base
 81149,base,base
-81151,base,base
+81151,base,Necromunda
 81152,base,base
 81153,base,base
 81157,base,base
@@ -13712,7 +13712,7 @@ offer_id,custom_label_3,custom_label_4
 81197,base,base
 81201,base,base
 81204,base,base
-81209,base,base
+81209,base,Pathfinder
 81304,base,Warhammer 40000
 81306,base,Warhammer 40000
 81307,base,Warhammer 40000
@@ -13726,14 +13726,14 @@ offer_id,custom_label_3,custom_label_4
 81344,base,Warhammer 40000
 81345,base,base
 81346,base,Warhammer 40000
-81347,base,Warhammer 40000
-81348,base,base
+81347,Warhammer 40000,Warhammer 40000
+81348,base,Pathfinder
 81351,base,base
 81363,base,base
-81367,base,Age of Sigmar
+81367,base,exclude
 81423,base,exclude
-81454,base,Warhammer 40000
-81455,base,Warhammer 40000
+81454,Warhammer 40000,Warhammer 40000
+81455,Warhammer 40000,Warhammer 40000
 81456,base,Warhammer 40000
 81457,base,Warhammer 40000
 81458,base,Warhammer 40000
@@ -13744,7 +13744,7 @@ offer_id,custom_label_3,custom_label_4
 81525,base,base
 81576,base,base
 81735,base,base
-81755,base,base
+81755,base,exclude
 81758,base,Age of Sigmar
 81759,base,base
 81761,base,base
@@ -13755,8 +13755,8 @@ offer_id,custom_label_3,custom_label_4
 81786,base,base
 81789,base,base
 81806,base,base
-81807,base,base
-81808,base,Warhammer 40000
+81807,base,Blood Bowl
+81808,Warhammer 40000,Warhammer 40000
 81810,base,base
 81811,base,Warhammer 40000
 81825,base,base
@@ -13777,31 +13777,31 @@ offer_id,custom_label_3,custom_label_4
 82286,base,Warhammer 40000
 82292,Everdell,Everdell
 82300,base,Warhammer 40000
-82301,base,Warhammer 40000
+82301,Warhammer 40000,Warhammer 40000
 82315,base,base
 82320,base,base
 82324,base,base
 82325,base,base
-82363,base,Warhammer 40000
-82364,base,Warhammer 40000
+82363,Warhammer 40000,Warhammer 40000
+82364,Warhammer 40000,Warhammer 40000
 82365,base,Warhammer 40000
 82366,base,Warhammer 40000
-82369,base,Warhammer 40000
-82370,base,Warhammer 40000
+82369,Warhammer 40000,Warhammer 40000
+82370,Warhammer 40000,Warhammer 40000
 82371,base,Warhammer 40000
 82372,base,Warhammer 40000
-82373,base,Warhammer 40000
+82373,Warhammer 40000,Warhammer 40000
 82386,base,base
 82388,base,base
 82390,base,base
 82395,base,base
 82396,base,base
 82437,base,base
-82440,base,base
+82440,base,Paleo
 82478,base,base
 82480,base,base
 82495,base,base
-82512,base,base
+82512,base,Pathfinder
 82518,base,base
 82522,base,base
 82612,base,base
@@ -13819,7 +13819,7 @@ offer_id,custom_label_3,custom_label_4
 82662,base,base
 82663,base,base
 82667,base,Warhammer 40000
-82669,base,Warhammer 40000
+82669,Warhammer 40000,Warhammer 40000
 82670,base,Warhammer 40000
 82743,base,base
 82747,base,base
@@ -13827,9 +13827,9 @@ offer_id,custom_label_3,custom_label_4
 82750,base,base
 82769,base,base
 82783,base,Warhammer 40000
-82789,base,Warhammer 40000
+82789,Warhammer 40000,Warhammer 40000
 82790,base,Warhammer 40000
-82791,base,Warhammer 40000
+82791,Warhammer 40000,Warhammer 40000
 82792,base,Warhammer 40000
 82796,base,base
 82831,base,base
@@ -13837,10 +13837,10 @@ offer_id,custom_label_3,custom_label_4
 82837,base,base
 82840,base,base
 82863,Gloomhaven Mrachnaya gavan,base
-82865,base,base
+82865,base,Pathfinder
 82883,base,base
-82914,base,Age of Sigmar
-82916,base,Age of Sigmar
+82914,base,exclude
+82916,base,exclude
 82922,base,Age of Sigmar
 82927,base,base
 82939,base,base
@@ -13873,13 +13873,13 @@ offer_id,custom_label_3,custom_label_4
 83396,base,base
 83650,base,base
 83662,base,base
-83664,base,base
+83664,base,Necromunda
 83674,base,base
 83730,base,base
 83732,base,base
 83736,base,base
 83791,base,base
-83801,base,base
+83801,base,Vzryvnye kotyata
 83817,base,base
 83819,base,base
 83828,base,base
@@ -13938,29 +13938,29 @@ offer_id,custom_label_3,custom_label_4
 84147,base,base
 84161,base,base
 84260,base,base
-84272,base,base
+84272,base,Blood Bowl
 84274,base,base
 84280,base,base
 84288,base,base
 84291,base,base
 84292,base,base
-84294,base,base
+84294,base,Blood Bowl
 84295,base,base
-84297,base,base
+84297,base,Blood Bowl
 84298,base,base
 84335,base,base
 84360,base,base
 84368,base,base
 84370,base,base
 84373,base,base
-84375,base,base
+84375,base,Warhammer Underworlds
 84378,base,base
 84379,base,base
 84401,base,base
 84403,base,base
 84405,base,base
 84431,base,base
-84440,base,base
+84440,base,Unmatched
 84447,base,base
 84448,base,base
 84483,base,Warhammer 40000
@@ -13970,7 +13970,7 @@ offer_id,custom_label_3,custom_label_4
 84526,base,base
 84527,base,base
 84534,base,base
-84557,Funko POP,Funko POP
+84557,Funko POP,exclude
 84598,base,Warhammer 40000
 84599,base,Warhammer 40000
 84621,base,base
@@ -14004,12 +14004,12 @@ offer_id,custom_label_3,custom_label_4
 85032,base,Warhammer 40000
 85033,base,Warhammer 40000
 85034,base,Warhammer 40000
-85036,base,Warhammer 40000
+85036,Warhammer 40000,Warhammer 40000
 85037,base,Warhammer 40000
-85038,base,Warhammer 40000
-85039,base,Warhammer 40000
+85038,Warhammer 40000,Warhammer 40000
+85039,Warhammer 40000,Warhammer 40000
 85368,base,base
-85478,base,base
+85478,base,Pathfinder
 85493,base,base
 85510,base,base
 85511,base,base
@@ -14017,7 +14017,7 @@ offer_id,custom_label_3,custom_label_4
 85515,base,base
 85530,base,Osobnyaki Bezumiya
 85555,base,base
-85570,base,Warhammer 40000
+85570,Warhammer 40000,Warhammer 40000
 85588,base,base
 85589,base,base
 85644,base,base
@@ -14047,11 +14047,11 @@ offer_id,custom_label_3,custom_label_4
 85757,base,base
 85759,base,base
 85760,base,base
-85788,base,base
+85788,Voskhodyashchee solntse,base
 85790,base,Age of Sigmar
 85791,base,Age of Sigmar
 85793,base,base
-85794,base,base
+85794,base,Necromunda
 85823,base,base
 85826,base,base
 85827,base,base
@@ -14060,10 +14060,10 @@ offer_id,custom_label_3,custom_label_4
 85833,base,Warhammer 40000
 85834,base,Warhammer 40000
 85835,base,Warhammer 40000
-85836,base,Warhammer 40000
+85836,Warhammer 40000,Warhammer 40000
 85838,base,Warhammer 40000
-85839,base,Warhammer 40000
-85841,base,base
+85839,Warhammer 40000,Warhammer 40000
+85841,base,Blood Bowl
 85862,base,base
 85863,base,base
 85880,base,base
@@ -14081,22 +14081,22 @@ offer_id,custom_label_3,custom_label_4
 86019,base,base
 86033,base,Warhammer 40000
 86034,base,base
-86035,base,Age of Sigmar
-86037,base,Age of Sigmar
+86035,base,exclude
+86037,base,exclude
 86038,base,Warhammer 40000
 86039,base,Warhammer 40000
 86060,base,base
-86159,base,base
+86159,base,Effektivnye tovary
 86176,base,base
 86222,base,base
 86239,base,base
 86259,base,base
 86312,base,base
 86341,base,Warhammer 40000
-86342,base,Warhammer 40000
+86342,Warhammer 40000,Warhammer 40000
 86372,base,Age of Sigmar
 86373,base,Age of Sigmar
-86375,base,Age of Sigmar
+86375,base,exclude
 86376,base,Warhammer 40000
 86379,base,Warhammer 40000
 86380,base,Warhammer 40000
@@ -14110,15 +14110,15 @@ offer_id,custom_label_3,custom_label_4
 86442,base,base
 86443,base,base
 86459,base,base
-86461,base,base
-86464,base,base
+86461,base,Zhurnal Mir fantastiki
+86464,base,Pathfinder
 86468,base,base
 86500,base,base
 86518,base,Warhammer 40000
-86519,base,Warhammer 40000
+86519,Warhammer 40000,Warhammer 40000
 86521,base,Warhammer 40000
 86522,base,Warhammer 40000
-86524,base,Warhammer 40000
+86524,Warhammer 40000,Warhammer 40000
 86525,base,Warhammer 40000
 86526,base,Warhammer 40000
 86544,base,Age of Sigmar
@@ -14135,7 +14135,7 @@ offer_id,custom_label_3,custom_label_4
 86812,base,Warhammer 40000
 86815,base,Warhammer 40000
 86888,base,base
-86896,base,Age of Sigmar
+86896,base,exclude
 86898,base,Warhammer 40000
 86899,base,Warhammer 40000
 86901,base,Warhammer 40000
@@ -14144,7 +14144,7 @@ offer_id,custom_label_3,custom_label_4
 86905,base,Warhammer 40000
 86906,base,Warhammer 40000
 86909,base,Age of Sigmar
-86931,Fallout,base
+86931,Fallout,Fallout
 86952,base,base
 86953,base,base
 86954,base,base
@@ -14162,7 +14162,7 @@ offer_id,custom_label_3,custom_label_4
 87108,base,base
 87109,base,base
 87111,base,base
-87119,base,base
+87119,base,Kosmicheskiy kontakt
 87120,base,base
 87126,base,base
 87133,base,base
@@ -14171,7 +14171,7 @@ offer_id,custom_label_3,custom_label_4
 87156,base,Warhammer 40000
 87157,base,Warhammer 40000
 87191,base,base
-87192,base,base
+87192,base,Paleo
 87207,base,Warhammer 40000
 87208,base,Warhammer 40000
 87214,base,base
@@ -14207,16 +14207,16 @@ offer_id,custom_label_3,custom_label_4
 87349,base,base
 87370,base,base
 87371,base,base
-87379,base,base
+87379,base,Zhurnal Mir fantastiki
 87423,base,base
 87455,base,Warhammer 40000
 87459,base,Warhammer 40000
-87461,base,Warhammer 40000
+87461,Warhammer 40000,Warhammer 40000
 87467,base,Age of Sigmar
 87469,base,Age of Sigmar
 87473,base,Warhammer 40000
 87475,base,Warhammer 40000
-87476,base,Warhammer 40000
+87476,Warhammer 40000,Warhammer 40000
 87477,base,Warhammer 40000
 87480,base,Warhammer 40000
 87481,base,Warhammer 40000
@@ -14235,7 +14235,7 @@ offer_id,custom_label_3,custom_label_4
 87642,base,Age of Sigmar
 87643,base,Age of Sigmar
 87644,base,Warhammer 40000
-87645,base,Warhammer 40000
+87645,Warhammer 40000,Warhammer 40000
 87647,base,Warhammer 40000
 87648,base,Warhammer 40000
 87649,base,Warhammer 40000
@@ -14255,8 +14255,8 @@ offer_id,custom_label_3,custom_label_4
 87774,base,base
 87775,base,base
 87784,base,base
-87785,Magic The Gathering,base
-87786,base,base
+87785,Magic The Gathering,Magic The Gathering
+87786,Descent,base
 87787,base,exclude
 87795,base,base
 87807,base,base
@@ -14267,7 +14267,7 @@ offer_id,custom_label_3,custom_label_4
 87836,Funko POP,Funko POP
 87837,Funko POP,Funko POP
 87844,Funko POP,Funko POP
-87850,Funko POP,Funko POP
+87850,Funko POP,exclude
 87864,base,base
 87868,Funko POP,Funko POP
 87888,Funko POP,Funko POP
@@ -14276,8 +14276,8 @@ offer_id,custom_label_3,custom_label_4
 87907,base,base
 87908,Funko POP,Funko POP
 87910,base,base
-87913,Funko POP,Funko POP
-87914,Funko POP,Funko POP
+87913,Funko POP,exclude
+87914,Funko POP,exclude
 87915,base,base
 87937,base,base
 87984,base,base
@@ -14367,7 +14367,7 @@ offer_id,custom_label_3,custom_label_4
 89047,base,base
 89053,base,base
 89234,base,base
-89242,Manchkin,base
+89242,Manchkin,exclude
 89252,base,base
 89254,base,base
 89256,base,base
@@ -14530,13 +14530,13 @@ offer_id,custom_label_3,custom_label_4
 92125,base,base
 92129,base,base
 92142,base,base
-92143,base,Warhammer 40000
+92143,Warhammer 40000,Warhammer 40000
 92144,base,base
 92148,base,Age of Sigmar
 92149,base,Age of Sigmar
 92155,base,Age of Sigmar
 92160,base,base
-92161,base,base
+92161,base,Necromunda
 92162,base,base
 92165,base,base
 92166,base,base
@@ -14548,17 +14548,17 @@ offer_id,custom_label_3,custom_label_4
 92187,base,Age of Sigmar
 92189,base,Age of Sigmar
 92190,base,Age of Sigmar
-92198,base,Warhammer 40000
+92198,Warhammer 40000,Warhammer 40000
 92199,base,Warhammer 40000
 92202,base,base
-92203,base,base
-92205,base,base
+92203,base,Necromunda
+92205,base,Warhammer Underworlds
 92215,base,Warhammer 40000
 92216,base,Warhammer 40000
 92217,base,Warhammer 40000
 92224,base,Warhammer 40000
-92225,base,Warhammer 40000
-92232,base,base
+92225,Warhammer 40000,Warhammer 40000
+92232,base,Blood Bowl
 92237,base,base
 92241,base,Age of Sigmar
 92254,base,base
@@ -14604,14 +14604,14 @@ offer_id,custom_label_3,custom_label_4
 92389,base,Warhammer 40000
 92392,base,Warhammer 40000
 92393,base,Warhammer 40000
-92395,base,Warhammer 40000
-92396,base,Warhammer 40000
-92398,base,Warhammer 40000
+92395,Warhammer 40000,Warhammer 40000
+92396,Warhammer 40000,Warhammer 40000
+92398,Warhammer 40000,Warhammer 40000
 92399,base,Warhammer 40000
 92400,base,Warhammer 40000
 92402,base,Warhammer 40000
 92403,base,Warhammer 40000
-92404,base,Warhammer 40000
+92404,Warhammer 40000,Warhammer 40000
 92407,base,Warhammer 40000
 92411,base,base
 92412,base,Age of Sigmar
@@ -14719,7 +14719,7 @@ offer_id,custom_label_3,custom_label_4
 93614,base,base
 93645,Funko POP,Funko POP
 93651,Funko POP,Funko POP
-93657,Funko POP,Funko POP
+93657,Funko POP,exclude
 93662,Funko POP,Funko POP
 93787,base,base
 93788,base,base
@@ -14743,12 +14743,12 @@ offer_id,custom_label_3,custom_label_4
 94091,base,Warhammer 40000
 94092,base,Warhammer 40000
 94093,base,Warhammer 40000
-94094,base,Warhammer 40000
+94094,Warhammer 40000,Warhammer 40000
 94095,base,Warhammer 40000
 94098,base,Age of Sigmar
-94099,base,Age of Sigmar
+94099,base,exclude
 94102,base,Age of Sigmar
-94103,base,Age of Sigmar
+94103,base,exclude
 94106,base,base
 94108,base,base
 94114,base,base
@@ -14757,12 +14757,12 @@ offer_id,custom_label_3,custom_label_4
 94128,base,base
 94131,base,exclude
 94137,base,base
-94138,base,base
+94138,base,exclude
 94175,base,base
 94176,base,base
 94178,base,base
 94194,Funko POP,Funko POP
-94195,Funko POP,Funko POP
+94195,Funko POP,exclude
 94197,base,base
 94202,Funko POP,Funko POP
 94209,Funko POP,Funko POP
@@ -14771,7 +14771,7 @@ offer_id,custom_label_3,custom_label_4
 94344,base,base
 94345,base,base
 94346,base,exclude
-94359,base,base
+94359,base,Effektivnye tovary
 94364,base,base
 94365,base,base
 94366,base,base
@@ -14785,9 +14785,9 @@ offer_id,custom_label_3,custom_label_4
 94421,base,base
 94423,base,base
 94426,base,base
-94428,Funko POP,Funko POP
+94428,Funko POP,exclude
 94480,base,base
-94489,base,base
+94489,base,Pathfinder
 94499,base,base
 94500,Uzhas Arkhema,Uzhas Arkhema
 94507,base,base
@@ -14801,14 +14801,14 @@ offer_id,custom_label_3,custom_label_4
 94567,base,base
 94572,base,base
 94574,base,base
-94577,base,base
+94577,base,exclude
 94578,base,Kovarnyy
-94579,base,base
+94579,base,exclude
 94617,base,base
 94631,base,base
 94641,base,base
 94643,base,base
-94647,base,base
+94647,base,exclude
 94653,base,base
 94689,base,base
 94701,base,base
@@ -14856,7 +14856,7 @@ offer_id,custom_label_3,custom_label_4
 94901,base,base
 94902,base,base
 94907,base,base
-94921,base,base
+94921,base,Pathfinder
 94951,base,Warhammer 40000
 94952,base,base
 94955,base,Warhammer 40000
@@ -14884,7 +14884,7 @@ offer_id,custom_label_3,custom_label_4
 95217,Funko POP,Funko POP
 95222,base,base
 95223,Funko POP,Funko POP
-95232,Funko POP,Funko POP
+95232,Funko POP,exclude
 95233,Funko POP,Funko POP
 95235,base,base
 95240,Funko POP,Funko POP
@@ -14892,9 +14892,9 @@ offer_id,custom_label_3,custom_label_4
 95248,base,base
 95250,base,base
 95251,base,base
-95271,base,base
+95271,base,exclude
 95276,base,base
-95278,base,base
+95278,base,Necromunda
 95279,base,base
 95314,base,base
 95315,base,base
@@ -14949,7 +14949,7 @@ offer_id,custom_label_3,custom_label_4
 95683,base,base
 95684,base,base
 95685,base,base
-95686,base,Age of Sigmar
+95686,base,exclude
 95699,base,base
 95717,base,base
 95720,base,base
@@ -14978,7 +14978,7 @@ offer_id,custom_label_3,custom_label_4
 95813,base,base
 95827,base,base
 95829,base,base
-95886,base,base
+95886,base,Zhurnal Mir fantastiki
 95891,base,base
 95892,base,base
 95895,base,base
@@ -14991,10 +14991,10 @@ offer_id,custom_label_3,custom_label_4
 95925,base,base
 95929,base,base
 95932,base,base
-95936,base,base
-95937,base,base
+95936,base,Pathfinder
+95937,base,Pathfinder
 95942,base,base
-95948,base,base
+95948,base,exclude
 95949,base,base
 95950,base,base
 95951,base,base
@@ -15011,10 +15011,10 @@ offer_id,custom_label_3,custom_label_4
 96002,base,Kraski Vallejo
 96003,base,base
 96004,base,base
-96005,base,Kraski Vallejo
+96005,exclude,Kraski Vallejo
 96006,base,base
 96008,base,base
-96011,base,base
+96011,exclude,base
 96012,base,base
 96013,base,base
 96014,base,base
@@ -15024,7 +15024,7 @@ offer_id,custom_label_3,custom_label_4
 96018,base,base
 96019,base,base
 96020,base,base
-96021,base,Kraski Vallejo
+96021,exclude,Kraski Vallejo
 96022,base,Kraski Vallejo
 96023,base,Kraski Vallejo
 96024,base,Kraski Vallejo
@@ -15058,12 +15058,12 @@ offer_id,custom_label_3,custom_label_4
 96073,base,base
 96076,base,Kraski Vallejo
 96085,base,Kraski Vallejo
-96091,base,Kraski Vallejo
+96091,exclude,Kraski Vallejo
 96096,base,base
-96097,base,Kraski Vallejo
+96097,exclude,Kraski Vallejo
 96100,base,Kraski Vallejo
-96101,base,Kraski Vallejo
-96103,base,Kraski Vallejo
+96101,exclude,Kraski Vallejo
+96103,exclude,Kraski Vallejo
 96105,base,Kraski Vallejo
 96106,base,base
 96107,base,Kraski Vallejo
@@ -15071,7 +15071,7 @@ offer_id,custom_label_3,custom_label_4
 96109,base,Kraski Vallejo
 96110,base,Kraski Vallejo
 96116,base,Kraski Vallejo
-96126,base,Kraski Vallejo
+96126,exclude,Kraski Vallejo
 96127,base,Kraski Vallejo
 96137,base,base
 96139,base,base
@@ -15082,14 +15082,14 @@ offer_id,custom_label_3,custom_label_4
 96148,base,Kraski Vallejo
 96151,base,Kraski Vallejo
 96154,base,Kraski Vallejo
-96155,base,Kraski Vallejo
+96155,exclude,Kraski Vallejo
 96156,base,base
 96157,base,base
 96158,base,Kraski Vallejo
 96160,base,Kraski Vallejo
 96161,base,Kraski Vallejo
 96162,base,Kraski Vallejo
-96163,base,Kraski Vallejo
+96163,exclude,Kraski Vallejo
 96164,base,Kraski Vallejo
 96166,base,base
 96168,base,Kraski Vallejo
@@ -15098,7 +15098,7 @@ offer_id,custom_label_3,custom_label_4
 96219,Funko POP,Funko POP
 96220,base,base
 96223,base,base
-96227,Funko POP,Funko POP
+96227,Funko POP,exclude
 96229,Funko POP,Funko POP
 96230,base,base
 96232,Funko POP,Funko POP
@@ -15129,7 +15129,7 @@ offer_id,custom_label_3,custom_label_4
 96381,base,base
 96382,base,base
 96413,base,base
-96450,Dungeons and Dragons,base
+96450,Dungeons and Dragons,exclude
 96452,base,base
 96453,base,base
 96454,base,base
@@ -15163,7 +15163,7 @@ offer_id,custom_label_3,custom_label_4
 96522,base,base
 96523,base,base
 96524,base,base
-96527,base,base
+96527,Berserk klassicheskiy,Berserk klassicheskiy
 96541,base,base
 96542,base,base
 96543,base,base
@@ -15233,13 +15233,13 @@ offer_id,custom_label_3,custom_label_4
 96693,base,base
 96694,base,base
 96696,base,base
-96697,base,Warhammer 40000
+96697,Warhammer 40000,Warhammer 40000
 96698,base,Warhammer 40000
-96700,base,Warhammer 40000
-96702,base,Age of Sigmar
-96703,base,Age of Sigmar
-96705,base,Age of Sigmar
-96706,base,Age of Sigmar
+96700,Warhammer 40000,Warhammer 40000
+96702,base,exclude
+96703,base,exclude
+96705,base,exclude
+96706,base,exclude
 96707,base,Age of Sigmar
 96715,base,base
 96740,base,base
@@ -15248,20 +15248,20 @@ offer_id,custom_label_3,custom_label_4
 96758,base,Age of Sigmar
 96759,base,Age of Sigmar
 96760,base,Age of Sigmar
-96761,base,Age of Sigmar
+96761,base,exclude
 96764,base,Age of Sigmar
-96765,base,Age of Sigmar
+96765,base,exclude
 96767,base,Warhammer 40000
-96768,base,Warhammer 40000
+96768,Warhammer 40000,Warhammer 40000
 96769,base,Warhammer 40000
-96770,base,Warhammer 40000
+96770,Warhammer 40000,Warhammer 40000
 96771,base,Warhammer 40000
 96772,base,Warhammer 40000
 96773,base,Warhammer 40000
 96774,base,Warhammer 40000
 96775,base,Warhammer 40000
-96776,base,Warhammer 40000
-96777,base,Warhammer 40000
+96776,Warhammer 40000,Warhammer 40000
+96777,Warhammer 40000,Warhammer 40000
 96818,base,base
 98521,base,base
 98528,base,base
@@ -15274,7 +15274,7 @@ offer_id,custom_label_3,custom_label_4
 98557,7 Chudes,base
 98563,Zombitsid,Zombitsid
 98572,Funko POP,Funko POP
-98573,Funko POP,Funko POP
+98573,Funko POP,exclude
 98574,Uzhas Arkhema,Uzhas Arkhema
 98579,base,base
 98581,base,Obitel tmy
@@ -15322,9 +15322,9 @@ offer_id,custom_label_3,custom_label_4
 98855,base,base
 98856,base,base
 98857,base,base
-98864,base,base
+98864,base,Warhammer Underworlds
 98865,base,base
-98877,base,Age of Sigmar
+98877,base,exclude
 98884,base,base
 98937,base,Warhammer 40000
 98938,base,Warhammer 40000
@@ -15366,14 +15366,14 @@ offer_id,custom_label_3,custom_label_4
 99296,base,base
 99299,base,base
 99305,base,base
-99307,base,Age of Sigmar
+99307,base,exclude
 99308,base,base
 99309,base,base
 99310,base,Warhammer 40000
 99312,base,Warhammer 40000
 99314,base,base
 99315,base,base
-99317,base,Warhammer 40000
+99317,Warhammer 40000,Warhammer 40000
 99319,base,Warhammer 40000
 99320,base,base
 99322,base,base
@@ -15432,7 +15432,7 @@ offer_id,custom_label_3,custom_label_4
 99685,base,base
 99691,base,Warhammer 40000
 99692,base,base
-99696,base,base
+99696,base,Warhammer Underworlds
 99697,base,Warhammer 40000
 99700,base,Warhammer 40000
 99701,base,Warhammer 40000
@@ -15440,12 +15440,12 @@ offer_id,custom_label_3,custom_label_4
 99703,base,Warhammer 40000
 99704,base,Warhammer 40000
 99706,base,Warhammer 40000
-99721,base,Age of Sigmar
+99721,base,exclude
 99723,base,Age of Sigmar
 99724,base,Age of Sigmar
 99729,base,base
 99733,Funko POP,Funko POP
-99739,Funko POP,Funko POP
+99739,Funko POP,exclude
 99758,base,base
 99760,base,base
 99763,base,base
@@ -15482,7 +15482,7 @@ offer_id,custom_label_3,custom_label_4
 99907,base,base
 99908,base,base
 99910,base,base
-99950,base,base
+99950,base,Vzryvnye kotyata
 99982,base,base
 99984,base,base
 99985,base,base
@@ -15502,13 +15502,13 @@ offer_id,custom_label_3,custom_label_4
 101831,Funko POP,Funko POP
 176964,Funko POP,Funko POP
 102086,Funko POP,Funko POP
-83084,Funko POP,Funko POP
+83084,Funko POP,exclude
 138114,Funko POP,Funko POP
 94535,Funko POP,Funko POP
 144810,Funko POP,Funko POP
 153684,Funko POP,Funko POP
-59195,Karkasson,base
-78935,Karkasson,base
+59195,Karkasson,Karkasson
+78935,Karkasson,Karkasson
 71517,Karkasson,base
 78562,7 Chudes,base
 54281,base,Effektivnye tovary
@@ -15529,3 +15529,95 @@ offer_id,custom_label_3,custom_label_4
 124321,Effektivnye tovary,base
 125904,Effektivnye tovary,base
 145233,Effektivnye tovary,base
+77918,Warhammer 40000,base
+79455,Warhammer 40000,base
+87460,Warhammer 40000,base
+794778,Warhammer 40000,base
+86382,Warhammer 40000,base
+130871,exclude,base
+39788,exclude,base
+138160,exclude,base
+199461,Berserk Geroi,base
+99128,Berserk Geroi,base
+199456,Berserk Geroi,base
+51843,Drevniy uzhas,base
+796404,Drevniy uzhas,base
+190007,Berserk klassicheskiy,Berserk klassicheskiy
+179678,Beng,base
+796394,Beng,base
+103578,Voskhodyashchee solntse,base
+89464,exclude,base
+93521,base,Pathfinder
+145905,base,Kraski AK Interactive
+154913,base,Ticket To Ride
+76128,base,Karkasson
+82217,base,exclude
+152044,base,exclude
+54859,base,exclude
+138437,base,exclude
+83024,base,exclude
+82920,base,exclude
+84628,base,exclude
+80469,base,exclude
+789804,base,Berserk klassicheskiy
+177966,base,Berserk klassicheskiy
+80715,base,Warhammer Underworlds
+80268,base,Warhammer Underworlds
+86561,base,Warhammer Underworlds
+59629,base,exclude
+55620,base,exclude
+103865,base,exclude
+102467,base,Unmatched
+193251,base,Unmatched
+193252,base,Unmatched
+793112,base,Unmatched
+153711,base,Unmatched
+153710,base,Unmatched
+102468,base,Unmatched
+79869,base,Unmatched
+95742,base,Unmatched
+796362,base,Podzemelye
+148412,base,Zov Ktulkhu
+88138,base,Zov Ktulkhu
+196397,base,Zov Ktulkhu
+143506,base,Zov Ktulkhu
+796315,base,Kosmicheskiy kontakt
+796309,base,Kosmicheskiy kontakt
+198423,base,exclude
+154392,base,exclude
+101828,base,exclude
+756469,base,exclude
+147994,base,exclude
+95199,base,exclude
+152289,base,exclude
+152370,base,exclude
+197358,base,exclude
+789442,base,exclude
+87834,base,exclude
+197361,base,exclude
+198055,base,exclude
+87842,base,exclude
+87891,base,exclude
+188260,base,exclude
+788604,base,exclude
+55955,base,exclude
+179024,base,exclude
+178793,base,Geroi
+125754,base,Magic The Gathering
+190395,base,Magic The Gathering
+135813,base,Magic The Gathering
+144064,base,Magic The Gathering
+175907,base,Magic The Gathering
+756627,base,Magic The Gathering
+175987,base,Magic The Gathering
+152144,base,Magic The Gathering
+790217,base,exclude
+796024,base,exclude
+796269,base,exclude
+796276,base,exclude
+176076,base,exclude
+41422,base,exclude
+794996,base,Effektivnye tovary
+796283,base,Effektivnye tovary
+98778,base,Effektivnye tovary
+796535,base,Effektivnye tovary
