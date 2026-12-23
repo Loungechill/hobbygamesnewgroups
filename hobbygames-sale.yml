@@ -1348,7 +1348,7 @@
         <custom_label_0>30385/29817/31032/31572/31056/42534/43217/43583/30106/28588/28577/28782/31037/31030/31026/42393/30386/28775/30547/28763/28765</custom_label_0>
         <custom_label_1>0</custom_label_1>
         <custom_label_2>Настольная игра</custom_label_2>
-      <custom_label_3>7 Chudes</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>7 Chudes</custom_label_3><custom_label_4>7 Chudes</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="55955" available="true">
         <name>Настольная игра Small World: Маленький мир</name>
         <model>Small World: Маленький мир</model>
@@ -1449,7 +1449,7 @@
         <custom_label_0>30385/31069/43073/30106/28588/28577/28782/28764/31036/28778/28763/30768/28765</custom_label_0>
         <custom_label_1>1</custom_label_1>
         <custom_label_2>Настольная игра</custom_label_2>
-      <custom_label_3>7 Chudes</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>7 Chudes</custom_label_3><custom_label_4>7 Chudes</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="796622" available="true">
         <name>Журнал "Мир фантастики" №277 (декабрь)</name>
         <model>Журнал "Мир фантастики" №277 (декабрь)</model>
@@ -4835,7 +4835,7 @@
         <custom_label_0>30385/42809/28588/28577/30435/30272/31030/31026/42393/42394/31174/31028/31029</custom_label_0>
         <custom_label_1>0</custom_label_1>
         <custom_label_2>Дополнение</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>Vlastelin Kolets</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="74045" available="true">
         <name>Ролевая игра Dungeons &amp; Dragons: Энциклопедия чудовищ</name>
         <model>Dungeons &amp; Dragons: Энциклопедия чудовищ</model>
@@ -11815,7 +11815,7 @@
         <custom_label_0>28588/30272/30106/28577/28782/42791/30385/28775/30547/28763/28772/28765</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>7 Chudes</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>7 Chudes</custom_label_3><custom_label_4>7 Chudes</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="186739" available="true">
         <name>Набор игр "Берсерк. Герои": "Битва генералов"</name>
         <model>Набор игр "Берсерк. Герои": "Битва генералов"</model>
@@ -12729,7 +12729,7 @@
         <custom_label_0>30385/31032/43217/30315/28588/30272/30106/28577/31030/31026</custom_label_0>
         <custom_label_1>2</custom_label_1>
         <custom_label_2>Дополнение</custom_label_2>
-      <custom_label_3>7 Chudes</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>7 Chudes</custom_label_3><custom_label_4>7 Chudes</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="96564" available="true">
         <name>Ужас Аркхэма. Карточная игра: Наследие Данвича. Сыщики (2023)</name>
         <model>Ужас Аркхэма. Карточная игра: Наследие Данвича. Сыщики (2023)</model>
@@ -23957,7 +23957,7 @@
         <custom_label_0>30385/30315/28588/30272/30106/28577</custom_label_0>
         <custom_label_1>15</custom_label_1>
         <custom_label_2>Аксессуары</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>7 Chudes</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="179480" available="true">
         <name>Набор Warcrow. The Song of the Dormant – Bundle</name>
         <model>Warcrow. The Song of the Dormant – Bundle</model>
@@ -26425,7 +26425,7 @@
         <custom_label_0>30385/30315/28588/30272/30106/28577</custom_label_0>
         <custom_label_1>1</custom_label_1>
         <custom_label_2>Дополнение</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>7 Chudes</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="58271" available="true">
         <name>Дополнение Манчкин 6,5: Бабайки из склепа</name>
         <model>Манчкин 6,5: Бабайки из склепа</model>
@@ -31203,7 +31203,7 @@
         <custom_label_0>30385/43332/31304/28588/30454/30394/30518/31056/42885/28778/30515/31055/28774/28758/30257/28577</custom_label_0>
         <custom_label_1>10</custom_label_1>
         <custom_label_2>Настольная игра</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>EXIT Kvest</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="74601" available="true">
         <name>Настольная игра Одним словом</name>
         <model>Одним словом</model>
@@ -39495,7 +39495,7 @@
         <custom_label_0>28588/31055/30385/31304/30454/30394/42885/42791/28778/28577/30515/28774/28758/28772/30257</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>EXIT Kvest</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="794495" available="true">
         <name>Набор миниатюр Warhammer Space Marines: Eradicator Squad With Heavy Bolters</name>
         <model>Space Marines: Eradicator Squad With Heavy Bolters</model>
@@ -43134,7 +43134,7 @@
         <custom_label_0>30385/43332/63049/63050/28588/30394/30454/30518/31056/42885/28577/28774/30257</custom_label_0>
         <custom_label_1>5</custom_label_1>
         <custom_label_2>Настольная игра</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>EXIT Kvest</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="146889" available="true">
         <name>Набор красок Vallejo Fantasy: Purple Dragons 72.194</name>
         <model>Набор красок Vallejo Fantasy: Purple Dragons 72.194</model>
