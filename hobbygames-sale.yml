@@ -261,7 +261,7 @@
         <custom_label_0>30385/30608/28588/28577/31571/31056/42617/43217/43583/57686/63021/27906/31038/31055/28782/31035/31476/31030/31033/31026/31036/42394/31174/42885/28769/30753/28767</custom_label_0>
         <custom_label_1>9</custom_label_1>
         <custom_label_2>Книги и журналы</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Sumerki Imperii</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Sumerki Imperii</custom_label_3><custom_label_4>Sumerki Imperii</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="794996" available="true">
         <name>Настольная игра Диссонанс</name>
         <model>Диссонанс</model>
@@ -617,7 +617,7 @@
         <custom_label_0>30385/31032/31069/31571/31056/42534/42838/43073/62905/62920/29667/28588/28577/28798/31038/31055/31035/31058/30617/31036/30518/42885/31029/29094/30386/28778/30515/30894/30519/28774/28760</custom_label_0>
         <custom_label_1>0</custom_label_1>
         <custom_label_2>Настольная игра</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Osobnyaki Bezumiya</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Osobnyaki Bezumiya</custom_label_3><custom_label_4>Osobnyaki Bezumiya</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="73834" available="true">
         <name>Настольная игра Каркассон: Королевский подарок</name>
         <model>Каркассон: Королевский подарок</model>
@@ -2329,7 +2329,7 @@
         <custom_label_0>30385/30608/28588/28577/30272/30812</custom_label_0>
         <custom_label_1>0</custom_label_1>
         <custom_label_2>Дополнение</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Sumerki Imperii</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Sumerki Imperii</custom_label_3><custom_label_4>Sumerki Imperii</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="152077" available="true">
         <name>Настольная игра Fateforge: Хроники Каана</name>
         <model>Fateforge: Хроники Каана</model>
@@ -3605,7 +3605,7 @@
         <custom_label_0>30385/30608/28588/28577/31032/27906/31055/28782/31035/31476/31037/31030/31026/31036/31174/31028/30524/31056/29094/28778/30520</custom_label_0>
         <custom_label_1>5</custom_label_1>
         <custom_label_2>Настольная игра</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Sumerki Imperii</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Sumerki Imperii</custom_label_3><custom_label_4>Sumerki Imperii</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="80828" available="true">
         <name>Настольная игра Звёздные империи: Фронтир</name>
         <model>Звёздные империи: Фронтир</model>
@@ -6014,7 +6014,7 @@
         <custom_label_0>30385/30608/28588/28577/42617/43217/31476/31030/31026/42394/31174/30272/30812</custom_label_0>
         <custom_label_1>1</custom_label_1>
         <custom_label_2>Дополнение</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Sumerki Imperii</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Sumerki Imperii</custom_label_3><custom_label_4>Sumerki Imperii</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="791171" available="true">
         <name>Дополнение Heroes of Might and Magic III: The Board Game. Battlefield Expansion</name>
         <model>Heroes of Might and Magic III: The Board Game. Battlefield Expansion</model>
@@ -6166,7 +6166,7 @@
         <custom_label_0>28762/31438/31509/43588/62729/62723</custom_label_0>
         <custom_label_1>31</custom_label_1>
         <custom_label_2>Фигурки</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>JoyToy</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>JoyToy</custom_label_3><custom_label_4>JoyToy</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="791450" available="true">
         <name>Ролевая игра Зов Ктулху: Палп Ктулху</name>
         <model>Зов Ктулху: Палп Ктулху</model>
@@ -17430,7 +17430,7 @@
         <custom_label_0>31621/43283/42435/28677</custom_label_0>
         <custom_label_1>1</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="136896" available="true">
         <name>Настольная игра Почта: Карточная игра</name>
         <model>Почта: Карточная игра</model>
@@ -18046,7 +18046,7 @@
         <custom_label_0>31621/43289/42435/28677</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="134862" available="true">
         <name>Настольная игра Рик и Морти: Рикбег из Рикшенка</name>
         <model>Рик и Морти: Рикбег из Рикшенка</model>
@@ -21143,7 +21143,7 @@
         <custom_label_0>31621/28671/43272/29271</custom_label_0>
         <custom_label_1>23</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="177027" available="true">
         <name>Фигурка-сюрприз Elden Ring</name>
         <model>Фигурка-сюрприз Elden Ring</model>
@@ -22671,7 +22671,7 @@
         <custom_label_0>31621/43290/42435/28677</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="143699" available="true">
         <name>Отвечает Александр Гусь</name>
         <model>Отвечает Александр Гусь</model>
@@ -23628,7 +23628,7 @@
         <custom_label_0>31621/43285/42435</custom_label_0>
         <custom_label_1>13</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="102261" available="true">
         <name>Набор игр "Смертельный квест"</name>
         <model>Набор игр "Смертельный квест"</model>
@@ -23714,7 +23714,7 @@
         <custom_label_0>31621/43290/42435/42546</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="199468" available="true">
         <name>Кольцо Всевластья: Книга основных правил</name>
         <model>Кольцо Всевластья: Книга основных правил</model>
@@ -24078,7 +24078,7 @@
         <custom_label_0>30385/30935/28762/31438/42892/31510</custom_label_0>
         <custom_label_1>30</custom_label_1>
         <custom_label_2>Фигурки</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>JoyToy</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>JoyToy</custom_label_3><custom_label_4>JoyToy</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="95800" available="true">
         <name>Дополнение Космический контакт: Космический конфликт</name>
         <model>Космический контакт: Космический конфликт</model>
@@ -24896,7 +24896,7 @@
         <custom_label_0>28762/31438/31509/62729/62723</custom_label_0>
         <custom_label_1>30</custom_label_1>
         <custom_label_2>Фигурки</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>JoyToy</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>JoyToy</custom_label_3><custom_label_4>JoyToy</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="135837" available="true">
         <name>Настольная игра Омерта</name>
         <model>Омерта</model>
@@ -25660,7 +25660,7 @@
         <custom_label_0>28762/31438/31509/43588/43587/43589/62726</custom_label_0>
         <custom_label_1>2</custom_label_1>
         <custom_label_2>Фигурки</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>JoyToy</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>JoyToy</custom_label_3><custom_label_4>JoyToy</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="94921" available="true">
         <name>Pathfinder. НРИ. Вторая редакция. Серия приключений "Зловещие катакомбы": Карты существ</name>
         <model>Pathfinder. НРИ. Вторая редакция. Серия приключений "Зловещие катакомбы": Карты существ</model>
@@ -29570,7 +29570,7 @@
         <custom_label_0>31621/43290/42435/28677</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="133024" available="true">
         <name>Настольная игра Алиби: Окровавленный килт</name>
         <model>Алиби: Окровавленный килт</model>
@@ -34587,7 +34587,7 @@
         <custom_label_0>31621/43283/42435/28677</custom_label_0>
         <custom_label_1>2</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="152111" available="true">
         <name>Настольная игра Гарсон</name>
         <model>Гарсон</model>
@@ -35609,7 +35609,7 @@
         <custom_label_0>28762/31438/31509/62722</custom_label_0>
         <custom_label_1>2</custom_label_1>
         <custom_label_2>Фигурки</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>JoyToy</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>JoyToy</custom_label_3><custom_label_4>JoyToy</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="195288" available="true">
         <name>Набор миниатюр Warhammer Spearhead: Ossiarch Bonereapers. Kavalos Vanguard</name>
         <model>Spearhead: Ossiarch Bonereapers. Kavalos Vanguard</model>
@@ -35729,7 +35729,7 @@
         <custom_label_0>31621/43283/42435/28677</custom_label_0>
         <custom_label_1>13</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="151836" available="true">
         <name>Oathsworn: Верные клятве. Тайны Темнолесья. Комплект металлических монет</name>
         <model>Oathsworn: Верные клятве. Тайны Темнолесья. Комплект металлических монет</model>
@@ -39065,7 +39065,7 @@
         <custom_label_0>31621/43290/42435/42546</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="788438" available="true">
         <name>Аксессуар Pathfinder. НРИ. Игровое поле "Лагеря и убежища"</name>
         <model>Pathfinder. НРИ. Игровое поле "Лагеря и убежища"</model>
@@ -40142,7 +40142,7 @@
         <custom_label_0>28762/31438/31509/62729/62723</custom_label_0>
         <custom_label_1>31</custom_label_1>
         <custom_label_2>Фигурки</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>JoyToy</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>JoyToy</custom_label_3><custom_label_4>JoyToy</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="137988" available="true">
         <name>Конструктор LEGO City: Бургерная на колесах 60404</name>
         <model>Конструктор LEGO City: Бургерная на колесах 60404</model>
@@ -41166,7 +41166,7 @@
         <custom_label_0>31621/43218/28575/43370/43290/42435/28677</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="147582" available="true">
         <name>Набор миниатюр Warhammer The Old World: Dwarfen Mountain Holds Dwarf Quarellers</name>
         <model>The Old World: Dwarfen Mountain Holds Dwarf Quarellers</model>
@@ -41183,7 +41183,7 @@
         <custom_label_0>31621/43282/42435/28677</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="137500" available="true">
         <name>Набор миниатюр Infinity. Reinforcements: Aleph Pack Alpha</name>
         <model>Infinity. Reinforcements: Aleph Pack Alpha</model>
@@ -42008,7 +42008,7 @@
         <custom_label_0>31621/43291/42435</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="177453" available="true">
         <name>Набор миниатюр Infinity. Yu Jing: Yaokong Remotes Pack</name>
         <model>Infinity. Yu Jing: Yaokong Remotes Pack</model>
@@ -42094,7 +42094,7 @@
         <custom_label_0>31621/43242/30385/42890/43371/43218/43066/43283/42435/28677</custom_label_0>
         <custom_label_1>2</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="152028" available="true">
         <name>Набор миниатюр Warhammer Spearhead. Slaves to Darkness: Darkoath Raiders</name>
         <model>Spearhead. Slaves to Darkness: Darkoath Raiders</model>
@@ -42161,7 +42161,7 @@
         <custom_label_0>31621/43282/42435/28677</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="138411" available="true">
         <name>Набор миниатюр Warhammer Legions Imperialis: Warmaster Heavy Battle Titan</name>
         <model>Legions Imperialis: Warmaster Heavy Battle Titan</model>
@@ -46938,7 +46938,7 @@
         <custom_label_0>31621/43291/42435</custom_label_0>
         <custom_label_1>13</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="176345" available="true">
         <name>Набор миниатюр The Lord of the Rings: Ruins of Dol Guldur</name>
         <model>The Lord of the Rings: Ruins of Dol Guldur</model>
@@ -48411,7 +48411,7 @@
         <custom_label_0>31621/43281/42435</custom_label_0>
         <custom_label_1>2</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="178018" available="true">
         <name>Набор миниатюр Warhammer The Lord of the Rings. The War of the Rohirrim: Hera, Daughter Of Helm</name>
         <model>The Lord of the Rings. The War of the Rohirrim: Hera, Daughter Of Helm</model>
@@ -49166,7 +49166,7 @@
         <custom_label_0>31621/28671/43272/29271</custom_label_0>
         <custom_label_1>23</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="188007" available="true">
         <name>Берсерк. Герои: Битва за Раммарат. Начальный набор: Одзаки</name>
         <model>Берсерк. Герои: Битва за Раммарат. Начальный набор: Одзаки</model>
@@ -50518,7 +50518,7 @@
         <custom_label_0>31621/43283/42435/28677</custom_label_0>
         <custom_label_1>13</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="153178" available="true">
         <name>Набор миниатюр Warhammer Necromunda: Ironhead Squat Svenotar Scout Trikes</name>
         <model>Necromunda: Ironhead Squat Svenotar Scout Trikes</model>
@@ -50686,7 +50686,7 @@
         <custom_label_0>31621/43282/42435/28677</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="145625" available="true">
         <name>Мана Мана</name>
         <model>Мана Мана</model>
@@ -51267,7 +51267,7 @@
         <custom_label_0>31621/43288/42435</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="176195" available="true">
         <name>Набор миниатюр Infinity: Tinker and Zetbot Remote</name>
         <model>Infinity: Tinker and Zetbot Remote</model>
@@ -52139,7 +52139,7 @@
         <custom_label_0>31621/43242/30385/42890/43371/43218/43066/43285/42435</custom_label_0>
         <custom_label_1>12</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="178442" available="true">
         <name>Сборная модель Вертолёт UH-1D Iroquois (1:48)</name>
         <model>Вертолёт UH-1D Iroquois (1:48)</model>
@@ -54890,7 +54890,7 @@
         <custom_label_0>31621/43290/42435/28677</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="146890" available="true">
         <name>Набор красок Vallejo Fantasy: Aztec Dragons 72.195</name>
         <model>Набор красок Vallejo Fantasy: Aztec Dragons 72.195</model>
@@ -57299,7 +57299,7 @@
         <custom_label_0>30385/43147/30935/28762/31438/31510</custom_label_0>
         <custom_label_1>29</custom_label_1>
         <custom_label_2>Фигурки</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>JoyToy</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>JoyToy</custom_label_3><custom_label_4>JoyToy</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="99576" available="true">
         <name>Аксессуар для моделизма Модельная дрель с набором свёрл Stuff-Pro</name>
         <model>Модельная дрель с набором свёрл Stuff-Pro</model>
@@ -57863,7 +57863,7 @@
         <custom_label_0>31621/43286/42435/28677</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="175906" available="true">
         <name>Шоппер "Индустрия"</name>
         <model>Шоппер "Индустрия"</model>
@@ -60985,7 +60985,7 @@
         <custom_label_0>31621/43218/28575/42892/30385/42890/43370/43290/42435</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="187181" available="true">
         <name>Набор миниатюр Warhammer Necromunda: Palanite Enforcer Captains and Sergeants</name>
         <model>Necromunda: Palanite Enforcer Captains and Sergeants</model>
@@ -61242,7 +61242,7 @@
         <custom_label_0>31621/43283/42435/28677</custom_label_0>
         <custom_label_1>3</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="151101" available="true">
         <name>Сборная модель Российский основной боевой танк Т-72А</name>
         <model>Российский основной боевой танк Т-72А</model>
@@ -61293,7 +61293,7 @@
         <custom_label_0>31621/43282/42435/28677</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="145868" available="true">
         <name>Набор красок AK Interactive The Inks: Materials AK16026</name>
         <model>Набор красок AK Interactive The Inks: Materials AK16026</model>
@@ -62538,7 +62538,7 @@
         <custom_label_0>31621/43290/42435/28677</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="147559" available="true">
         <name>Набор миниатюр Warhammer Solar Auxilia: Leman Russ Executioner and Demolisher Squadron</name>
         <model>Solar Auxilia: Leman Russ Executioner and Demolisher Squadron</model>
@@ -63894,7 +63894,7 @@
         <custom_label_0>28762/31438/31509/62730/62723</custom_label_0>
         <custom_label_1>29</custom_label_1>
         <custom_label_2>Фигурки</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>JoyToy</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>JoyToy</custom_label_3><custom_label_4>JoyToy</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="145963" available="true">
         <name>Набор красок AK Interactive Wargame Color: Green Plasma and Glowing Effects AK1064</name>
         <model>Набор красок AK Interactive Wargame Color: Green Plasma and Glowing Effects AK1064</model>
@@ -66209,7 +66209,7 @@
         <custom_label_0>31621/43218/28575/43370/43283/42435/28677</custom_label_0>
         <custom_label_1>13</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="153402" available="true">
         <name>Настольная игра Сложный выбор</name>
         <model>Сложный выбор</model>
@@ -71375,7 +71375,7 @@
         <custom_label_0>31621/43286/42435/28677</custom_label_0>
         <custom_label_1>12</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="176199" available="true">
         <name>Набор миниатюр Infinity. Hassassin Bahram Action Pack</name>
         <model>Infinity. Hassassin Bahram Action Pack</model>
@@ -76837,7 +76837,7 @@
         <custom_label_0>31621/28671/43272/29271</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="188259" available="true">
         <name>Фигурка Funko POP! Movies. Casper the Friendly Ghost: Casper 1848</name>
         <model>Фигурка Funko POP! Movies. Casper the Friendly Ghost: Casper 1848</model>
@@ -78983,7 +78983,7 @@
         <custom_label_0>28762/31438/31509/62730/62723</custom_label_0>
         <custom_label_1>30</custom_label_1>
         <custom_label_2>Фигурки</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>JoyToy</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>JoyToy</custom_label_3><custom_label_4>JoyToy</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="147612" available="true">
         <name>Аксессуар Age of Sigmar: Grand Alliance Chaos Dice Set</name>
         <model>Age of Sigmar: Grand Alliance Chaos Dice Set</model>
@@ -80835,7 +80835,7 @@
         <custom_label_0>31621/42435/28677</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="147556" available="true">
         <name>Набор миниатюр Warhammer Warcry: Pyregheists</name>
         <model>Warcry: Pyregheists</model>
@@ -81360,7 +81360,7 @@
         <custom_label_0>28762/31438/31510</custom_label_0>
         <custom_label_1>30</custom_label_1>
         <custom_label_2>Фигурки</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>JoyToy</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>JoyToy</custom_label_3><custom_label_4>JoyToy</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="102391" available="true">
         <name>Фигурка JoyToy. Infinity: PanOceania Knights Hospitallers</name>
         <model>Фигурка JoyToy. Infinity: PanOceania Knights Hospitallers</model>
@@ -82535,7 +82535,7 @@
         <custom_label_0>28762/31438/31509/62730/62723</custom_label_0>
         <custom_label_1>29</custom_label_1>
         <custom_label_2>Фигурки</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>JoyToy</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>JoyToy</custom_label_3><custom_label_4>JoyToy</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="147587" available="true">
         <name>Набор миниатюр Warhammer The Old World: Sigmarite Chapel of the Empire</name>
         <model>The Old World: Sigmarite Chapel of the Empire</model>
@@ -82552,7 +82552,7 @@
         <custom_label_0>31621/42435/43324/28677</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="146933" available="true">
         <name>Краска Vallejo Game Color Special FX: Thick Blood 72.602</name>
         <model>Краска Vallejo Game Color Special FX: Thick Blood 72.602</model>
@@ -82948,7 +82948,7 @@
         <custom_label_0>30385/30935/28762/31438/31509/42892/43587/62726</custom_label_0>
         <custom_label_1>29</custom_label_1>
         <custom_label_2>Фигурки</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>JoyToy</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>JoyToy</custom_label_3><custom_label_4>JoyToy</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="101969" available="true">
         <name>Funko Фигурка Funko POP! Disney. The Little Mermaid: Sebastian 1239</name>
         <model>Funko Фигурка Funko POP! Disney. The Little Mermaid: Sebastian 1239</model>
@@ -84602,7 +84602,7 @@
         <custom_label_0>30385/30935/28762/31438/42892/31510</custom_label_0>
         <custom_label_1>29</custom_label_1>
         <custom_label_2>Фигурки</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>JoyToy</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>JoyToy</custom_label_3><custom_label_4>JoyToy</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="102267" available="true">
         <name>Манга "Милый дом Чи". Книга 1</name>
         <model>Манга "Милый дом Чи". Книга 1</model>
@@ -86068,7 +86068,7 @@
         <custom_label_0>28762/31438/31509/62730/62723</custom_label_0>
         <custom_label_1>30</custom_label_1>
         <custom_label_2>Фигурки</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>JoyToy</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>JoyToy</custom_label_3><custom_label_4>JoyToy</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="147792" available="true">
         <name>Миниатюра "Дед-дуэлянт"</name>
         <model>Миниатюра "Дед-дуэлянт"</model>
@@ -89997,7 +89997,7 @@
         <custom_label_0>31621/43288/42435</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="176629" available="true">
         <name>Сборная модель Гоночный автомобиль McLaren MP4/2C Prost-Rosberg (1:12)</name>
         <model>Гоночный автомобиль McLaren MP4/2C Prost-Rosberg (1:12)</model>
@@ -90779,7 +90779,7 @@
         <custom_label_0>28762/31438/31509/62729/62723</custom_label_0>
         <custom_label_1>31</custom_label_1>
         <custom_label_2>Фигурки</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>JoyToy</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>JoyToy</custom_label_3><custom_label_4>JoyToy</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="141184" available="true">
         <name>Набор подарочный Demon Slayer</name>
         <model>Набор подарочный Demon Slayer</model>
@@ -91236,7 +91236,7 @@
         <custom_label_0>28762/31438/31509/43587/43589</custom_label_0>
         <custom_label_1>30</custom_label_1>
         <custom_label_2>Фигурки</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>JoyToy</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>JoyToy</custom_label_3><custom_label_4>JoyToy</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="102050" available="true">
         <name>Аксессуар Набор карточек "Деньги на бочку!"</name>
         <model>Набор карточек "Деньги на бочку!"</model>
@@ -95326,7 +95326,7 @@
         <custom_label_0>31621/42435/43324/28677</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="146866" available="true">
         <name>Краска Vallejo Model Color: Bright Green 70.758</name>
         <model>Краска Vallejo Model Color: Bright Green 70.758</model>
@@ -105278,7 +105278,7 @@
         <custom_label_0>30385/43147/30935/28762/31438/31510</custom_label_0>
         <custom_label_1>30</custom_label_1>
         <custom_label_2>Фигурки</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>JoyToy</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>JoyToy</custom_label_3><custom_label_4>JoyToy</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="125125" available="true">
         <name>Аксессуар для моделизма Infinity. 40mm Scenery Bases, Delta Series</name>
         <model>Infinity. 40mm Scenery Bases, Delta Series</model>
@@ -107167,7 +107167,7 @@
         <custom_label_0>31621/43288/42435</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="176643" available="true">
         <name>Сборная модель Мотоцикл Suzuki RG 500 XR27 (1:9)</name>
         <model>Мотоцикл Suzuki RG 500 XR27 (1:9)</model>
@@ -110536,7 +110536,7 @@
         <custom_label_0>31621/43285/42435</custom_label_0>
         <custom_label_1>12</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="178699" available="true">
         <name>Сборная модель Набор бронетранспортёров Sd.Kfz. 251/1 Ausf. C (1:72)</name>
         <model>Набор бронетранспортёров Sd.Kfz. 251/1 Ausf. C (1:72)</model>
@@ -114191,7 +114191,7 @@
         <custom_label_0>31621/43286/42435/28677</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="176665" available="true">
         <name>Сборная модель Истребитель F-4 E/F Phantom II (1:72)</name>
         <model>Истребитель F-4 E/F Phantom II (1:72)</model>
@@ -114801,7 +114801,7 @@
         <custom_label_0>31621/42435/43324/28677</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="147466" available="true">
         <name>Битвы Fantasy: Волчий кордон</name>
         <model>Битвы Fantasy: Волчий кордон</model>
@@ -127515,7 +127515,7 @@
         <custom_label_0>30385/30935/28762/31438/42892/31510</custom_label_0>
         <custom_label_1>30</custom_label_1>
         <custom_label_2>Фигурки</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>JoyToy</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>JoyToy</custom_label_3><custom_label_4>JoyToy</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="102291" available="true">
         <name>Пакет "НГ. Сова" (большой)</name>
         <model>Пакет "НГ. Сова" (большой)</model>
@@ -138263,7 +138263,7 @@
         <custom_label_0>31621/43286/42435/43325/28677</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="152899" available="true">
         <name>Аксессуар для моделизма AK Diorama: Fern</name>
         <model>AK Diorama: Fern</model>
@@ -206687,7 +206687,7 @@
         <custom_label_0>28588/28577/27906/28782/42791/30385/30272/30812/28772/28765</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Sumerki Imperii</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="795727" available="true">
         <name>Набор миниатюр Warcrow. Northern Tribes: Hersir &amp; Tattooist</name>
         <model>Warcrow. Northern Tribes: Hersir &amp; Tattooist</model>
@@ -218352,7 +218352,7 @@
         <custom_label_0>31621/43289/42435/42547</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="807410" available="true">
         <name>Набор миниатюр Warhammer Battleforce: Slaves to Darkness. Legion of Damnation</name>
         <model>Battleforce: Slaves to Darkness. Legion of Damnation</model>
@@ -223097,7 +223097,7 @@
         <custom_label_0>31621/43289/42435/42547</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="807419" available="true">
         <name>Набор миниатюр Warhammer The Old World: Tomb Kings of Khemri Skeleton Archers</name>
         <model>The Old World: Tomb Kings of Khemri Skeleton Archers</model>
@@ -223133,7 +223133,7 @@
         <custom_label_0>31621/43289/42435/42547</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>The Old World</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="807416" available="true">
         <name>Набор миниатюр Warhammer Legiones Astartes: Heavy Assault Battle Group</name>
         <model>Legiones Astartes: Heavy Assault Battle Group</model>
