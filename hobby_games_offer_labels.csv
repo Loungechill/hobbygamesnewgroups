@@ -8,7 +8,7 @@ offer_id,custom_label_3,custom_label_4
 100024,exclude,exclude
 100025,base,Age of Sigmar
 100026,base,base
-100030,base,base
+100030,base,Warcry
 100032,base,Warhammer 40000
 100034,base,Warhammer Underworlds
 100039,base,Warhammer 40000
@@ -224,7 +224,7 @@ offer_id,custom_label_3,custom_label_4
 101708,base,Warhammer Underworlds
 101709,base,base
 101710,base,exclude
-101715,base,base
+101715,base,Warcry
 101716,base,Age of Sigmar
 101717,base,base
 101721,base,base
@@ -893,7 +893,7 @@ offer_id,custom_label_3,custom_label_4
 113024,base,base
 113026,base,base
 113136,base,exclude
-113140,base,base
+113140,base,Warcry
 113143,base,base
 113145,base,base
 113147,base,Warhammer 40000
@@ -4068,7 +4068,7 @@ offer_id,custom_label_3,custom_label_4
 143019,base,Blood Bowl
 143020,base,base
 143021,base,Warhammer 40000
-143023,base,base
+143023,base,Warcry
 143027,base,Warhammer 40000
 143160,base,base
 143161,base,base
@@ -4852,13 +4852,13 @@ offer_id,custom_label_3,custom_label_4
 147545,base,base
 147547,base,base
 147550,base,Age of Sigmar
-147551,base,base
+147551,base,Warcry
 147552,base,exclude
 147553,base,exclude
 147554,exclude,exclude
 147555,base,Age of Sigmar
-147556,base,base
-147557,base,base
+147556,base,Warcry
+147557,base,Warcry
 147558,base,base
 147559,base,base
 147560,base,base
@@ -11412,7 +11412,7 @@ offer_id,custom_label_3,custom_label_4
 756590,base,base
 756592,base,base
 756593,base,base
-756594,base,base
+756594,base,Iconic
 756595,base,Malifaux
 756596,base,Malifaux
 756597,base,Malifaux
@@ -14799,7 +14799,7 @@ offer_id,custom_label_3,custom_label_4
 94564,base,base
 94565,base,base
 94567,base,base
-94572,base,base
+94572,base,Warcry
 94574,base,base
 94577,base,exclude
 94578,base,Kovarnyy
@@ -14946,9 +14946,9 @@ offer_id,custom_label_3,custom_label_4
 95647,Funko POP,Funko POP
 95661,base,base
 95667,base,base
-95683,base,base
-95684,base,base
-95685,base,base
+95683,base,Warcry
+95684,base,Warcry
+95685,base,Warcry
 95686,base,exclude
 95699,base,base
 95717,base,base
