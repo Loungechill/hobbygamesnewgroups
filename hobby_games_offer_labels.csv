@@ -2972,7 +2972,7 @@ offer_id,custom_label_3,custom_label_4
 136039,base,base
 136040,Uzhas Arkhema,Uzhas Arkhema
 136048,base,base
-136053,base,base
+136053,Ekivoki,base
 136086,base,base
 136090,base,base
 136091,base,base
@@ -4076,7 +4076,7 @@ offer_id,custom_label_3,custom_label_4
 143163,base,base
 143353,base,base
 143359,base,base
-143364,base,base
+143364,base,Oathsworn
 143371,base,base
 143373,base,base
 143376,base,base
@@ -5031,7 +5031,7 @@ offer_id,custom_label_3,custom_label_4
 148230,base,base
 148231,base,base
 148255,base,exclude
-148256,base,base
+148256,base,Evolyutsiya
 148258,base,base
 148265,Funko POP,Funko POP
 148266,Funko POP,exclude
@@ -5809,7 +5809,7 @@ offer_id,custom_label_3,custom_label_4
 151846,base,base
 151847,base,base
 151848,base,base
-151851,base,base
+151851,base,Oathsworn
 151852,Zombitsid,Zombitsid
 151854,base,base
 151860,base,base
@@ -5819,7 +5819,7 @@ offer_id,custom_label_3,custom_label_4
 151865,base,base
 151872,base,base
 151873,base,base
-151874,base,base
+151874,base,Oathsworn
 151881,base,base
 151882,base,base
 151890,base,base
@@ -9249,7 +9249,7 @@ offer_id,custom_label_3,custom_label_4
 188839,base,Warhammer 40000
 188840,Warhammer 40000,Warhammer 40000
 188842,base,base
-188843,base,exclude
+188843,Zvezdnye Imperii,exclude
 188847,Ticket To Ride,Ticket To Ride
 188848,base,base
 188853,base,base
@@ -10528,7 +10528,7 @@ offer_id,custom_label_3,custom_label_4
 31627,Manchkin,base
 31768,base,base
 31772,base,exclude
-32060,base,base
+32060,base,Evolyutsiya
 32323,base,base
 32456,base,base
 32507,base,base
@@ -10762,8 +10762,8 @@ offer_id,custom_label_3,custom_label_4
 53757,base,base
 53758,base,base
 53799,base,exclude
-53890,base,exclude
-53899,base,exclude
+53890,Zvezdnye Imperii,exclude
+53899,Zvezdnye Imperii,exclude
 53940,base,base
 54060,Ticket To Ride,Ticket To Ride
 54181,base,base
@@ -10899,7 +10899,7 @@ offer_id,custom_label_3,custom_label_4
 62565,base,base
 62566,base,base
 62630,base,Drevniy uzhas
-62830,exclude,base
+62830,exclude,Evolyutsiya
 62921,base,base
 62990,Codenames,base
 63004,base,base
@@ -11133,7 +11133,7 @@ offer_id,custom_label_3,custom_label_4
 71935,base,Necromunda
 72120,base,base
 72122,base,base
-72159,exclude,base
+72159,exclude,Evolyutsiya
 72174,base,base
 72181,base,base
 72194,base,base
@@ -11603,7 +11603,7 @@ offer_id,custom_label_3,custom_label_4
 78040,base,base
 78067,Karkasson,Karkasson
 78069,Stradayushchee Srednevekove,base
-78071,base,base
+78071,Ekivoki,base
 78225,base,Blood Bowl
 78230,base,base
 78231,base,base
@@ -11678,7 +11678,7 @@ offer_id,custom_label_3,custom_label_4
 78839,base,base
 788397,base,base
 788398,base,Geroi
-78840,base,base
+78840,Ekivoki,base
 788427,Manchkin,exclude
 788433,Uzhas Arkhema,Uzhas Arkhema
 788434,Uzhas Arkhema,Uzhas Arkhema
@@ -11693,7 +11693,7 @@ offer_id,custom_label_3,custom_label_4
 788467,base,base
 788468,base,base
 788470,Funko POP,exclude
-788473,base,base
+788473,base,Oathsworn
 78848,base,Warhammer 40000
 78849,base,Warhammer 40000
 788546,base,base
@@ -11710,7 +11710,7 @@ offer_id,custom_label_3,custom_label_4
 788582,base,base
 788583,Uzhas Arkhema,Uzhas Arkhema
 788585,base,base
-788589,base,exclude
+788589,Zvezdnye Imperii,exclude
 788593,base,Podzemelye
 788594,7 Chudes,base
 788597,base,base
@@ -12595,7 +12595,7 @@ offer_id,custom_label_3,custom_label_4
 791505,Magic The Gathering,Magic The Gathering
 791506,Magic The Gathering,base
 791512,base,base
-791513,base,exclude
+791513,Zvezdnye Imperii,exclude
 791527,base,base
 791540,base,base
 791541,base,Obitel tmy
@@ -13635,7 +13635,7 @@ offer_id,custom_label_3,custom_label_4
 80652,base,Warhammer 40000
 80653,base,Warhammer 40000
 80655,base,Warhammer 40000
-80663,base,base
+80663,Ekivoki,base
 80690,Zombi v dome,Zombi v dome
 80721,base,Blood Bowl
 80723,base,base
@@ -13645,7 +13645,7 @@ offer_id,custom_label_3,custom_label_4
 80745,base,base
 80747,base,base
 80751,base,base
-80828,base,exclude
+80828,Zvezdnye Imperii,exclude
 80858,base,Age of Sigmar
 80900,base,base
 80911,base,base
@@ -14382,7 +14382,7 @@ offer_id,custom_label_3,custom_label_4
 89423,Pathfinder,base
 89424,base,base
 89427,base,base
-89429,exclude,base
+89429,exclude,Evolyutsiya
 89436,base,base
 89455,base,base
 89458,base,base
@@ -14770,7 +14770,7 @@ offer_id,custom_label_3,custom_label_4
 94300,base,base
 94344,base,base
 94345,base,base
-94346,base,exclude
+94346,Zvezdnye Imperii,exclude
 94359,base,Effektivnye tovary
 94364,base,base
 94365,base,base
@@ -14803,12 +14803,12 @@ offer_id,custom_label_3,custom_label_4
 94574,base,base
 94577,base,exclude
 94578,base,Kovarnyy
-94579,base,exclude
+94579,Kolt Ekspress,exclude
 94617,base,base
 94631,base,base
 94641,base,base
 94643,base,base
-94647,base,exclude
+94647,Kolt Ekspress,exclude
 94653,base,base
 94689,base,base
 94701,base,base
@@ -14892,7 +14892,7 @@ offer_id,custom_label_3,custom_label_4
 95248,base,base
 95250,base,base
 95251,base,base
-95271,base,exclude
+95271,Kolt Ekspress,exclude
 95276,base,base
 95278,base,Necromunda
 95279,base,base
@@ -15127,7 +15127,7 @@ offer_id,custom_label_3,custom_label_4
 96377,base,base
 96380,base,base
 96381,base,base
-96382,base,base
+96382,base,Evolyutsiya
 96413,base,base
 96450,Dungeons and Dragons,exclude
 96452,base,base
@@ -15457,7 +15457,7 @@ offer_id,custom_label_3,custom_label_4
 99804,base,base
 99805,base,base
 99810,base,exclude
-99813,base,base
+99813,Ekivoki,base
 99817,base,base
 99823,base,base
 99829,base,base
@@ -15621,14 +15621,14 @@ offer_id,custom_label_3,custom_label_4
 796283,base,Effektivnye tovary
 98778,base,Effektivnye tovary
 796535,base,Effektivnye tovary
-30933,exclude,base
-36497,exclude,base
+30933,exclude,Evolyutsiya
+36497,exclude,Evolyutsiya
 56663,exclude,base
-57156,exclude,base
-77929,exclude,base
+57156,exclude,Evolyutsiya
+77929,exclude,Evolyutsiya
 102556,exclude,base
 102680,exclude,base
-178066,exclude,base
+178066,exclude,Evolyutsiya
 180777,Effektivnye tovary,base
 794741,Effektivnye tovary,base
 63313,base,exclude
