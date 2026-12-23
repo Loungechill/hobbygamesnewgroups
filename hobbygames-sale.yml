@@ -2483,7 +2483,7 @@
         <custom_label_0>30385/31076/28588/28577/27906/28782/42441/31621/28775/30547/30922</custom_label_0>
         <custom_label_1>32</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="141140" available="true">
         <name>Настольная игра Смешанный лес</name>
         <model>Смешанный лес</model>
@@ -6886,7 +6886,7 @@
         <custom_label_0>31621/42441/42619/42620</custom_label_0>
         <custom_label_1>21</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="795281" available="true">
         <name>Берсерк. Герои. Крах святынь. Стартовый набор: Коацкоат</name>
         <model>Берсерк. Герои. Крах святынь. Стартовый набор: Коацкоат</model>
@@ -10455,7 +10455,7 @@
         <custom_label_0>31621/42441</custom_label_0>
         <custom_label_1>22</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="77176" available="true">
         <name>Дополнение Каркассон: Холмы и овцы</name>
         <model>Каркассон: Холмы и овцы</model>
@@ -10996,7 +10996,7 @@
         <custom_label_0>31621/43218/62714/42619/42441/42620</custom_label_0>
         <custom_label_1>22</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="147754" available="true">
         <name>Настольная игра Переворот</name>
         <model>Переворот</model>
@@ -11030,7 +11030,7 @@
         <custom_label_0>31621/42441/42618</custom_label_0>
         <custom_label_1>0</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="125209" available="true">
         <name>Дополнение Зомбицид: Живым или не очень. Паровая эра</name>
         <model>Зомбицид: Живым или не очень. Паровая эра</model>
@@ -11916,7 +11916,7 @@
         <custom_label_0>30385/31076/28588/28577/42622/31621/42441</custom_label_0>
         <custom_label_1>0</custom_label_1>
         <custom_label_2>Аксессуары</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="789936" available="true">
         <name>Набор миниатюр Warhammer Battleforce: Tyranid Swarm</name>
         <model>Battleforce: Tyranid Swarm</model>
@@ -14061,7 +14061,7 @@
         <custom_label_0>31621/42441</custom_label_0>
         <custom_label_1>21</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="138420" available="true">
         <name>Набор миниатюр Warhammer The Old World: Tomb Kings of Khemri Skeleton Warriors (2024)</name>
         <model>The Old World: Tomb Kings of Khemri Skeleton Warriors (2024)</model>
@@ -14218,7 +14218,7 @@
         <custom_label_0>31621/43218/62714/42619/42441/42620</custom_label_0>
         <custom_label_1>8</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="189401" available="true">
         <name>Набор миниатюр Warhammer Astra Militarum Battleforce: Krieg Siege Platoon</name>
         <model>Astra Militarum Battleforce: Krieg Siege Platoon</model>
@@ -14391,7 +14391,7 @@
         <custom_label_0>31621/43218/62714/42619/42441</custom_label_0>
         <custom_label_1>22</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="93510" available="true">
         <name>Книга-игра "Космический десант"</name>
         <model>Книга-игра "Космический десант"</model>
@@ -14665,7 +14665,7 @@
         <custom_label_0>31621/43218/62714/42619/42441</custom_label_0>
         <custom_label_1>2</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="143962" available="true">
         <name>Battletech: Clan Heavy Star</name>
         <model>Battletech: Clan Heavy Star</model>
@@ -14682,7 +14682,7 @@
         <custom_label_0>31621/42441</custom_label_0>
         <custom_label_1>22</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="100632" available="true">
         <name>Настольная игра Тип-топ. Для взрослых</name>
         <model>Тип-топ. Для взрослых</model>
@@ -15265,7 +15265,7 @@
         <custom_label_0>31621/43218/62714/42620/42441/42394</custom_label_0>
         <custom_label_1>1</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="137384" available="true">
         <name>Берсерк. Ностальгический набор. Война стихий и Нашествие тьмы</name>
         <model>Берсерк. Ностальгический набор. Война стихий и Нашествие тьмы</model>
@@ -16101,7 +16101,7 @@
         <custom_label_0>31621/42441</custom_label_0>
         <custom_label_1>6</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="136053" available="true">
         <name>Настольная игра Экивоки Х. С любовью!</name>
         <model>Экивоки Х. С любовью!</model>
@@ -16170,7 +16170,7 @@
         <custom_label_0>30385/42892/43585/31621/43218/42620/42441</custom_label_0>
         <custom_label_1>21</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="154827" available="true">
         <name>Набор миниатюр Battletech: Gray Death Legion Heavy Battle Lance</name>
         <model>Battletech: Gray Death Legion Heavy Battle Lance</model>
@@ -16187,7 +16187,7 @@
         <custom_label_0>31621/42441</custom_label_0>
         <custom_label_1>22</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="136477" available="true">
         <name>Набор миниатюр Warhammer Kill Team: Blades of Khaine</name>
         <model>Kill Team: Blades of Khaine</model>
@@ -16359,7 +16359,7 @@
         <custom_label_0>31621/43218/62714/42620/42441</custom_label_0>
         <custom_label_1>6</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="139057" available="true">
         <name>Настольная игра Трио</name>
         <model>Трио</model>
@@ -16595,7 +16595,7 @@
         <custom_label_0>31621/42441/42620</custom_label_0>
         <custom_label_1>21</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="91529" available="true">
         <name>Настольная игра Bullet: Ураганный экшен</name>
         <model>Bullet: Ураганный экшен</model>
@@ -16884,7 +16884,7 @@
         <custom_label_0>31621/42441</custom_label_0>
         <custom_label_1>3</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="188504" available="true">
         <name>Настольная игра Буратино: Большое путешествие</name>
         <model>Буратино: Большое путешествие</model>
@@ -18509,7 +18509,7 @@
         <custom_label_0>31621/43218/62714/42620/42441</custom_label_0>
         <custom_label_1>21</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="95004" available="true">
         <name>Настольная игра Similo: История</name>
         <model>Similo: История</model>
@@ -18629,7 +18629,7 @@
         <custom_label_0>31621/42441</custom_label_0>
         <custom_label_1>22</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="153417" available="true">
         <name>Набор миниатюр The Lord of the Rings: Rohan Stronghold</name>
         <model>The Lord of the Rings: Rohan Stronghold</model>
@@ -18715,7 +18715,7 @@
         <custom_label_0>31621/42441</custom_label_0>
         <custom_label_1>22</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="153996" available="true">
         <name>Дополнение Предназначение. Дополнения "Ведьмин лес: Всё то золото", "Препятствия", "Способности"</name>
         <model>Предназначение. Дополнения "Ведьмин лес: Всё то золото", "Препятствия", "Способности"</model>
@@ -18820,7 +18820,7 @@
         <custom_label_0>31621/43218/62714/42620/42441</custom_label_0>
         <custom_label_1>6</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="137255" available="true">
         <name>Дополнение Small World: Коллекция дополнений №2</name>
         <model>Small World: Коллекция дополнений №2</model>
@@ -19162,7 +19162,7 @@
         <custom_label_0>30385/42892/43585/31621/43218/42619/42441/42620</custom_label_0>
         <custom_label_1>6</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="124763" available="true">
         <name>Настольная игра Борьба империй</name>
         <model>Борьба империй</model>
@@ -19505,7 +19505,7 @@
         <custom_label_0>31621/42441</custom_label_0>
         <custom_label_1>21</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="98768" available="true">
         <name>Книга "Descent: Разорители Кровавого леса"</name>
         <model>Книга "Descent: Разорители Кровавого леса"</model>
@@ -19606,7 +19606,7 @@
         <custom_label_0>31621/42441</custom_label_0>
         <custom_label_1>21</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="154829" available="true">
         <name>Набор миниатюр Battletech: House Davion Heavy Battle Lance</name>
         <model>Battletech: House Davion Heavy Battle Lance</model>
@@ -19623,7 +19623,7 @@
         <custom_label_0>31621/42441</custom_label_0>
         <custom_label_1>21</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="144037" available="true">
         <name>Дополнение Pathfinder. НРИ. Вторая редакция. Приключение "Закатные тени"</name>
         <model>Pathfinder. НРИ. Вторая редакция. Приключение "Закатные тени"</model>
@@ -20140,7 +20140,7 @@
         <custom_label_0>31621/42441</custom_label_0>
         <custom_label_1>22</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="141098" available="true">
         <name>Рулетка Warforge (2 м)</name>
         <model>Рулетка Warforge (2 м)</model>
@@ -20479,7 +20479,7 @@
         <custom_label_0>31621/42441</custom_label_0>
         <custom_label_1>21</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="87553" available="true">
         <name>Настольная игра Смертельные материалы: Амнезия</name>
         <model>Смертельные материалы: Амнезия</model>
@@ -20920,7 +20920,7 @@
         <custom_label_0>28588/28577/43218/31621/43585/42621/42441/42622/42791/28772/30385</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="789799" available="true">
         <name>Берсерк. Сердце роя. Стартовый набор "Служители Дзара"</name>
         <model>Берсерк. Сердце роя. Стартовый набор "Служители Дзара"</model>
@@ -21261,7 +21261,7 @@
         <custom_label_0>31621/42441</custom_label_0>
         <custom_label_1>1</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="179401" available="true">
         <name>Набор миниатюр Infinity. PanOceania N5: Jotums</name>
         <model>Infinity. PanOceania N5: Jotums</model>
@@ -21296,7 +21296,7 @@
         <custom_label_0>31621/42441</custom_label_0>
         <custom_label_1>22</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="151695" available="true">
         <name>Набор миниатюр Infinity. Essentials Start Here: JSA &amp; PanOceania</name>
         <model>Infinity. Essentials Start Here: JSA &amp; PanOceania</model>
@@ -24009,7 +24009,7 @@
         <custom_label_0>31621/42441/42621/42394</custom_label_0>
         <custom_label_1>1</custom_label_1>
         <custom_label_2>Аксессуары</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="138437" available="true">
         <name>Набор миниатюр Warhammer Age of Sigmar: Spearhead. Stormcast Eternals</name>
         <model>Age of Sigmar: Spearhead. Stormcast Eternals</model>
@@ -24677,7 +24677,7 @@
         <custom_label_0>31621/42441</custom_label_0>
         <custom_label_1>22</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="151300" available="true">
         <name>Сборная модель Советский армейский грузовик 1,5т образца 1943 г. "Полуторка"(ГАЗ–ММ)</name>
         <model>Советский армейский грузовик 1,5т образца 1943 г. "Полуторка"(ГАЗ–ММ)</model>
@@ -27645,7 +27645,7 @@
         <custom_label_0>31621/42441</custom_label_0>
         <custom_label_1>17</custom_label_1>
         <custom_label_2>Аксессуары</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="153760" available="true">
         <name>Настольная игра Кукла колдуна</name>
         <model>Кукла колдуна</model>
@@ -27848,7 +27848,7 @@
         <custom_label_0>31621/42441</custom_label_0>
         <custom_label_1>1</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="153771" available="true">
         <name>Настольная игра Спящие короли</name>
         <model>Спящие короли</model>
@@ -30522,7 +30522,7 @@
         <custom_label_0>31621/42441/42621/31036</custom_label_0>
         <custom_label_1>1</custom_label_1>
         <custom_label_2>Аксессуары</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="103202" available="true">
         <name>Infinity. Reinforcements: Yu Jing Pack Beta</name>
         <model>Infinity. Reinforcements: Yu Jing Pack Beta</model>
@@ -30999,7 +30999,7 @@
         <custom_label_0>31621/42441</custom_label_0>
         <custom_label_1>16</custom_label_1>
         <custom_label_2>Аксессуары</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="176004" available="true">
         <name>Аксессуар BattleTech: Альфа-удар. Набор жетонов</name>
         <model>BattleTech: Альфа-удар. Набор жетонов</model>
@@ -36259,7 +36259,7 @@
         <custom_label_0>30385/42892/43041/31621/42441/43585/43218/42621/31037/31036</custom_label_0>
         <custom_label_1>17</custom_label_1>
         <custom_label_2>Аксессуары</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="139777" available="true">
         <name>Bushido. Open Rebellion (Wolf Clan). Themed Warband</name>
         <model>Bushido. Open Rebellion (Wolf Clan). Themed Warband</model>
@@ -46426,7 +46426,7 @@
         <custom_label_0>31621/42441</custom_label_0>
         <custom_label_1>21</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="151242" available="true">
         <name>Сборная модель Транспортно-десантный экраноплан А-90 "Орлёнок"</name>
         <model>Транспортно-десантный экраноплан А-90 "Орлёнок"</model>
@@ -49303,7 +49303,7 @@
         <custom_label_0>31621/42441</custom_label_0>
         <custom_label_1>22</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="151404" available="true">
         <name>Сборная модель Галеон "Секрет"</name>
         <model>Галеон "Секрет"</model>
@@ -49970,7 +49970,7 @@
         <custom_label_0>31621/42441</custom_label_0>
         <custom_label_1>7</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="151163" available="true">
         <name>Сборная модель Российская 122-мм самоходная артиллерийская установка 2С1 "Гвоздика"</name>
         <model>Российская 122-мм самоходная артиллерийская установка 2С1 "Гвоздика"</model>
@@ -55919,7 +55919,7 @@
         <custom_label_0>31621/42441</custom_label_0>
         <custom_label_1>17</custom_label_1>
         <custom_label_2>Аксессуары</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="152466" available="true">
         <name>Набор миниатюр Battletech: Premium Minis Nova Cat</name>
         <model>Battletech: Premium Minis Nova Cat</model>
@@ -55936,7 +55936,7 @@
         <custom_label_0>31621/42441</custom_label_0>
         <custom_label_1>22</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="151457" available="true">
         <name>Протекторы Uniq Card Sleeves Nephrite Platinum (100 шт., 65x100 мм)</name>
         <model>Протекторы Uniq Card Sleeves Nephrite Platinum (100 шт., 65x100 мм)</model>
@@ -58977,7 +58977,7 @@
         <custom_label_0>31621/42441/42621</custom_label_0>
         <custom_label_1>16</custom_label_1>
         <custom_label_2>Аксессуары</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="150944" available="true">
         <name>Подарочный набор. Российский основной боевой танк "Т-90МС"</name>
         <model>Подарочный набор. Российский основной боевой танк "Т-90МС"</model>
@@ -60094,7 +60094,7 @@
         <custom_label_0>31621/42441</custom_label_0>
         <custom_label_1>15</custom_label_1>
         <custom_label_2>Аксессуары</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="154661" available="true">
         <name>Набор миниатюр Warhammer The Old World: High Elf Realms Lord on Dragon</name>
         <model>The Old World: High Elf Realms Lord on Dragon</model>
@@ -71135,7 +71135,7 @@
         <custom_label_0>31621/42441</custom_label_0>
         <custom_label_1>22</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="193408" available="true">
         <name>Набор миниатюр Warhammer Disciples of Tzeentch: Seekers of Silver</name>
         <model>Disciples of Tzeentch: Seekers of Silver</model>
@@ -78759,7 +78759,7 @@
         <custom_label_0>31621/42441</custom_label_0>
         <custom_label_1>17</custom_label_1>
         <custom_label_2>Аксессуары</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="154565" available="true">
         <name>Eldfall Chronicles: Faction Dice. Helian League</name>
         <model>Eldfall Chronicles: Faction Dice. Helian League</model>
@@ -92603,7 +92603,7 @@
         <custom_label_0>30385/30934/28762/31393/42892/43585/31621/43218/42925/42441/42924</custom_label_0>
         <custom_label_1>17</custom_label_1>
         <custom_label_2>Аксессуары</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="152229" available="true">
         <name>Миниатюра "Медведь 1"</name>
         <model>Миниатюра "Медведь 1"</model>
@@ -94324,7 +94324,7 @@
         <custom_label_0>31621/42441/42621</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>BattleTech</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="198613" available="true">
         <name>Набор миниатюр Bushido. Cult of Yurei: Gyō Tochi</name>
         <model>Bushido. Cult of Yurei: Gyō Tochi</model>
