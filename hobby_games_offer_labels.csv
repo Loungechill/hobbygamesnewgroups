@@ -10811,7 +10811,7 @@ offer_id,custom_label_3,custom_label_4
 56423,base,exclude
 56459,base,base
 56500,base,base
-56505,base,exclude
+56505,Epichnye skhvatki boevykh magov,exclude
 56512,base,base
 56570,base,base
 56580,base,base
@@ -11025,7 +11025,7 @@ offer_id,custom_label_3,custom_label_4
 69226,base,base
 69227,base,exclude
 69231,base,base
-69335,base,exclude
+69335,Epichnye skhvatki boevykh magov,exclude
 69363,base,base
 69435,base,base
 69466,base,base
@@ -11324,7 +11324,7 @@ offer_id,custom_label_3,custom_label_4
 74982,base,base
 75003,base,exclude
 75085,base,base
-75092,base,exclude
+75092,Epichnye skhvatki boevykh magov,exclude
 75165,Karkasson,Karkasson
 75173,base,base
 75179,Uzhas Arkhema,base
@@ -13586,7 +13586,7 @@ offer_id,custom_label_3,custom_label_4
 79759,base,Warhammer 40000
 79799,base,base
 79803,base,base
-79805,base,exclude
+79805,Epichnye skhvatki boevykh magov,exclude
 79807,Karkasson,Karkasson
 79811,base,base
 79812,base,base
@@ -13611,7 +13611,7 @@ offer_id,custom_label_3,custom_label_4
 80188,base,base
 80243,base,base
 80267,base,base
-80272,base,exclude
+80272,Epichnye skhvatki boevykh magov,exclude
 80328,base,base
 80342,base,base
 80440,base,base
@@ -14755,7 +14755,7 @@ offer_id,custom_label_3,custom_label_4
 94115,base,base
 94121,base,base
 94128,base,base
-94131,base,exclude
+94131,Epichnye skhvatki boevykh magov,exclude
 94137,base,base
 94138,base,exclude
 94175,base,base
@@ -15652,3 +15652,4 @@ offer_id,custom_label_3,custom_label_4
 807306,base,exclude
 807307,base,exclude
 807308,base,exclude
+100521,Epichnye skhvatki boevykh magov,base
