@@ -1669,7 +1669,7 @@
         <custom_label_0>30385/31032/31069/31218/31057/42838/57684/57686/27906/28588/31034/31035/31037/31030/31033/42393/31036/42394/31174/42885/31028/31029/30524/31056/28775/28778/28769/31055/30521/31058/28760/28795/28577</custom_label_0>
         <custom_label_1>0</custom_label_1>
         <custom_label_2>Настольная игра</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Runebound</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="125913" available="true">
         <name>Настольная игра Корпорация "Сны"</name>
         <model>Корпорация "Сны"</model>
@@ -7092,7 +7092,7 @@
         <custom_label_0>28764/42885/28775/30385/28778/28577/28812/28765</custom_label_0>
         <custom_label_1>1</custom_label_1>
         <custom_label_2>Настольная игра</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Garri Potter</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="147834" available="true">
         <name>Дополнение Дорога ярости: Вендетта. Великолепная пятёрка и тягач</name>
         <model>Дорога ярости: Вендетта. Великолепная пятёрка и тягач</model>
@@ -12152,7 +12152,7 @@
         <custom_label_0>30385/31037/31028/30272/28588/30300/28795/28577</custom_label_0>
         <custom_label_1>1</custom_label_1>
         <custom_label_2>Дополнение</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Runebound</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="39637" available="true">
         <name>Дополнение Манчкин 2: Дикий Топор</name>
         <model>Манчкин 2: Дикий Топор</model>
@@ -12425,7 +12425,7 @@
         <custom_label_0>30385/31037/30272/28588/30300/28795/28577</custom_label_0>
         <custom_label_1>2</custom_label_1>
         <custom_label_2>Дополнение</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Runebound</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="179764" available="true">
         <name>Набор миниатюр Warhammer Combat Patrol: Tyranid Assault Brood</name>
         <model>Combat Patrol: Tyranid Assault Brood</model>
@@ -13789,7 +13789,7 @@
         <custom_label_0>28574/28617/42922/42652</custom_label_0>
         <custom_label_1>0</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Kraski AK Interactive</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Kraski AK Interactive</custom_label_3><custom_label_4>Kraski AK Interactive</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="193409" available="true">
         <name>Набор миниатюр Warhammer Battleforce: Disciples Of Tzeentch. Warpflame Cavalcade</name>
         <model>Battleforce: Disciples Of Tzeentch. Warpflame Cavalcade</model>
@@ -17549,7 +17549,7 @@
         <custom_label_0>28574/28617/42667/42652/29907</custom_label_0>
         <custom_label_1>23</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Kraski AK Interactive</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="187547" available="true">
         <name>Набор миниатюр Warhammer Combat Patrol: Drukhari</name>
         <model>Combat Patrol: Drukhari</model>
@@ -20800,7 +20800,7 @@
         <custom_label_0>30385/42921/28588/28577/63015/31056/63017/31055/28773/28770/30514/28778/28763</custom_label_0>
         <custom_label_1>8</custom_label_1>
         <custom_label_2>Настольная игра</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Garri Potter</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="101909" available="true">
         <name>Набор миниатюр Warhammer World Eaters: Kharn the Betrayer</name>
         <model>World Eaters: Kharn the Betrayer</model>
@@ -26356,7 +26356,7 @@
         <custom_label_0>30385/42921/28588/28577/28764/28770/28778/30458/31055</custom_label_0>
         <custom_label_1>6</custom_label_1>
         <custom_label_2>Настольная игра</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Garri Potter</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="98842" available="true">
         <name>Дополнение Pathfinder. НРИ. Вторая редакция. Приключение "Ползучая смерть"</name>
         <model>Pathfinder. НРИ. Вторая редакция. Приключение "Ползучая смерть"</model>
@@ -49901,7 +49901,7 @@
         <custom_label_0>28574/28617/42652/42671/29907</custom_label_0>
         <custom_label_1>18</custom_label_1>
         <custom_label_2>Аксессуары</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Kraski AK Interactive</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Kraski AK Interactive</custom_label_3><custom_label_4>Kraski AK Interactive</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="176594" available="true">
         <name>Значок металлический "Мипл"</name>
         <model>Значок металлический "Мипл"</model>
@@ -61310,7 +61310,7 @@
         <custom_label_0>28574/28617/42669/42667/42652/29907</custom_label_0>
         <custom_label_1>26</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Kraski AK Interactive</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Kraski AK Interactive</custom_label_3><custom_label_4>Kraski AK Interactive</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="145226" available="true">
         <name>По ту сторону Врат. НРИ. Легенды о героях</name>
         <model>По ту сторону Врат. НРИ. Легенды о героях</model>
@@ -80428,7 +80428,7 @@
         <custom_label_0>28574/28617/42667/42652/29907</custom_label_0>
         <custom_label_1>26</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Kraski AK Interactive</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="177549" available="true">
         <name>Краска AK Interactive Washes: Dark yellow Wash AK300</name>
         <model>Краска AK Interactive Washes: Dark yellow Wash AK300</model>
@@ -87757,7 +87757,7 @@
         <custom_label_0>28574/28617/42652/42671/29907</custom_label_0>
         <custom_label_1>16</custom_label_1>
         <custom_label_2>Аксессуары</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Kraski AK Interactive</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Kraski AK Interactive</custom_label_3><custom_label_4>Kraski AK Interactive</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="177778" available="true">
         <name>Руководство AK MBT Modern Battle Tanks</name>
         <model>Руководство AK MBT Modern Battle Tanks</model>
@@ -88132,7 +88132,7 @@
         <custom_label_0>28574/28617/42667/42652/29907</custom_label_0>
         <custom_label_1>13</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Kraski AK Interactive</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="146083" available="true">
         <name>Краска AK Interactive Standard: Interior Yellow Green AK11138 (17 мл)</name>
         <model>Краска AK Interactive Standard: Interior Yellow Green AK11138 (17 мл)</model>
@@ -90658,7 +90658,7 @@
         <custom_label_0>28574/28617/42668/42652/29907</custom_label_0>
         <custom_label_1>13</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Kraski AK Interactive</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="145871" available="true">
         <name>Набор красок AK Interactive The Inks: Darkness AK16023</name>
         <model>Набор красок AK Interactive The Inks: Darkness AK16023</model>
@@ -92874,7 +92874,7 @@
         <custom_label_0>28574/28617/42903/42652/42671/29907</custom_label_0>
         <custom_label_1>18</custom_label_1>
         <custom_label_2>Аксессуары</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Kraski AK Interactive</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Kraski AK Interactive</custom_label_3><custom_label_4>Kraski AK Interactive</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="145869" available="true">
         <name>Набор красок AK Interactive The Inks: Nature AK16025</name>
         <model>Набор красок AK Interactive The Inks: Nature AK16025</model>
@@ -94664,7 +94664,7 @@
         <custom_label_0>28574/28617/42667/43123/42652/29907</custom_label_0>
         <custom_label_1>26</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Kraski AK Interactive</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Kraski AK Interactive</custom_label_3><custom_label_4>Kraski AK Interactive</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="177770" available="true">
         <name>Раствор AK Interactive: Natural Leaves &amp; Plants Neutral Protection AK8042</name>
         <model>Раствор AK Interactive: Natural Leaves &amp; Plants Neutral Protection AK8042</model>
@@ -97532,7 +97532,7 @@
         <custom_label_0>28574/28617/42669/42667/42652/29907</custom_label_0>
         <custom_label_1>23</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Kraski AK Interactive</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="177690" available="true">
         <name>Краска AK Interactive The Inks: Eggplant AK16052 (30 мл)</name>
         <model>Краска AK Interactive The Inks: Eggplant AK16052 (30 мл)</model>
@@ -101330,7 +101330,7 @@
         <custom_label_0>28574/28617/42686/42652/29907</custom_label_0>
         <custom_label_1>26</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Kraski AK Interactive</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="145826" available="true">
         <name>Краска AK Interactive Diorama. Terrains: Dry Ground AK8015 (250 мл)</name>
         <model>Краска AK Interactive Diorama. Terrains: Dry Ground AK8015 (250 мл)</model>
@@ -104584,7 +104584,7 @@
         <custom_label_0>28574/28617/42681/42652/29907</custom_label_0>
         <custom_label_1>25</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Kraski AK Interactive</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Kraski AK Interactive</custom_label_3><custom_label_4>Kraski AK Interactive</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="145596" available="true">
         <name>Краска Vallejo Xpress Color: Storm Blue 72.412</name>
         <model>Краска Vallejo Xpress Color: Storm Blue 72.412</model>
@@ -107115,7 +107115,7 @@
         <custom_label_0>28574/28617/42652/29907</custom_label_0>
         <custom_label_1>22</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Kraski AK Interactive</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Kraski AK Interactive</custom_label_3><custom_label_4>Kraski AK Interactive</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="177636" available="true">
         <name>Набор красок AK Interactive: WWII Russian Standard Colors AK11665</name>
         <model>Набор красок AK Interactive: WWII Russian Standard Colors AK11665</model>
@@ -107927,7 +107927,7 @@
         <custom_label_0>28574/28617/42667/42652/29907</custom_label_0>
         <custom_label_1>25</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Kraski AK Interactive</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="146245" available="true">
         <name>Краска AK Interactive Pigments: Medium Rust Pigment AK043 (35 мл)</name>
         <model>Краска AK Interactive Pigments: Medium Rust Pigment AK043 (35 мл)</model>
@@ -115073,7 +115073,7 @@
         <custom_label_0>28574/28617/42667/42678/42652/29907</custom_label_0>
         <custom_label_1>11</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Kraski AK Interactive</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="146005" available="true">
         <name>Краска AK Interactive Standard: Clear Green AK11216 (17 мл)</name>
         <model>Краска AK Interactive Standard: Clear Green AK11216 (17 мл)</model>
@@ -120995,7 +120995,7 @@
         <custom_label_0>28574/28617/43127/42667/42652</custom_label_0>
         <custom_label_1>12</custom_label_1>
         <custom_label_2>Фигурки</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Kraski AK Interactive</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Kraski AK Interactive</custom_label_3><custom_label_4>Kraski AK Interactive</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="789981" available="true">
         <name>Маркер AK Interactive Quick Marker: Wood AKMQ029</name>
         <model>Маркер AK Interactive Quick Marker: Wood AKMQ029</model>
@@ -121012,7 +121012,7 @@
         <custom_label_0>28574/28617/42652/42671</custom_label_0>
         <custom_label_1>13</custom_label_1>
         <custom_label_2>Фигурки</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Kraski AK Interactive</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="789974" available="true">
         <name>Краска AK Interactive: WWI French Green 2 AK11306 (18 мл)</name>
         <model>Краска AK Interactive: WWI French Green 2 AK11306 (18 мл)</model>
@@ -121965,7 +121965,7 @@
         <custom_label_0>28574/28617/42667/42652/29907</custom_label_0>
         <custom_label_1>13</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Kraski AK Interactive</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="177664" available="true">
         <name>Краска AK Interactive Figures: Dark Olive Green AK11421 (17 мл)</name>
         <model>Краска AK Interactive Figures: Dark Olive Green AK11421 (17 мл)</model>
@@ -122899,7 +122899,7 @@
         <custom_label_0>28574/28617/42903/42652/29907</custom_label_0>
         <custom_label_1>12</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Kraski AK Interactive</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="145774" available="true">
         <name>Мешочек "Имперская гвардия" (размер М)</name>
         <model>Мешочек "Имперская гвардия" (размер М)</model>
@@ -125269,7 +125269,7 @@
         <custom_label_0>28574/28617/42667/42652/29907</custom_label_0>
         <custom_label_1>25</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Kraski AK Interactive</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Kraski AK Interactive</custom_label_3><custom_label_4>Kraski AK Interactive</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="190740" available="true">
         <name>Набор красок AK Interactive Quick Gen: Dark Soldiers AK17515 (18 мл)</name>
         <model>Набор красок AK Interactive Quick Gen: Dark Soldiers AK17515 (18 мл)</model>
@@ -126108,7 +126108,7 @@
         <custom_label_0>28574/28617/42652/29907</custom_label_0>
         <custom_label_1>22</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Kraski AK Interactive</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="177572" available="true">
         <name>Краска AK Interactive Pigments: Sienna Soil AK140 (35 мл)</name>
         <model>Краска AK Interactive Pigments: Sienna Soil AK140 (35 мл)</model>
@@ -129872,7 +129872,7 @@
         <custom_label_0>28574/28617/43123/42652/29907</custom_label_0>
         <custom_label_1>25</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Kraski AK Interactive</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Kraski AK Interactive</custom_label_3><custom_label_4>Kraski AK Interactive</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="177825" available="true">
         <name>Краска AK Interactive Gouache: Fresh Rust AKG09 (20 мл)</name>
         <model>Краска AK Interactive Gouache: Fresh Rust AKG09 (20 мл)</model>
@@ -129940,7 +129940,7 @@
         <custom_label_0>28574/28617/42903/42652/29907</custom_label_0>
         <custom_label_1>22</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Kraski AK Interactive</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="177720" available="true">
         <name>Маркер AK Interactive Real Colors: Interior Green FS 34151 RCM022</name>
         <model>Маркер AK Interactive Real Colors: Interior Green FS 34151 RCM022</model>
@@ -130625,7 +130625,7 @@
         <custom_label_0>28574/28617/42668/42652/29907</custom_label_0>
         <custom_label_1>12</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Kraski AK Interactive</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="145878" available="true">
         <name>Краска AK Interactive Deep Shades: Blue Moon AK13008 (30 мл)</name>
         <model>Краска AK Interactive Deep Shades: Blue Moon AK13008 (30 мл)</model>
@@ -138517,7 +138517,7 @@
         <custom_label_0>28574/28617/42903/42652/29907</custom_label_0>
         <custom_label_1>25</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Kraski AK Interactive</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="146279" available="true">
         <name>Краска AK Interactive Standard: Medium Green AK11412 (17 мл)</name>
         <model>Краска AK Interactive Standard: Medium Green AK11412 (17 мл)</model>
@@ -138653,7 +138653,7 @@
         <custom_label_0>28574/28617/42681/42652/29907</custom_label_0>
         <custom_label_1>26</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Kraski AK Interactive</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="145916" available="true">
         <name>Краска AK Interactive Terrain: Sorcery Ground AK1233 (100 мл)</name>
         <model>Краска AK Interactive Terrain: Sorcery Ground AK1233 (100 мл)</model>
@@ -141311,7 +141311,7 @@
         <custom_label_0>28574/28617/43120/43127/42667/42652/29907</custom_label_0>
         <custom_label_1>22</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Kraski AK Interactive</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Kraski AK Interactive</custom_label_3><custom_label_4>Kraski AK Interactive</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="190617" available="true">
         <name>Грунтовка AK Interactive: Russian Green Primer AK11246 (100 мл)</name>
         <model>Грунтовка AK Interactive: Russian Green Primer AK11246 (100 мл)</model>
