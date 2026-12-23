@@ -142,7 +142,7 @@ offer_id,custom_label_3,custom_label_4
 101137,base,base
 101149,base,base
 101152,base,base
-101154,7 Chudes,base
+101154,7 Chudes,7 Chudes
 101155,7 Chudes,base
 101156,base,base
 101309,base,base
@@ -173,7 +173,7 @@ offer_id,custom_label_3,custom_label_4
 101431,base,base
 101432,base,base
 101433,base,base
-101434,base,base
+101434,base,EXIT Kvest
 101442,exclude,Ticket To Ride
 101443,Sumerki Imperii,Sumerki Imperii
 101462,base,base
@@ -4899,7 +4899,7 @@ offer_id,custom_label_3,custom_label_4
 147612,base,Age of Sigmar
 147613,base,Age of Sigmar
 147617,base,base
-147618,base,base
+147618,base,EXIT Kvest
 147620,base,base
 147621,base,base
 147661,base,base
@@ -9479,7 +9479,7 @@ offer_id,custom_label_3,custom_label_4
 190139,base,base
 190140,base,base
 190141,base,base
-190142,base,base
+190142,base,7 Chudes
 190145,base,base
 190146,base,base
 190152,base,base
@@ -10827,7 +10827,7 @@ offer_id,custom_label_3,custom_label_4
 57003,base,base
 57158,base,base
 57166,base,base
-57201,7 Chudes,base
+57201,7 Chudes,7 Chudes
 57226,base,base
 57228,base,base
 57229,base,base
@@ -11492,7 +11492,7 @@ offer_id,custom_label_3,custom_label_4
 76216,base,base
 76280,base,Warhammer 40000
 76329,base,base
-76330,base,base
+76330,base,EXIT Kvest
 76331,base,base
 76332,base,base
 76340,base,base
@@ -11555,7 +11555,7 @@ offer_id,custom_label_3,custom_label_4
 77447,base,base
 77454,base,base
 77462,base,base
-77467,base,base
+77467,base,EXIT Kvest
 77479,base,base
 77501,base,base
 77524,base,base
@@ -11712,7 +11712,7 @@ offer_id,custom_label_3,custom_label_4
 788585,base,base
 788589,Zvezdnye Imperii,exclude
 788593,base,Podzemelye
-788594,7 Chudes,base
+788594,7 Chudes,7 Chudes
 788597,base,base
 788598,base,base
 788599,Paleo,Paleo
@@ -12576,7 +12576,7 @@ offer_id,custom_label_3,custom_label_4
 791425,base,base
 791427,base,base
 791430,base,base
-79144,base,base
+79144,base,Vlastelin Kolets
 791444,base,base
 791445,base,base
 791446,base,base
@@ -13621,7 +13621,7 @@ offer_id,custom_label_3,custom_label_4
 80467,base,exclude
 80527,base,base
 80591,base,base
-80595,base,base
+80595,base,7 Chudes
 80596,base,base
 80605,base,Warhammer 40000
 80609,Zombitsid,Zombitsid
@@ -15510,7 +15510,7 @@ offer_id,custom_label_3,custom_label_4
 59195,Karkasson,Karkasson
 78935,Karkasson,Karkasson
 71517,Karkasson,base
-78562,7 Chudes,base
+78562,7 Chudes,7 Chudes
 54281,base,Effektivnye tovary
 68522,base,exclude
 102030,base,exclude
@@ -15662,3 +15662,4 @@ offer_id,custom_label_3,custom_label_4
 197689,base,Kolonizatory
 192382,base,Kolonizatory
 796365,base,Taverna Krasnyy Drakon
+796312,base,EXIT Kvest
