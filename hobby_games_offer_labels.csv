@@ -6016,7 +6016,7 @@ offer_id,custom_label_3,custom_label_4
 152629,base,base
 152635,base,Bushido
 152641,base,base
-152657,exclude,base
+152657,exclude,Kolonizatory
 152658,base,base
 152663,base,base
 152665,base,base
@@ -10234,7 +10234,7 @@ offer_id,custom_label_3,custom_label_4
 197679,Funko POP,Funko POP
 197680,Funko POP,Funko POP
 197682,Funko POP,Funko POP
-197733,Kolonizatory,base
+197733,Kolonizatory,Kolonizatory
 197740,base,base
 197742,base,base
 197744,base,base
@@ -10389,7 +10389,7 @@ offer_id,custom_label_3,custom_label_4
 198950,base,base
 198954,base,base
 198955,base,base
-198982,Kolonizatory,base
+198982,Kolonizatory,Kolonizatory
 198989,base,Infinity CB
 198991,base,Infinity CB
 199020,base,base
@@ -11383,7 +11383,7 @@ offer_id,custom_label_3,custom_label_4
 756460,base,base
 756461,base,base
 756462,base,Modeli Bronetekhnika i avtotransport
-756477,Kolonizatory,base
+756477,Kolonizatory,Kolonizatory
 756480,base,base
 756484,base,base
 756485,Uzhas Arkhema,Uzhas Arkhema
@@ -15659,3 +15659,5 @@ offer_id,custom_label_3,custom_label_4
 153180,base,The Old World
 69028,base,Strashnye skazki
 178059,base,BattleTech
+197689,base,Kolonizatory
+192382,base,Kolonizatory
