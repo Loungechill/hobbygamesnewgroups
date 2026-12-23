@@ -6382,7 +6382,7 @@ offer_id,custom_label_3,custom_label_4
 154168,base,base
 154169,base,base
 154171,base,base
-154174,base,base
+154174,Cyberpunk 2077 Bandy Nayt Siti,base
 154175,base,base
 154179,base,base
 154183,base,base
@@ -6391,7 +6391,7 @@ offer_id,custom_label_3,custom_label_4
 154189,base,base
 154191,base,base
 154202,Zombitsid,Zombitsid
-154205,base,base
+154205,Small World,base
 154346,base,base
 154347,base,base
 154353,base,base
@@ -8263,7 +8263,7 @@ offer_id,custom_label_3,custom_label_4
 179950,base,base
 179952,base,base
 179953,base,base
-179965,base,exclude
+179965,Small World,exclude
 179966,base,base
 179967,base,base
 179993,base,base
@@ -10709,7 +10709,7 @@ offer_id,custom_label_3,custom_label_4
 50142,Manchkin,exclude
 50143,Manchkin,exclude
 50231,base,base
-50424,Strashnye skazki,base
+50424,Strashnye skazki,Strashnye skazki
 50795,base,base
 50797,base,base
 50981,base,base
@@ -10891,7 +10891,7 @@ offer_id,custom_label_3,custom_label_4
 59438,base,base
 59439,base,base
 59499,base,base
-60136,Strashnye skazki,base
+60136,Strashnye skazki,Strashnye skazki
 60140,base,base
 62062,base,base
 62508,base,base
@@ -10988,7 +10988,7 @@ offer_id,custom_label_3,custom_label_4
 68789,Sumerki Imperii,Sumerki Imperii
 68829,base,base
 68830,base,base
-68834,Strashnye skazki,base
+68834,Strashnye skazki,Strashnye skazki
 68877,base,base
 68879,base,base
 68937,base,base
@@ -14291,8 +14291,8 @@ offer_id,custom_label_3,custom_label_4
 88012,base,base
 88049,base,base
 88115,base,base
-88160,base,base
-88162,base,base
+88160,Dyuna Imperiya,base
+88162,Dyuna Imperiya,base
 88187,Uzhas Arkhema,Uzhas Arkhema
 88194,base,base
 88201,base,base
@@ -15600,7 +15600,7 @@ offer_id,custom_label_3,custom_label_4
 87891,base,exclude
 188260,base,exclude
 788604,base,exclude
-55955,base,exclude
+55955,Small World,exclude
 179024,base,exclude
 178793,base,Geroi
 125754,base,Magic The Gathering
@@ -15657,3 +15657,4 @@ offer_id,custom_label_3,custom_label_4
 807420,base,The Old World
 807421,base,The Old World
 153180,base,The Old World
+69028,base,Strashnye skazki
