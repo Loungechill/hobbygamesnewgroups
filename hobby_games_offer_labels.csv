@@ -10701,7 +10701,7 @@ offer_id,custom_label_3,custom_label_4
 48846,base,base
 48907,base,base
 49060,base,base
-49114,base,base
+49114,Spyashchie korolevy,base
 49174,base,base
 49743,base,base
 50136,base,base
@@ -11396,7 +11396,7 @@ offer_id,custom_label_3,custom_label_4
 756505,base,base
 756506,Uzhas Arkhema,Uzhas Arkhema
 756507,Uzhas Arkhema,Uzhas Arkhema
-756535,base,exclude
+756535,Golod,exclude
 756536,base,exclude
 756537,Everdell,Everdell
 756558,base,base
@@ -11715,7 +11715,7 @@ offer_id,custom_label_3,custom_label_4
 788594,7 Chudes,base
 788597,base,base
 788598,base,base
-788599,base,Paleo
+788599,Paleo,Paleo
 788600,base,base
 788601,base,base
 788603,base,base
@@ -13212,7 +13212,7 @@ offer_id,custom_label_3,custom_label_4
 794087,base,base
 794089,base,base
 794090,base,base
-794092,base,base
+794092,Spyashchie korolevy,base
 794093,Effektivnye tovary,base
 794094,base,base
 794101,base,base
@@ -13488,7 +13488,7 @@ offer_id,custom_label_3,custom_label_4
 795352,base,Berserk Geroi
 795367,base,base
 79539,base,base
-79540,base,exclude
+79540,Paleo,exclude
 795408,base,exclude
 795410,base,exclude
 795412,base,base
@@ -14171,7 +14171,7 @@ offer_id,custom_label_3,custom_label_4
 87156,base,Warhammer 40000
 87157,base,Warhammer 40000
 87191,base,base
-87192,base,Paleo
+87192,Paleo,Paleo
 87207,base,Warhammer 40000
 87208,base,Warhammer 40000
 87214,base,base
