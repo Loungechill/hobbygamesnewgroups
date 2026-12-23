@@ -1737,7 +1737,7 @@
         <custom_label_0>30385/31218/31057/31572/31056/31573/42617/42816/28588/28577/57684/63021/31038/31034/28782/31035/31476/31037/31030/31026/42393/31031/31036/31122/31174/42885/31028/31029/30524/28775/28778/28763/30776/30768/28774/28760</custom_label_0>
         <custom_label_1>0</custom_label_1>
         <custom_label_2>Настольная игра</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Paleo</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="184959" available="true">
         <name>Дополнение Ужас Аркхэма. Третья редакция: Секреты ордена</name>
         <model>Ужас Аркхэма. Третья редакция: Секреты ордена</model>
@@ -1771,7 +1771,7 @@
         <custom_label_0>30385/31568/31056/62688/28588/28577/28782/28764/30518/30386/28775/28778/28763</custom_label_0>
         <custom_label_1>0</custom_label_1>
         <custom_label_2>Настольная игра</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Golod</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="794101" available="true">
         <name>Настольная игра Повороты судьбы: Горизонт событий</name>
         <model>Повороты судьбы: Горизонт событий</model>
@@ -5862,7 +5862,7 @@
         <custom_label_0>30385/42617/42816/28588/28577/43217/31035/31476/31026/31028/31029/30611/30272</custom_label_0>
         <custom_label_1>1</custom_label_1>
         <custom_label_2>Дополнение</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Paleo</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Paleo</custom_label_3><custom_label_4>Paleo</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="84440" available="true">
         <name>Настольная игра Unmatched: Туман над Mостовой</name>
         <model>Unmatched: Туман над Mостовой</model>
@@ -6629,7 +6629,7 @@
         <custom_label_0>28588/28577/63022/28782/42885/42791/30385/28775/28778/30611/30272/28763/30768/28774/28772/28760</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Paleo</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Paleo</custom_label_3><custom_label_4>Paleo</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="63945" available="true">
         <name>Настольная игра Повелитель Токио</name>
         <model>Повелитель Токио</model>
@@ -9402,7 +9402,7 @@
         <custom_label_0>30385/31177/28588/28577/62802/63015/31056/63018/31037/28764/28770/29215/28763/29246</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Spyashchie korolevy</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="196358" available="true">
         <name>Дополнение Смешанный лес: На опушке</name>
         <model>Смешанный лес: На опушке</model>
