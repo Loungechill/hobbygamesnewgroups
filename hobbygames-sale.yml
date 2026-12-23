@@ -160,7 +160,7 @@
         <custom_label_0>30385/31571/31056/31572/42534/43001/28588/28577/43217/57686/62839/31055/63021/27906/28782/31037/31030/31026/42394/31174/30524/29094/30386</custom_label_0>
         <custom_label_1>17</custom_label_1>
         <custom_label_2>Настольная игра</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Cyberpunk 2077 Bandy Nayt Siti</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="794909" available="true">
         <name>Настольная игра Крысиный чатик</name>
         <model>Крысиный чатик</model>
@@ -1365,7 +1365,7 @@
         <custom_label_0>30385/31032/31570/31056/42534/43073/43217/43583/57683/57684/57686/63021/63045/31038/31034/28782/28588/31035/30526/31476/31037/28764/31030/31033/31026/31036/42394/31174/31028/31029/30522/30524/30386/28778/30977/30517/31057/30768/30521/31058/28811/28577</custom_label_0>
         <custom_label_1>0</custom_label_1>
         <custom_label_2>Настольная игра</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Small World</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="63262" available="true">
         <name>Настольная игра Серп</name>
         <model>Серп</model>
@@ -6267,7 +6267,7 @@
         <custom_label_0>30385/31032/31218/31057/31568/31056/31572/42534/42642/42817/28588/28577/43332/31038/31055/31035/31476/31037/28764/31030/31033/30538/31026/31036/42394/30518/42885/31028/30523/31029/28775/28778/30977/28763/30799</custom_label_0>
         <custom_label_1>2</custom_label_1>
         <custom_label_2>Настольная игра</custom_label_2>
-      <custom_label_3>Strashnye skazki</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Strashnye skazki</custom_label_3><custom_label_4>Strashnye skazki</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="187675" available="true">
         <name>Дополнение Ужас Аркхэма. Карточная игра: Затонувший город. Сыщики</name>
         <model>Ужас Аркхэма. Карточная игра: Затонувший город. Сыщики</model>
@@ -8042,7 +8042,7 @@
         <custom_label_0>30385/31476/31037/28629/42394/31028/30524/31056/30972/30520/31055</custom_label_0>
         <custom_label_1>0</custom_label_1>
         <custom_label_2>НРИ</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>509</custom_score></offer>
+      <custom_label_3>Dyuna Imperiya</custom_label_3><custom_label_4>base</custom_label_4><custom_score>509</custom_score></offer>
       <offer id="79799" available="true">
         <name>Настольная игра Время приключений. Карточные войны: Лимонохват против Гантера</name>
         <model>Время приключений. Карточные войны: Лимонохват против Гантера</model>
@@ -10404,7 +10404,7 @@
         <custom_label_0>30385/43583/30272/28588/30286/28811/28577</custom_label_0>
         <custom_label_1>2</custom_label_1>
         <custom_label_2>Дополнение</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Small World</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="81525" available="true">
         <name>Настольная игра Фак мой мозг</name>
         <model>Фак мой мозг</model>
@@ -15913,7 +15913,7 @@
         <custom_label_0>30385/42817/28588/28577/43332/31038/31035/30526/31056/31037/42394/31028/30272/30289</custom_label_0>
         <custom_label_1>2</custom_label_1>
         <custom_label_2>Дополнение</custom_label_2>
-      <custom_label_3>Strashnye skazki</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Strashnye skazki</custom_label_3><custom_label_4>Strashnye skazki</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="81825" available="true">
         <name>Настольная игра Ёкай</name>
         <model>Ёкай</model>
@@ -16084,7 +16084,7 @@
         <custom_label_0>30385/43583/57683/30272/28588/30286/28811/28577</custom_label_0>
         <custom_label_1>2</custom_label_1>
         <custom_label_2>Дополнение</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Small World</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="143977" available="true">
         <name>Battletech: Inner Sphere Direct Fire Lance</name>
         <model>Battletech: Inner Sphere Direct Fire Lance</model>
@@ -19109,7 +19109,7 @@
         <custom_label_0>30385/42817/28588/28577/43332/31038/30526/31056/31476/31037/31028/30272/30289</custom_label_0>
         <custom_label_1>2</custom_label_1>
         <custom_label_2>Дополнение</custom_label_2>
-      <custom_label_3>Strashnye skazki</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Strashnye skazki</custom_label_3><custom_label_4>Strashnye skazki</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="792832" available="true">
         <name>Набор миниатюр Warhammer Legiones Astartes: Combi-weapons &amp; Shotgun Upgrade Set</name>
         <model>Legiones Astartes: Combi-weapons &amp; Shotgun Upgrade Set</model>
@@ -23663,7 +23663,7 @@
         <custom_label_0>30385/31476/28629/42394/31174/31028/30972/30520/31055</custom_label_0>
         <custom_label_1>1</custom_label_1>
         <custom_label_2>НРИ</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Dyuna Imperiya</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="81742" available="true">
         <name>Настольная игра Атака Кракена</name>
         <model>Атака Кракена</model>
@@ -32111,7 +32111,7 @@
         <custom_label_0>28588/28577/28773/42791/28775/30385/28778/30272/30289/28763/28772</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>Strashnye skazki</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="796104" available="true">
         <name>Фигурка JoyToy. Warhammer 30,000: Night Lords Konrad Curze Primarch of the Night Lords Legion</name>
         <model>Фигурка JoyToy. Warhammer 30,000: Night Lords Konrad Curze Primarch of the Night Lords Legion</model>
