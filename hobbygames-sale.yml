@@ -2840,7 +2840,7 @@
         <custom_label_0>28588/42394/28778/30385/28763/30258/28577</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>exclude</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Evolyutsiya</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="198063" available="true">
         <name>Настольная игра Жри их всех</name>
         <model>Жри их всех</model>
@@ -2976,7 +2976,7 @@
         <custom_label_0>30385/63021/31055/28782/28588/31035/28826/28577/28775/28778/30547/30977/30517/31057/28763/30520/30521/31058/28767/29246</custom_label_0>
         <custom_label_1>1</custom_label_1>
         <custom_label_2>Настольная игра</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Zvezdnye Imperii</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="86222" available="true">
         <name>Настольная игра ЗБС: Злобная, бесстыжая, смешная игра</name>
         <model>ЗБС: Злобная, бесстыжая, смешная игра</model>
@@ -3147,7 +3147,7 @@
         <custom_label_0>30385/31568/31056/31571/31572/43583/63021/28588/31055/28782/31030/30524/28826/28577/30386/28775/28778/28763/30520</custom_label_0>
         <custom_label_1>1</custom_label_1>
         <custom_label_2>Настольная игра</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Zvezdnye Imperii</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="94131" available="true">
         <name>Настольная игра Эпичные схватки боевых магов: Крутагидон. Экстремально острый чипсихоз</name>
         <model>Эпичные схватки боевых магов: Крутагидон. Экстремально острый чипсихоз</model>
@@ -3334,7 +3334,7 @@
         <custom_label_0>30385/31032/42534/31034/31055/28782/28588/31030/31026/42393/31036/42394/31174/31028/31029/28826/28577/28775/28778/28777/31058/28763/30520/28767/43106</custom_label_0>
         <custom_label_1>2</custom_label_1>
         <custom_label_2>Настольная игра</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Zvezdnye Imperii</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="96171" available="true">
         <name>Настольная игра Мезень</name>
         <model>Мезень</model>
@@ -3503,7 +3503,7 @@
         <custom_label_0>30385/30760/28588/28577/43583/57683/31030/28773/31026/28778/28763/28760</custom_label_0>
         <custom_label_1>0</custom_label_1>
         <custom_label_2>Настольная игра</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Kolt Ekspress</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="788622" available="true">
         <name>Набор "Ходячие мертвецы"</name>
         <model>Набор "Ходячие мертвецы"</model>
@@ -3622,7 +3622,7 @@
         <custom_label_0>30385/42534/42617/43583/31055/28782/28588/31030/31026/31036/42394/30322/30272/28826/28577/29094/28775/30547/28763/30520/30899</custom_label_0>
         <custom_label_1>2</custom_label_1>
         <custom_label_2>Настольная игра</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Zvezdnye Imperii</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="33026" available="true">
         <name>Настольная игра Черепашьи бега</name>
         <model>Черепашьи бега</model>
@@ -3844,7 +3844,7 @@
         <custom_label_0>28588/28577/42791/28772/30385</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>Oathsworn</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="188847" available="true">
         <name>Дополнение Ticket to Ride: Франция и Дикий Запад</name>
         <model>Ticket to Ride: Франция и Дикий Запад</model>
@@ -4152,7 +4152,7 @@
         <custom_label_0>30385/30322/28588/30272/28826/28577</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Zvezdnye Imperii</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="151852" available="true">
         <name>Дополнение Зомбицид: Живым или не очень. Смерть на коне</name>
         <model>Зомбицид: Живым или не очень. Смерть на коне</model>
@@ -5483,7 +5483,7 @@
         <custom_label_0>30385/31057/28764/28588/28773/28778/29212/28577</custom_label_0>
         <custom_label_1>0</custom_label_1>
         <custom_label_2>Настольная игра</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Ekivoki</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="86931" available="true">
         <name>Дополнение Fallout: Атомные узы</name>
         <model>Fallout: Атомные узы</model>
@@ -7400,7 +7400,7 @@
         <custom_label_0>28588/28577/42704/30272/27906/42885/42791/30385/28775/28778/28774/28772/28760</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>Oathsworn</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="94788" available="true">
         <name>Настольная игра Энциклопедия</name>
         <model>Энциклопедия</model>
@@ -7552,7 +7552,7 @@
         <custom_label_0>28588/28778/30385/28763/30258/28577/29246</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>exclude</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Evolyutsiya</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="795282" available="true">
         <name>Берсерк. Герои. Крах святынь. Стартовый набор: Эйнар</name>
         <model>Берсерк. Герои. Крах святынь. Стартовый набор: Эйнар</model>
@@ -11508,7 +11508,7 @@
         <custom_label_0>28588/28764/28778/30385/28763/30258/28577</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>exclude</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Evolyutsiya</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="756485" available="true">
         <name>Дополнение Ужас Аркхэма. Карточная игра: Колода сыщика. Жаклин Файн</name>
         <model>Ужас Аркхэма. Карточная игра: Колода сыщика. Жаклин Файн</model>
@@ -13258,7 +13258,7 @@
         <custom_label_0>28588/28778/30385/28763/30258/28577</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>exclude</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Evolyutsiya</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="134193" available="true">
         <name>Настольная игра Война теней</name>
         <model>Война теней</model>
@@ -13534,7 +13534,7 @@
         <custom_label_0>28588/28577/42704/30272/42927/30385</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>Oathsworn</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="191896" available="true">
         <name>Набор миниатюр Warhammer Necrons: Nekrosor Ammentar</name>
         <model>Necrons: Nekrosor Ammentar</model>
@@ -14183,7 +14183,7 @@
         <custom_label_0>30385/42701/28588/28577/42704/30272/42927/42394</custom_label_0>
         <custom_label_1>13</custom_label_1>
         <custom_label_2>Аксессуары</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>Oathsworn</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="49174" available="true">
         <name>Настольная игра Ётта</name>
         <model>Ётта</model>
@@ -14476,7 +14476,7 @@
         <custom_label_0>28588/30304/30258/28577</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>exclude</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Evolyutsiya</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="195858" available="true">
         <name>StarCraft. Zerg: Queen</name>
         <model>StarCraft. Zerg: Queen</model>
@@ -14801,7 +14801,7 @@
         <custom_label_0>30385/43583/31035/31031/30322/28588/30272/31174/31028/28826/28577/30520/31055</custom_label_0>
         <custom_label_1>2</custom_label_1>
         <custom_label_2>Дополнение</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Zvezdnye Imperii</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="789899" available="true">
         <name>Набор миниатюр Warhammer Armageddon. Battalion: Adepta Sororitas</name>
         <model>Armageddon. Battalion: Adepta Sororitas</model>
@@ -16118,7 +16118,7 @@
         <custom_label_0>28764/28773/28778/30385/28577/29212</custom_label_0>
         <custom_label_1>1</custom_label_1>
         <custom_label_2>Настольная игра</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Ekivoki</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="101473" available="true">
         <name>Дополнение Small World: Коллекция дополнений №1</name>
         <model>Small World: Коллекция дополнений №1</model>
@@ -17140,7 +17140,7 @@
         <custom_label_0>28782/30322/30272/42791/30385/28826/28577/29094/28778/30547/28763/28772</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Zvezdnye Imperii</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="756624" available="true">
         <name>Колода MTG. Teenage Mutant Ninja Turtles. Commander: Turtle Power!</name>
         <model>MTG. Teenage Mutant Ninja Turtles. Commander: Turtle Power!</model>
@@ -17481,7 +17481,7 @@
         <custom_label_0>28588/30509/30385/31057/28778/29212/28577</custom_label_0>
         <custom_label_1>2</custom_label_1>
         <custom_label_2>Настольная игра</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Ekivoki</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="91672" available="true">
         <name>Настольная игра Смертельные материалы: Семь грехов</name>
         <model>Смертельные материалы: Семь грехов</model>
@@ -19435,7 +19435,7 @@
         <custom_label_0>28588/30304/30258/28577</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>Evolyutsiya</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="153344" available="true">
         <name>Настольная игра Какого лешего?</name>
         <model>Какого лешего?</model>
@@ -20868,7 +20868,7 @@
         <custom_label_0>28588/28773/28778/30385/29212/28577</custom_label_0>
         <custom_label_1>3</custom_label_1>
         <custom_label_2>Настольная игра</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Ekivoki</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="37448" available="true">
         <name>Настольная игра Ёрш</name>
         <model>Ёрш</model>
@@ -24660,7 +24660,7 @@
         <custom_label_0>28588/30304/30258/28577</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>exclude</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Evolyutsiya</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="154839" available="true">
         <name>Набор миниатюр Battletech: Recon &amp; Hunter Lances</name>
         <model>Battletech: Recon &amp; Hunter Lances</model>
@@ -28856,7 +28856,7 @@
         <custom_label_0>30385/30760/28588/28577/31174/30862/30272</custom_label_0>
         <custom_label_1>3</custom_label_1>
         <custom_label_2>Дополнение</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Kolt Ekspress</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="94093" available="true">
         <name>Набор миниатюр Warhammer Chaos Space Marines: Possessed (2022)</name>
         <model>Chaos Space Marines: Possessed (2022)</model>
@@ -30862,7 +30862,7 @@
         <custom_label_0>30385/30760/28588/28577/31174/30862/30272</custom_label_0>
         <custom_label_1>2</custom_label_1>
         <custom_label_2>Дополнение</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Kolt Ekspress</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="84599" available="true">
         <name>Набор миниатюр Warhammer Adeptus Mechanicus: Ironstrider</name>
         <model>Adeptus Mechanicus: Ironstrider</model>
@@ -31461,7 +31461,7 @@
         <custom_label_0>28588/28773/28778/30385/29212/28577</custom_label_0>
         <custom_label_1>9</custom_label_1>
         <custom_label_2>Фигурки</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Ekivoki</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="77914" available="true">
         <name>Набор миниатюр Warhammer Space Wolves Hounds of Morkai</name>
         <model>Space Wolves Hounds of Morkai</model>
@@ -32317,7 +32317,7 @@
         <custom_label_0>28588/30304/30258/28577</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>exclude</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Evolyutsiya</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="86775" available="true">
         <name>Настольная игра Pirate Box</name>
         <model>Pirate Box</model>
@@ -34740,7 +34740,7 @@
         <custom_label_0>28588/30304/30258/28577</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>exclude</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Evolyutsiya</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="62566" available="true">
         <name>Набор миниатюр Warhammer Necromunda: Escher Gang</name>
         <model>Necromunda: Escher Gang</model>
