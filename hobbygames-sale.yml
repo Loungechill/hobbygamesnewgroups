@@ -686,7 +686,7 @@
         <custom_label_0>30385/42890/63021/28588/28782/28764/28577/28766/28792/28765</custom_label_0>
         <custom_label_1>2</custom_label_1>
         <custom_label_2>Настольная игра</custom_label_2>
-      <custom_label_3>exclude</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Kolonizatory</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="794033" available="true">
         <name>Настольная игра Лесной воришка</name>
         <model>Лесной воришка</model>
@@ -3452,7 +3452,7 @@
         <custom_label_0>30385/30291/28588/30272/28792/28577</custom_label_0>
         <custom_label_1>0</custom_label_1>
         <custom_label_2>Дополнение</custom_label_2>
-      <custom_label_3>Kolonizatory</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Kolonizatory</custom_label_3><custom_label_4>Kolonizatory</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="794498" available="true">
         <name>Дополнение Ужас Аркхэма. Карточная игра: Второй сезон. Колода сыщика: Кэролин Ферн</name>
         <model>Ужас Аркхэма. Карточная игра: Второй сезон. Колода сыщика: Кэролин Ферн</model>
@@ -3759,7 +3759,7 @@
         <custom_label_0>57683/57684/57686/28588/30291/30272/28792/28577</custom_label_0>
         <custom_label_1>1</custom_label_1>
         <custom_label_2>Дополнение</custom_label_2>
-      <custom_label_3>Kolonizatory</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Kolonizatory</custom_label_3><custom_label_4>Kolonizatory</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="138330" available="true">
         <name>Дополнение Остров духов: Инкарнация природы</name>
         <model>Остров духов: Инкарнация природы</model>
