@@ -126,7 +126,7 @@
         <custom_label_0>30385/31032/31218/31057/31568/31056/31570/31572/42534/42617/42642/42838/42928/43073/43217/43583/57683/57684/63021/31038/28588/31034/31055/31035/31476/31037/28764/31030/31033/31026/42393/31036/31122/42394/31174/31028/31029/30386/28778/30512/30977/30516/30517/30976/30521/31058/30753/30899/28790/28577</custom_label_0>
         <custom_label_1>0</custom_label_1>
         <custom_label_2>Настольная игра</custom_label_2>
-      <custom_label_3>Ticket To Ride</custom_label_3><custom_label_4>Ticket To Ride</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Ticket To Ride</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="794424" available="true">
         <name>Настольная игра Ticket to Ride: Северное сияние</name>
         <model>Ticket to Ride: Северное сияние</model>
@@ -413,7 +413,7 @@
         <custom_label_0>30385/31568/31056/31570/31572/42642/28588/28782/28764/30386/28775/30977</custom_label_0>
         <custom_label_1>0</custom_label_1>
         <custom_label_2>Настольная игра</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="791884" available="true">
         <name>Настольная игра Кои</name>
         <model>Кои</model>
@@ -514,7 +514,7 @@
         <custom_label_0>30385/31568/31056/31570/42642/42998/28588/28577/62913/63021/30526/28764/30507/42791/30522/30524/30386/28775/28760/29246/42546</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="68375" available="true">
         <name>Настольная игра Fallout</name>
         <model>Fallout</model>
@@ -668,7 +668,7 @@
         <custom_label_0>30385/29817/31570/31056/42928/63021/28588/30526/28764/31026/30522/28763/28790/28577</custom_label_0>
         <custom_label_1>2</custom_label_1>
         <custom_label_2>Настольная игра</custom_label_2>
-      <custom_label_3>Ticket To Ride</custom_label_3><custom_label_4>Ticket To Ride</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Ticket To Ride</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="152657" available="true">
         <name>Настольная игра CATAN: 3D Edition</name>
         <model>CATAN: 3D Edition</model>
@@ -686,7 +686,7 @@
         <custom_label_0>30385/42890/63021/28588/28782/28764/28577/28766/28792/28765</custom_label_0>
         <custom_label_1>2</custom_label_1>
         <custom_label_2>Настольная игра</custom_label_2>
-      <custom_label_3>Kolonizatory</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="794033" available="true">
         <name>Настольная игра Лесной воришка</name>
         <model>Лесной воришка</model>
@@ -855,7 +855,7 @@
         <custom_label_0>30385/29817/42642/28588/30680/28788/28764/28773/29094/28778/30455/42546</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Effektivnye tovary</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="68502" available="true">
         <name>Настольная игра Место преступления</name>
         <model>Место преступления</model>
@@ -1890,7 +1890,7 @@
         <custom_label_0>30385/43146/28588/28577/43583/30518/31056/31174/42885/28824/29094/28778/28774/28760</custom_label_0>
         <custom_label_1>1</custom_label_1>
         <custom_label_2>Настольная игра</custom_label_2>
-      <custom_label_3>Zombitsid</custom_label_3><custom_label_4>Zombitsid</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Zombitsid</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="76803" available="true">
         <name>Настольная игра Трамвай смерти</name>
         <model>Трамвай смерти</model>
@@ -2653,7 +2653,7 @@
         <custom_label_0>30385/31046/28788/63048/28588/28764/42883/28775/42546</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Effektivnye tovary</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="74642" available="true">
         <name>Настольная игра Гравити Фолз</name>
         <model>Гравити Фолз</model>
@@ -2840,7 +2840,7 @@
         <custom_label_0>28588/42394/28778/30385/28763/30258/28577</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="198063" available="true">
         <name>Настольная игра Жри их всех</name>
         <model>Жри их всех</model>
@@ -2908,7 +2908,7 @@
         <custom_label_0>28629/30700</custom_label_0>
         <custom_label_1>0</custom_label_1>
         <custom_label_2>НРИ</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="184962" available="true">
         <name>Дополнение Древний Ужас: Хребты Безумия</name>
         <model>Древний Ужас: Хребты Безумия</model>
@@ -3964,7 +3964,7 @@
         <custom_label_0>30385/42534/42617/43025/28588/28577/43073/43217/43583/57684/31038/31055/28782/31037/28764/31030/31026/31036/42394/31174/31028/29094/28775/28758</custom_label_0>
         <custom_label_1>4</custom_label_1>
         <custom_label_2>Настольная игра</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>Effektivnye tovary</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="100521" available="true">
         <name>Дополнение Эпичные схватки боевых магов: Крутагидон. Братство конца</name>
         <model>Эпичные схватки боевых магов: Крутагидон. Братство конца</model>
@@ -4766,7 +4766,7 @@
         <custom_label_0>28588/30272/28792/28577/42547</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="176328" available="true">
         <name>Дополнение Ктулху: Смерть может умереть. Четвёртый сезон</name>
         <model>Ктулху: Смерть может умереть. Четвёртый сезон</model>
@@ -5416,7 +5416,7 @@
         <custom_label_0>28588/28577/27906/31055/30385/42885/42791/30310/30272/29094/28769/28774/28772/28760</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Kromeshnaya tma</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="153777" available="true">
         <name>Настольная игра Adventure Games: Экспедиция в Азкану</name>
         <model>Adventure Games: Экспедиция в Азкану</model>
@@ -6031,7 +6031,7 @@
         <custom_label_0>28588/28577/62788/30272/42547</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Heroes of Might and Magic III The Board Game</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Heroes of Might and Magic III The Board Game</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="75197" available="true">
         <name>Настольная игра Моя первая осада замка</name>
         <model>Моя первая осада замка</model>
@@ -6577,7 +6577,7 @@
         <custom_label_0>28588/28577/62788/30272/42547</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Heroes of Might and Magic III The Board Game</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Heroes of Might and Magic III The Board Game</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="58998" available="true">
         <name>Настольная игра Чужая планета</name>
         <model>Чужая планета</model>
@@ -7552,7 +7552,7 @@
         <custom_label_0>28588/28778/30385/28763/30258/28577/29246</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="795282" available="true">
         <name>Берсерк. Герои. Крах святынь. Стартовый набор: Эйнар</name>
         <model>Берсерк. Герои. Крах святынь. Стартовый набор: Эйнар</model>
@@ -7688,7 +7688,7 @@
         <custom_label_0>31621/31087/43058/43386/42546</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="193585" available="true">
         <name>Настольная игра Альпы</name>
         <model>Альпы</model>
@@ -7823,7 +7823,7 @@
         <custom_label_0>31621/28670/30275/28705</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="94968" available="true">
         <name>Дополнение Ужас Аркхэма. Карточная игра: Наследие Данвича. Возвращение</name>
         <model>Ужас Аркхэма. Карточная игра: Наследие Данвича. Возвращение</model>
@@ -8740,7 +8740,7 @@
         <custom_label_0>31621/28670/30275/43032</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="148148" available="true">
         <name>Аксессуар Oathsworn: Верные клятве. Тайны Темнолесья. Арсенал</name>
         <model>Oathsworn: Верные клятве. Тайны Темнолесья. Арсенал</model>
@@ -9061,7 +9061,7 @@
         <custom_label_0>30385/31498/28588/30272/42803/28577/42927/43583</custom_label_0>
         <custom_label_1>1</custom_label_1>
         <custom_label_2>Дополнение</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Voyny Chyornoy Rozy Vozrozhdenie</custom_label_4><custom_score>509</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>509</custom_score></offer>
       <offer id="144078" available="true">
         <name>Берсерк: Драконы Лаара. Коллекционный набор</name>
         <model>Берсерк: Драконы Лаара. Коллекционный набор</model>
@@ -9213,7 +9213,7 @@
         <custom_label_0>28588/28577/27906/28782</custom_label_0>
         <custom_label_1>13</custom_label_1>
         <custom_label_2>Настольная игра</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="152056" available="true">
         <name>Набор миниатюр Warhammer Kill Team: Kasrkin</name>
         <model>Kill Team: Kasrkin</model>
@@ -9487,7 +9487,7 @@
         <custom_label_0>31621/28670/29112/30273/31087/42546</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>Warhammer 40000</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>Warhammer 40000</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="75745" available="true">
         <name>Дополнение Каркассон: Аббатство и мэр</name>
         <model>Каркассон: Аббатство и мэр</model>
@@ -9809,7 +9809,7 @@
         <custom_label_0>31621/28671/30138/29271/28729/29270/30265/43315</custom_label_0>
         <custom_label_1>8</custom_label_1>
         <custom_label_2>Книги и журналы</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="93514" available="true">
         <name>Настольная игра Рик и Морти: Близкие риконтакты риковой степени</name>
         <model>Рик и Морти: Близкие риконтакты риковой степени</model>
@@ -9861,7 +9861,7 @@
         <custom_label_0>30385/31055/43570/28588/28577/43571/30272/28782/42791/28775/28772</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="188812" available="true">
         <name>Настольная игра Динопрятки</name>
         <model>Динопрятки</model>
@@ -11508,7 +11508,7 @@
         <custom_label_0>28588/28764/28778/30385/28763/30258/28577</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="756485" available="true">
         <name>Дополнение Ужас Аркхэма. Карточная игра: Колода сыщика. Жаклин Файн</name>
         <model>Ужас Аркхэма. Карточная игра: Колода сыщика. Жаклин Файн</model>
@@ -12560,7 +12560,7 @@
         <custom_label_0>30385/31632/28588/28577/28764/42394/30272</custom_label_0>
         <custom_label_1>2</custom_label_1>
         <custom_label_2>Дополнение</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="789993" available="true">
         <name>Настольная игра Элементарно! Убийство в День независимости</name>
         <model>Элементарно! Убийство в День независимости</model>
@@ -13258,7 +13258,7 @@
         <custom_label_0>28588/28778/30385/28763/30258/28577</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="134193" available="true">
         <name>Настольная игра Война теней</name>
         <model>Война теней</model>
@@ -13806,7 +13806,7 @@
         <custom_label_0>31621/28671/29849/29271</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="176441" available="true">
         <name>Infinity Deathmatch: TAG Raid. Platinum Pledge</name>
         <model>Infinity Deathmatch: TAG Raid. Platinum Pledge</model>
@@ -14476,7 +14476,7 @@
         <custom_label_0>28588/30304/30258/28577</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="195858" available="true">
         <name>StarCraft. Zerg: Queen</name>
         <model>StarCraft. Zerg: Queen</model>
@@ -14904,7 +14904,7 @@
         <custom_label_0>31621/43218/42954/42599/62718/43047/43048/43049/31174</custom_label_0>
         <custom_label_1>0</custom_label_1>
         <custom_label_2>Стартовый набор</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="136484" available="true">
         <name>Набор миниатюр Warhammer Dark Angels: Inner Circle Companions</name>
         <model>Dark Angels: Inner Circle Companions</model>
@@ -15231,7 +15231,7 @@
         <custom_label_0>28588/28778/30385/28763/30258/28577</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="144736" available="true">
         <name>Настольная игра Змейки-злодейки</name>
         <model>Змейки-злодейки</model>
@@ -15673,7 +15673,7 @@
         <custom_label_0>28588/28577/30413/30272</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="102576" available="true">
         <name>Берсерк. Семена раздора. Дисплей бустеров</name>
         <model>Берсерк. Семена раздора. Дисплей бустеров</model>
@@ -16239,7 +16239,7 @@
         <custom_label_0>28588/30304/30258/28577</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="151707" available="true">
         <name>Набор миниатюр Infinity. Operation: Sandtrap</name>
         <model>Infinity. Operation: Sandtrap</model>
@@ -17054,7 +17054,7 @@
         <custom_label_0>28588/28577/43294/30272/63022/28782/28764/42791/30385/29094/28775/28772/28785</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="198632" available="true">
         <name>EXIT-квест: Охота в Амстердаме</name>
         <model>EXIT-квест: Охота в Амстердаме</model>
@@ -17772,7 +17772,7 @@
         <custom_label_0>31621/28671/30265/43316/30199/29273</custom_label_0>
         <custom_label_1>22</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="151490" available="true">
         <name>Настольная игра RuneScape Kingdoms: Shadow of Elvarg</name>
         <model>RuneScape Kingdoms: Shadow of Elvarg</model>
@@ -21908,7 +21908,7 @@
         <custom_label_0>30385/31057/43573/28588/28577/63021/28782/29094/28760</custom_label_0>
         <custom_label_1>8</custom_label_1>
         <custom_label_2>Настольная игра</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>Effektivnye tovary</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="190343" available="true">
         <name>Загребелки</name>
         <model>Загребелки</model>
@@ -22247,7 +22247,7 @@
         <custom_label_0>31621/43285/42435</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="193562" available="true">
         <name>Дополнение Агрикола: Старейшина</name>
         <model>Агрикола: Старейшина</model>
@@ -22637,7 +22637,7 @@
         <custom_label_0>31621/28670/30275/31480</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="188837" available="true">
         <name>Набор миниатюр Ultramarines: Cato Sicarius</name>
         <model>Ultramarines: Cato Sicarius</model>
@@ -23507,7 +23507,7 @@
         <custom_label_0>31621/43287/42435/28677</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="133025" available="true">
         <name>Настольная игра Алиби: Смертельное блюдо</name>
         <model>Алиби: Смертельное блюдо</model>
@@ -24660,7 +24660,7 @@
         <custom_label_0>28588/30304/30258/28577</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="154839" available="true">
         <name>Набор миниатюр Battletech: Recon &amp; Hunter Lances</name>
         <model>Battletech: Recon &amp; Hunter Lances</model>
@@ -26783,7 +26783,7 @@
         <custom_label_0>31621/28671/29855/29271/30265/43316</custom_label_0>
         <custom_label_1>23</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="190193" available="true">
         <name>Набор миниатюр Warhammer White Scars: Suboden Khan</name>
         <model>White Scars: Suboden Khan</model>
@@ -27040,7 +27040,7 @@
         <custom_label_0>31621/28671/29855/29271</custom_label_0>
         <custom_label_1>23</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="81092" available="true">
         <name>Набор миниатюр Warhammer Space Marines Primaris Reivers</name>
         <model>Space Marines Primaris Reivers</model>
@@ -27143,7 +27143,7 @@
         <custom_label_0>28764/30385/28775/28774</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="179385" available="true">
         <name>Набор миниатюр Warhammer Infinity. Yu Jing N5: Imperial Service Expansion Pack Beta</name>
         <model>Infinity. Yu Jing N5: Imperial Service Expansion Pack Beta</model>
@@ -27437,7 +27437,7 @@
         <custom_label_0>31621/43218/28575/42892/30385/42890/43370/31087/43305/43323/42382</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="179336" available="true">
         <name>Набор миниатюр Warhammer Space Wolves: Blood Claws</name>
         <model>Space Wolves: Blood Claws</model>
@@ -28019,7 +28019,7 @@
         <custom_label_0>28574/28617/28753/29907/28912</custom_label_0>
         <custom_label_1>18</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Kraski Vallejo</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Kraski Vallejo</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="103204" available="true">
         <name>Infinity. Reinforcements: PanOceania Pack Alpha</name>
         <model>Infinity. Reinforcements: PanOceania Pack Alpha</model>
@@ -28396,7 +28396,7 @@
         <custom_label_0>31621/28670/28688/30273</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="196360" available="true">
         <name>Аксессуар BattleTech: Колода инициативы</name>
         <model>BattleTech: Колода инициативы</model>
@@ -29062,7 +29062,7 @@
         <custom_label_0>28588/28577/43141/30272</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>Effektivnye tovary</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="175957" available="true">
         <name>Сборная модель Дом с соломенной крышей (1:72)</name>
         <model>Дом с соломенной крышей (1:72)</model>
@@ -31067,7 +31067,7 @@
         <custom_label_0>28574/28617/28753/29907/28912</custom_label_0>
         <custom_label_1>18</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Kraski Vallejo</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Kraski Vallejo</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="145208" available="true">
         <name>Настольная игра 3 сентября</name>
         <model>3 сентября</model>
@@ -31529,7 +31529,7 @@
         <custom_label_0>31621/28670/29112/30273</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="191748" available="true">
         <name>Настольная игра Котомания</name>
         <model>Котомания</model>
@@ -31581,7 +31581,7 @@
         <custom_label_0>31621/43218/28575/43370/28671/29853/29271</custom_label_0>
         <custom_label_1>23</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="148884" available="true">
         <name>Набор костеров "Тундра"</name>
         <model>Набор костеров "Тундра"</model>
@@ -32317,7 +32317,7 @@
         <custom_label_0>28588/30304/30258/28577</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="86775" available="true">
         <name>Настольная игра Pirate Box</name>
         <model>Pirate Box</model>
@@ -34740,7 +34740,7 @@
         <custom_label_0>28588/30304/30258/28577</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="62566" available="true">
         <name>Набор миниатюр Warhammer Necromunda: Escher Gang</name>
         <model>Necromunda: Escher Gang</model>
@@ -34859,7 +34859,7 @@
         <custom_label_0>31621/28671/28731/29270</custom_label_0>
         <custom_label_1>21</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="185232" available="true">
         <name>Берсерк. Герои. Генерал: Сахана</name>
         <model>Берсерк. Герои. Генерал: Сахана</model>
@@ -35592,7 +35592,7 @@
         <custom_label_0>31621/42599/43189</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="756586" available="true">
         <name>Фигурка JoyToy. Space Marine 2: Game Edition Black Templars Heavy Intercessor with Heavy Bolt Rifle and Bolt Pistol</name>
         <model>Фигурка JoyToy. Space Marine 2: Game Edition Black Templars Heavy Intercessor with Heavy Bolt Rifle and Bolt Pistol</model>
@@ -37558,7 +37558,7 @@
         <custom_label_0>31621/42599/43050</custom_label_0>
         <custom_label_1>3</custom_label_1>
         <custom_label_2>Аксессуары</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="103069" available="true">
         <name>Infinity. Marut</name>
         <model>Infinity. Marut</model>
@@ -39616,7 +39616,7 @@
         <custom_label_0>31621/43218/28575/42892/30385/42890/43370/28671/29122/29270</custom_label_0>
         <custom_label_1>24</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="178016" available="true">
         <name>Набор миниатюр Warhammer The Hobbit: Bolg, Spawn Of Azog</name>
         <model>The Hobbit: Bolg, Spawn Of Azog</model>
@@ -41853,7 +41853,7 @@
         <custom_label_0>31621/42599/43593/42547</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="199101" available="true">
         <name>Набор миниатюр Infinity. Nomads: Riot Grrls</name>
         <model>Infinity. Nomads: Riot Grrls</model>
@@ -43018,7 +43018,7 @@
         <custom_label_0>31621/43218/42954/42599/43189/62718</custom_label_0>
         <custom_label_1>7</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="189331" available="true">
         <name>Сборная модель War Thunder. Немецкий сверхтяжёлый танк "Маус" (1:100)</name>
         <model>War Thunder. Немецкий сверхтяжёлый танк "Маус" (1:100)</model>
@@ -44027,7 +44027,7 @@
         <custom_label_0>31621/28671/28731/29270</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="189474" available="true">
         <name>Значок металлический "Комитет: Стражи"</name>
         <model>Значок металлический "Комитет: Стражи"</model>
@@ -44726,7 +44726,7 @@
         <custom_label_0>30385/42890/42955/31621/42599/42956/28588/28577/43218/43403/43404</custom_label_0>
         <custom_label_1>2</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="153545" available="true">
         <name>Warcrow. Hegemony: Aggressors</name>
         <model>Warcrow. Hegemony: Aggressors</model>
@@ -45533,7 +45533,7 @@
         <custom_label_0>28588/28773/42791/30385/28778/30288/30272/28577/28789/28763/28772/28760</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="793544" available="true">
         <name>Фигурка JoyToy. Warhammer 40,000: Blood Angels Sanguinary Priest with Heavy bolt pistol, chainsword and narthecium</name>
         <model>Фигурка JoyToy. Warhammer 40,000: Blood Angels Sanguinary Priest with Heavy bolt pistol, chainsword and narthecium</model>
@@ -46188,7 +46188,7 @@
         <custom_label_0>31621/43218/28575/42892/30385/42890/43370/43285/42435</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="788639" available="true">
         <name>Набор миниатюр Infinity. Aleph: Essentials Aleph Army Pack</name>
         <model>Infinity. Aleph: Essentials Aleph Army Pack</model>
@@ -46629,7 +46629,7 @@
         <custom_label_0>31621/28671/29272/30548</custom_label_0>
         <custom_label_1>21</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="98877" available="true">
         <name>Набор миниатюр Warhammer Kharadron Overlords: Codewright</name>
         <model>Kharadron Overlords: Codewright</model>
@@ -46646,7 +46646,7 @@
         <custom_label_0>31621/28671/29122/29270</custom_label_0>
         <custom_label_1>23</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="96772" available="true">
         <name>Набор миниатюр Warhammer Astra Militarum: Lord Castellan Ursula Creed</name>
         <model>Astra Militarum: Lord Castellan Ursula Creed</model>
@@ -47177,7 +47177,7 @@
         <custom_label_0>31621/28671/30138/29271</custom_label_0>
         <custom_label_1>24</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="146884" available="true">
         <name>Набор красок Vallejo Effects: Leather and Metal 72.189</name>
         <model>Набор красок Vallejo Effects: Leather and Metal 72.189</model>
@@ -47334,7 +47334,7 @@
         <custom_label_0>31621/29861/28671/29271</custom_label_0>
         <custom_label_1>22</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="99842" available="true">
         <name>Миниатюра Набор миниатюр "Скелеты"</name>
         <model>Набор миниатюр "Скелеты"</model>
@@ -47796,7 +47796,7 @@
         <custom_label_0>31621/28671/30199/29273/28732</custom_label_0>
         <custom_label_1>23</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="151391" available="true">
         <name>Сборная модель Российский бронеавтомобиль "Тайфун-К" (1:72)</name>
         <model>Российский бронеавтомобиль "Тайфун-К" (1:72)</model>
@@ -48529,7 +48529,7 @@
         <custom_label_0>31621/43218/28575/42892/30385/42890/43370/43306/31087/43323/42382/28677</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="151162" available="true">
         <name>Сборная модель Немецкий истребитель танков "Элефант"</name>
         <model>Немецкий истребитель танков "Элефант"</model>
@@ -48718,7 +48718,7 @@
         <custom_label_0>31621/28671/28719/29270</custom_label_0>
         <custom_label_1>22</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="99113" available="true">
         <name>Конструктор LEGO Ninjago: Робот-гонщик Эво Кая 71783</name>
         <model>Конструктор LEGO Ninjago: Робот-гонщик Эво Кая 71783</model>
@@ -49402,7 +49402,7 @@
         <custom_label_0>31621/28671/28729/29270</custom_label_0>
         <custom_label_1>22</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="147994" available="true">
         <name>Фигурка Funko POP! Movies. The Lord of the Rings: Samwise Gamgee 445</name>
         <model>Фигурка Funko POP! Movies. The Lord of the Rings: Samwise Gamgee 445</model>
@@ -52053,7 +52053,7 @@
         <custom_label_0>28588/28782/42791/30385/29094/28775/30272/30308/28577/30256/28763/28772</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="197360" available="true">
         <name>Фигурка Funko POP! Television. The Last of Us: Ellie 1844</name>
         <model>Фигурка Funko POP! Television. The Last of Us: Ellie 1844</model>
@@ -53691,7 +53691,7 @@
         <custom_label_0>28574/28617/28912</custom_label_0>
         <custom_label_1>0</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Kraski Vallejo</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Kraski Vallejo</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="190279" available="true">
         <name>Фигурка Funko POP! Movies. Zootopia: Judy Hopps 1652</name>
         <model>Фигурка Funko POP! Movies. Zootopia: Judy Hopps 1652</model>
@@ -54203,7 +54203,7 @@
         <custom_label_0>31621/28671/30126/29273</custom_label_0>
         <custom_label_1>23</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="99361" available="true">
         <name>Фигурка Funko POP! Movies. Trick 'r Treat: Chuckles 1244</name>
         <model>Фигурка Funko POP! Movies. Trick 'r Treat: Chuckles 1244</model>
@@ -54736,7 +54736,7 @@
         <custom_label_0>28574/28617/43092/31075/29907</custom_label_0>
         <custom_label_1>12</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Kraski Zvezda</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="176051" available="true">
         <name>Аксессуар ISS Vanguard: Close Counters Miniatures Expansion</name>
         <model>ISS Vanguard: Close Counters Miniatures Expansion</model>
@@ -54907,7 +54907,7 @@
         <custom_label_0>28574/28617/28753/29907/28912</custom_label_0>
         <custom_label_1>17</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Kraski Vallejo</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Kraski Vallejo</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="143682" available="true">
         <name>Набор миниатюр Infinity. Hassassin Expansion Pack Alpha</name>
         <model>Infinity. Hassassin Expansion Pack Alpha</model>
@@ -55097,7 +55097,7 @@
         <custom_label_0>31621/28671/29855/29271</custom_label_0>
         <custom_label_1>23</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="100032" available="true">
         <name>Набор миниатюр Warhammer Genestealer Cults: Atalan Jackals</name>
         <model>Genestealer Cults: Atalan Jackals</model>
@@ -55526,7 +55526,7 @@
         <custom_label_0>31621/28671/43318</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="789905" available="true">
         <name>Набор миниатюр Warhammer Solar Auxilia: Rapier Fire Support Battery</name>
         <model>Solar Auxilia: Rapier Fire Support Battery</model>
@@ -56568,7 +56568,7 @@
         <custom_label_0>31621/43218/42954/42599/62718/43070</custom_label_0>
         <custom_label_1>6</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="193421" available="true">
         <name>Настольная игра Пять самоцветов</name>
         <model>Пять самоцветов</model>
@@ -57710,7 +57710,7 @@
         <custom_label_0>31621/43218/62718/43048/42599/42954</custom_label_0>
         <custom_label_1>11</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="187800" available="true">
         <name>Аксессуар Infinity. Akashi Site Scenery Expansion Pack</name>
         <model>Infinity. Akashi Site Scenery Expansion Pack</model>
@@ -58209,7 +58209,7 @@
         <custom_label_0>31621/43304/31087/43323/42382/28677</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="103072" available="true">
         <name>Infinity. Andromeda, Sophistes of the Steel Phalanx (Submachine gun)</name>
         <model>Infinity. Andromeda, Sophistes of the Steel Phalanx (Submachine gun)</model>
@@ -59341,7 +59341,7 @@
         <custom_label_0>31621/28671/28719/29270</custom_label_0>
         <custom_label_1>3</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="99063" available="true">
         <name>Конструктор LEGO City: Геймерский грузовик для турниров 60388</name>
         <model>Конструктор LEGO City: Геймерский грузовик для турниров 60388</model>
@@ -61019,7 +61019,7 @@
         <custom_label_0>31621/28671/29272/29973</custom_label_0>
         <custom_label_1>22</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="179765" available="true">
         <name>Аксессуар Grey Knights Dice Set</name>
         <model>Grey Knights Dice Set</model>
@@ -61429,7 +61429,7 @@
         <custom_label_0>31621/30202/28671/29270</custom_label_0>
         <custom_label_1>22</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="103676" available="true">
         <name>Набор кубиков Japanese Dice Set: Last Words Stone</name>
         <model>Набор кубиков Japanese Dice Set: Last Words Stone</model>
@@ -63348,7 +63348,7 @@
         <custom_label_0>31621/28671/29819/29270</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="198413" available="true">
         <name>Фигурка Funko POP! Star Wars: Grogu 819</name>
         <model>Фигурка Funko POP! Star Wars: Grogu 819</model>
@@ -64290,7 +64290,7 @@
         <custom_label_0>31621/28671/29819/29270</custom_label_0>
         <custom_label_1>22</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="92298" available="true">
         <name>Набор миниатюр Warhammer Sylvaneth: Arch-Revenant (2022)</name>
         <model>Sylvaneth: Arch-Revenant (2022)</model>
@@ -64307,7 +64307,7 @@
         <custom_label_0>31621/28671/28731/29270</custom_label_0>
         <custom_label_1>22</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="92060" available="true">
         <name>Настольная игра Магнитный дартс</name>
         <model>Магнитный дартс</model>
@@ -64514,7 +64514,7 @@
         <custom_label_0>31621/28671/30199/29273/30635</custom_label_0>
         <custom_label_1>23</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="82922" available="true">
         <name>Набор миниатюр Warhammer Stormcast Eternals: Knight-Judicator with Gryph-hounds</name>
         <model>Stormcast Eternals: Knight-Judicator with Gryph-hounds</model>
@@ -65147,7 +65147,7 @@
         <custom_label_0>31621/43218/28575/43370/28671/30126/29273</custom_label_0>
         <custom_label_1>23</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="176006" available="true">
         <name>Аксессуар Gloomspite Gitz Dice Set</name>
         <model>Gloomspite Gitz Dice Set</model>
@@ -65590,7 +65590,7 @@
         <custom_label_0>31621/43218/28575/42892/30385/42890/43370/28671/28719/29270</custom_label_0>
         <custom_label_1>24</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="98686" available="true">
         <name>Фигурка Funko POP! Games. Sonic the Hedgehog: Classic Sonic 632</name>
         <model>Фигурка Funko POP! Games. Sonic the Hedgehog: Classic Sonic 632</model>
@@ -67284,7 +67284,7 @@
         <custom_label_0>31621/28671/30346/29270</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="192220" available="true">
         <name>Набор миниатюр Infinity. PanOceania: Dragões, Acontecimento Dragoons</name>
         <model>Infinity. PanOceania: Dragões, Acontecimento Dragoons</model>
@@ -69451,7 +69451,7 @@
         <custom_label_0>31621/28671/28729/29270</custom_label_0>
         <custom_label_1>21</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="83278" available="true">
         <name>Фигурка Funko POP! Television. Friends: Rachel Green 1065</name>
         <model>Фигурка Funko POP! Television. Friends: Rachel Green 1065</model>
@@ -69826,7 +69826,7 @@
         <custom_label_0>31621/42599/43189</custom_label_0>
         <custom_label_1>5</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="190371" available="true">
         <name>Набор миниатюр Warcrow. Yaldabaoth: Intact</name>
         <model>Warcrow. Yaldabaoth: Intact</model>
@@ -69966,7 +69966,7 @@
         <custom_label_0>30385/42890/42954/31621/42599/43403/43218/43404/43047</custom_label_0>
         <custom_label_1>11</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="176668" available="true">
         <name>Сборная модель Танк M4A1 Sherman (1:72)</name>
         <model>Танк M4A1 Sherman (1:72)</model>
@@ -71767,7 +71767,7 @@
         <custom_label_0>31621/28671/29272/29973</custom_label_0>
         <custom_label_1>22</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="113150" available="true">
         <name>Набор миниатюр Warhammer Cities of Sigmar: Freeguild Command Corps</name>
         <model>Cities of Sigmar: Freeguild Command Corps</model>
@@ -72113,7 +72113,7 @@
         <custom_label_0>31621/28671/30199/29273/28732</custom_label_0>
         <custom_label_1>23</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="84294" available="true">
         <name>Набор миниатюр Warhammer Blood Bowl: Elven Union Team</name>
         <model>Blood Bowl: Elven Union Team</model>
@@ -73629,7 +73629,7 @@
         <custom_label_0>30385/43066/31621/43218/28575/43371/28671/30277/28674/30270/30346/29270</custom_label_0>
         <custom_label_1>17</custom_label_1>
         <custom_label_2>Аксессуары</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="77254" available="true">
         <name>Аксессуар Blood Bowl: Snotling Team Card Pack</name>
         <model>Blood Bowl: Snotling Team Card Pack</model>
@@ -74710,7 +74710,7 @@
         <custom_label_0>28751/42466/29907</custom_label_0>
         <custom_label_1>12</custom_label_1>
         <custom_label_2>Мерч</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="95685" available="true">
         <name>Набор миниатюр Warhammer Warcry: Rotmire Creed</name>
         <model>Warcry: Rotmire Creed</model>
@@ -78127,7 +78127,7 @@
         <custom_label_0>31621/28671/28729/29270</custom_label_0>
         <custom_label_1>21</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="82481" available="true">
         <name>Аксессуар Стакан для кубиков The Witcher Dice Cup. Yennefer A Shard of Ice, кожаный</name>
         <model>Стакан для кубиков The Witcher Dice Cup. Yennefer A Shard of Ice, кожаный</model>
@@ -78503,7 +78503,7 @@
         <custom_label_0>31621/28671/29272/29973</custom_label_0>
         <custom_label_1>23</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="183780" available="true">
         <name>Набор миниатюр Warhammer Legions Imperialis: Typhon Heavy Siege Tank Squadron</name>
         <model>Legions Imperialis: Typhon Heavy Siege Tank Squadron</model>
@@ -79743,7 +79743,7 @@
         <custom_label_0>31621/28671/29273/28732/30199</custom_label_0>
         <custom_label_1>23</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="85686" available="true">
         <name>Лоток для кубиков MTGTRADE: шестиугольный малый, черный</name>
         <model>Лоток для кубиков MTGTRADE: шестиугольный малый, черный</model>
@@ -80496,7 +80496,7 @@
         <custom_label_0>30385/42890/42954/31621/42599/43218/43403/43404/43048</custom_label_0>
         <custom_label_1>11</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="154952" available="true">
         <name>Сборная модель Советский 120-мм миномёт с расчётом (1:72)</name>
         <model>Советский 120-мм миномёт с расчётом (1:72)</model>
@@ -82029,7 +82029,7 @@
         <custom_label_0>31621/43218/28575/42892/30385/42890/43370/28671/29865/29272</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="179451" available="true">
         <name>Дополнение Through the Breach: Under Quarantine</name>
         <model>Through the Breach: Under Quarantine</model>
@@ -82132,7 +82132,7 @@
         <custom_label_0>28574/28617/43092/31075/29907</custom_label_0>
         <custom_label_1>11</custom_label_1>
         <custom_label_2>Книги и журналы</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Kraski Zvezda</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="176462" available="true">
         <name>Altered TCG. Bravos Starter Deck</name>
         <model>Altered TCG. Bravos Starter Deck</model>
@@ -82586,7 +82586,7 @@
         <custom_label_0>28574/28617/28753/30206/29907/28912</custom_label_0>
         <custom_label_1>17</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Kraski Vallejo</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Kraski Vallejo</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="144649" available="true">
         <name>Миниатюра "Кошколюд-маг"</name>
         <model>Миниатюра "Кошколюд-маг"</model>
@@ -83035,7 +83035,7 @@
         <custom_label_0>31621/28671/29853/29271</custom_label_0>
         <custom_label_1>5</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="96380" available="true">
         <name>Комикс "Частный детектив"</name>
         <model>Комикс "Частный детектив"</model>
@@ -83087,7 +83087,7 @@
         <custom_label_0>31621/28671/28731/29270</custom_label_0>
         <custom_label_1>22</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="92411" available="true">
         <name>Набор миниатюр Warhammer Zone Mortalis: Underhive Market (2022)</name>
         <model>Zone Mortalis: Underhive Market (2022)</model>
@@ -83259,7 +83259,7 @@
         <custom_label_0>31621/43218/28575/42892/30385/42890/43370/28671/28729/29270</custom_label_0>
         <custom_label_1>21</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="81163" available="true">
         <name>Металлическая головоломка Huzzle Cast Coaster</name>
         <model>Металлическая головоломка Huzzle Cast Coaster</model>
@@ -83480,7 +83480,7 @@
         <custom_label_0>31621/43285/42435</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="789785" available="true">
         <name>Книга Armageddon. The Return of Yarrick: War Without End</name>
         <model>Armageddon. The Return of Yarrick: War Without End</model>
@@ -84006,7 +84006,7 @@
         <custom_label_0>31621/43282/42435/28677</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="147110" available="true">
         <name>Значок металлический "Берсерк. Топор"</name>
         <model>Значок металлический "Берсерк. Топор"</model>
@@ -85441,7 +85441,7 @@
         <custom_label_0>31621/28671/29837/29270</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="187875" available="true">
         <name>Фигурка Funko POP! Games. World of Warcraft: The War Within: Anduin 1099</name>
         <model>Фигурка Funko POP! Games. World of Warcraft: The War Within: Anduin 1099</model>
@@ -86638,7 +86638,7 @@
         <custom_label_0>31621/28671/30199/29273</custom_label_0>
         <custom_label_1>23</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="102465" available="true">
         <name>Манга "Научное доказательство любви". Том 12</name>
         <model>Манга "Научное доказательство любви". Том 12</model>
@@ -87414,7 +87414,7 @@
         <custom_label_0>28588/28577/62736/30272</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="198742" available="true">
         <name>Набор миниатюр Warhammer Regiment of Renown: Sylvaneth. The Twisted Branch</name>
         <model>Regiment of Renown: Sylvaneth. The Twisted Branch</model>
@@ -91681,7 +91681,7 @@
         <custom_label_0>31621/43218/28575/43371/28670/30111</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="75899" available="true">
         <name>Стакан для кубиков "Зов Ктулху", чёрный, кожаный</name>
         <model>Стакан для кубиков "Зов Ктулху", чёрный, кожаный</model>
@@ -95445,7 +95445,7 @@
         <custom_label_0>28574/28617/28753/30206/29907/28912</custom_label_0>
         <custom_label_1>18</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Kraski Vallejo</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Kraski Vallejo</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="145112" available="true">
         <name>Malifaux 3E: Limited Edition - Rotten Harvest La Noche De Duelo</name>
         <model>Malifaux 3E: Limited Edition - Rotten Harvest La Noche De Duelo</model>
@@ -97070,7 +97070,7 @@
         <custom_label_0>28574/28617/28753/43433/31123</custom_label_0>
         <custom_label_1>19</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="190712" available="true">
         <name>Краска AK Interactive Quick Gen: Desert Yellow AK17063 (18 мл)</name>
         <model>Краска AK Interactive Quick Gen: Desert Yellow AK17063 (18 мл)</model>
@@ -97768,7 +97768,7 @@
         <custom_label_0>28574/42960</custom_label_0>
         <custom_label_1>13</custom_label_1>
         <custom_label_2>Аксессуары</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="154511" available="true">
         <name>Infinity. JSA N5: JSA Support Pack</name>
         <model>Infinity. JSA N5: JSA Support Pack</model>
@@ -98211,7 +98211,7 @@
         <custom_label_0>28574/28617/28753/29907/28912</custom_label_0>
         <custom_label_1>18</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Kraski Vallejo</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Kraski Vallejo</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="145154" available="true">
         <name>Фигурка-сюрприз Genshin: Paimon Food Theme</name>
         <model>Фигурка-сюрприз Genshin: Paimon Food Theme</model>
@@ -99705,7 +99705,7 @@
         <custom_label_0>28574/28617/30208/29907</custom_label_0>
         <custom_label_1>19</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Kraski Vallejo</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Kraski Vallejo</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="72835" available="true">
         <name>Краска Vallejo Metal Color: Burnt Iron 77.721 (32 мл)</name>
         <model>Краска Vallejo Metal Color: Burnt Iron 77.721 (32 мл)</model>
@@ -101381,7 +101381,7 @@
         <custom_label_0>28574/28617/28753/29907/28912</custom_label_0>
         <custom_label_1>17</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Kraski Vallejo</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Kraski Vallejo</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="145609" available="true">
         <name>Набор красок Vallejo Premium Airbrush: Opaque Basics 62.101</name>
         <model>Набор красок Vallejo Premium Airbrush: Opaque Basics 62.101</model>
@@ -102860,7 +102860,7 @@
         <custom_label_0>28574/28617/30211/29907</custom_label_0>
         <custom_label_1>20</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Kraski Vallejo</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Kraski Vallejo</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="72995" available="true">
         <name>Краска Vallejo Surface Primer: Parched Grass 73.610 (60 мл)</name>
         <model>Краска Vallejo Surface Primer: Parched Grass 73.610 (60 мл)</model>
@@ -106090,7 +106090,7 @@
         <custom_label_0>28574/28617/30211/29907</custom_label_0>
         <custom_label_1>19</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Kraski Vallejo</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Kraski Vallejo</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="73009" available="true">
         <name>Краска Vallejo Surface Primer: UK Bronze Green 74.607 (200 мл)</name>
         <model>Краска Vallejo Surface Primer: UK Bronze Green 74.607 (200 мл)</model>
@@ -108800,7 +108800,7 @@
         <custom_label_0>28574/28617/28753/29907/28912</custom_label_0>
         <custom_label_1>20</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Kraski Vallejo</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Kraski Vallejo</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="129250" available="true">
         <name>Сборная модель Подарочный набор "Пассажирский авиалайнер Боинг 737-800"</name>
         <model>Подарочный набор "Пассажирский авиалайнер Боинг 737-800"</model>
@@ -108850,7 +108850,7 @@
         <custom_label_0>28574/28617/28753/29907/28912</custom_label_0>
         <custom_label_1>18</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Kraski Vallejo</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Kraski Vallejo</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="124429" available="true">
         <name>Краска Vallejo Mecha Color: Phantom Grey 69.040</name>
         <model>Краска Vallejo Mecha Color: Phantom Grey 69.040</model>
@@ -109268,7 +109268,7 @@
         <custom_label_0>31621/43242/30385/42890/43371/43218/43066/28671/29272/30212</custom_label_0>
         <custom_label_1>23</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="98948" available="true">
         <name>Раскраска "Anime-girls в стиле Genshin Impact"</name>
         <model>Раскраска "Anime-girls в стиле Genshin Impact"</model>
@@ -109770,7 +109770,7 @@
         <custom_label_0>31621/43218/28575/42892/30385/42890/43370/28671/30199/29273/30635</custom_label_0>
         <custom_label_1>23</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="81776" available="true">
         <name>Комикс "Территория приключений. Том 2: Убийство в "Рокпортском экспрессе""</name>
         <model>Комикс "Территория приключений. Том 2: Убийство в "Рокпортском экспрессе""</model>
@@ -110842,7 +110842,7 @@
         <custom_label_0>31621/43286/42435/28677</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="154943" available="true">
         <name>Сборная модель Немецкое 20-мм зенитное орудие Flak-38 с расчётом (1:72)</name>
         <model>Немецкое 20-мм зенитное орудие Flak-38 с расчётом (1:72)</model>
@@ -111133,7 +111133,7 @@
         <custom_label_0>28574/28617/28753/29907/28912</custom_label_0>
         <custom_label_1>14</custom_label_1>
         <custom_label_2>Мерч</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Kraski Vallejo</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Kraski Vallejo</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="148346" available="true">
         <name>Набор кубиков "Тайник лепрекона", 7 шт.</name>
         <model>Набор кубиков "Тайник лепрекона", 7 шт.</model>
@@ -118597,7 +118597,7 @@
         <custom_label_0>30385/42890/42954/31621/42599/43403/43218/43404/43047</custom_label_0>
         <custom_label_1>11</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="147794" available="true">
         <name>Миниатюра "Человек-варвар (охотник на медведей)"</name>
         <model>Миниатюра "Человек-варвар (охотник на медведей)"</model>
@@ -123477,7 +123477,7 @@
         <custom_label_0>28574/28617/28753/29907</custom_label_0>
         <custom_label_1>12</custom_label_1>
         <custom_label_2>Мерч</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Kraski Vallejo</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Kraski Vallejo</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="138206" available="true">
         <name>Краска Hobby Paint Spray: Scarlet Red 28.016</name>
         <model>Краска Hobby Paint Spray: Scarlet Red 28.016</model>
@@ -124571,7 +124571,7 @@
         <custom_label_0>31621/43218/28575/42892/30385/42890/43370/28671/30199/29273/30635</custom_label_0>
         <custom_label_1>23</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="79531" available="true">
         <name>Набор миниатюр Warhammer Hedonites of Slaanesh: Myrmidesh Painbringers (2021)</name>
         <model>Hedonites of Slaanesh: Myrmidesh Painbringers (2021)</model>
@@ -124588,7 +124588,7 @@
         <custom_label_0>31621/28671/30150/29271</custom_label_0>
         <custom_label_1>23</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="78522" available="true">
         <name>Мини-головоломка Racing Wire Puzzles 23</name>
         <model>Мини-головоломка Racing Wire Puzzles 23</model>
@@ -130094,7 +130094,7 @@
         <custom_label_0>31621/43218/28575/42892/30385/42890/43370/28671/30126/29273</custom_label_0>
         <custom_label_1>23</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="154758" available="true">
         <name>Набор красок Scale75: Instant Colors Healing Potions</name>
         <model>Набор красок Scale75: Instant Colors Healing Potions</model>
@@ -132933,7 +132933,7 @@
         <custom_label_0>28574/28617/28753/43433/31123</custom_label_0>
         <custom_label_1>11</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="190724" available="true">
         <name>Краска AK Interactive Quick Gen: Ochre Green AK17075 (18 мл)</name>
         <model>Краска AK Interactive Quick Gen: Ochre Green AK17075 (18 мл)</model>
@@ -135756,7 +135756,7 @@
         <custom_label_0>28574/28617/28753/29907</custom_label_0>
         <custom_label_1>16</custom_label_1>
         <custom_label_2>Мерч</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Kraski Vallejo</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Kraski Vallejo</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="95949" available="true">
         <name>Настольная игра Звериный поединок</name>
         <model>Звериный поединок</model>
@@ -139908,7 +139908,7 @@
         <custom_label_0>31621/43218/28575/42892/30385/42890/43370/28671/29837/29270</custom_label_0>
         <custom_label_1>23</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="96496" available="true">
         <name>Аксессуар Набор подставок для миниатюр "Древний паркет" (25 мм) (6 шт.)</name>
         <model>Набор подставок для миниатюр "Древний паркет" (25 мм) (6 шт.)</model>
@@ -142347,7 +142347,7 @@
         <custom_label_0>28574/28617/28753/29907</custom_label_0>
         <custom_label_1>13</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Kraski Vallejo</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Kraski Vallejo</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="146861" available="true">
         <name>Краска Vallejo Model Color: Infantry Blue 70.752</name>
         <model>Краска Vallejo Model Color: Infantry Blue 70.752</model>
@@ -145248,7 +145248,7 @@
         <custom_label_0>28574/28617/43092/31075/29907</custom_label_0>
         <custom_label_1>16</custom_label_1>
         <custom_label_2>Кисти и краски</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Kraski Zvezda</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="177015" available="true">
         <name>Фигурка-сюрприз Modern Ancients ArtBonsai</name>
         <model>Фигурка-сюрприз Modern Ancients ArtBonsai</model>
@@ -145404,7 +145404,7 @@
         <custom_label_0>31621/43218/28575/43242/30385/42890/43370/43371/28671/30126/29273</custom_label_0>
         <custom_label_1>23</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Age of Sigmar</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="154744" available="true">
         <name>Набор красок Scale75: Blood and Fire Red Paint Set</name>
         <model>Набор красок Scale75: Blood and Fire Red Paint Set</model>
@@ -147184,7 +147184,7 @@
         <custom_label_0>31621/42599/62836/42547</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="806622" available="true">
         <name>Iris and the Giant: Card Deck Roguelike</name>
         <model>Iris and the Giant: Card Deck Roguelike</model>
@@ -150767,7 +150767,7 @@
         <custom_label_0>31621/28671/29397/29272/30548</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="55658" available="true">
         <name>Аксессуар Psychic Powers: Adeptus Astartes</name>
         <model>Psychic Powers: Adeptus Astartes</model>
@@ -152825,7 +152825,7 @@
         <custom_label_0>30385/42890/42954/31621/42599/43403/43218/43404/43048</custom_label_0>
         <custom_label_1>4</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="151287" available="true">
         <name>Сборная модель Советская самоходная артиллерийская установка Су-122</name>
         <model>Советская самоходная артиллерийская установка Су-122</model>
@@ -153739,7 +153739,7 @@
         <custom_label_0>31621/42599/62836/42547</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="806901" available="true">
         <name>ELEX</name>
         <model>ELEX</model>
@@ -156799,7 +156799,7 @@
         <custom_label_0>31621/42599/43593/42547</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="807051" available="true">
         <name>Edge of Memories</name>
         <model>Edge of Memories</model>
@@ -174601,7 +174601,7 @@
         <custom_label_0>31621/42599/43050/42547</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="806897" available="true">
         <name>BAJA: Edge of Control HD</name>
         <model>BAJA: Edge of Control HD</model>
@@ -182424,7 +182424,7 @@
         <custom_label_0>30385/42890/42954/31621/42599/43403/43218/43404/43051/43070/43050</custom_label_0>
         <custom_label_1>12</custom_label_1>
         <custom_label_2>Миниатюры</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="176771" available="true">
         <name>Набор миниатюр Warhammer Legions Imperialis: Mechanicum Krios Squadron</name>
         <model>Legions Imperialis: Mechanicum Krios Squadron</model>
@@ -193026,7 +193026,7 @@
         <custom_label_0>28588/30272/42804/28577/28782/42885/42791/30385/28775/28772/28760</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="794999" available="true">
         <name>Стикерпак Utopia Show</name>
         <model>Стикерпак Utopia Show</model>
@@ -206687,7 +206687,7 @@
         <custom_label_0>28588/28577/27906/28782/42791/30385/30272/30812/28772/28765</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="795727" available="true">
         <name>Набор миниатюр Warcrow. Northern Tribes: Hersir &amp; Tattooist</name>
         <model>Warcrow. Northern Tribes: Hersir &amp; Tattooist</model>
@@ -217832,7 +217832,7 @@
         <custom_label_0>28764/30385/28775/28763</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="793147" available="true">
         <name>Аксессуар Набор степеров для подставок 40 мм (оранжевый)</name>
         <model>Набор степеров для подставок 40 мм (оранжевый)</model>
@@ -230854,7 +230854,7 @@
         <custom_label_0>31621/42599/43047/42547</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>base</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>base</custom_label_3><custom_label_4>exclude</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="795723" available="true">
         <name>Набор миниатюр Infinity. Aleph: Essentials Marut TAG Pack</name>
         <model>Infinity. Aleph: Essentials Marut TAG Pack</model>
@@ -241549,7 +241549,7 @@
         <custom_label_0>28588/28577/62788/30272/42547</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Heroes of Might and Magic III The Board Game</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Heroes of Might and Magic III The Board Game</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="791170" available="true">
         <name>Дополнение Heroes of Might and Magic III: The Board Game. Fortress Expansion</name>
         <model>Heroes of Might and Magic III: The Board Game. Fortress Expansion</model>
@@ -241566,7 +241566,7 @@
         <custom_label_0>28588/28577/62788/30272/42547</custom_label_0>
         <custom_label_1>unknown</custom_label_1>
         <custom_label_2>unknown</custom_label_2>
-      <custom_label_3>base</custom_label_3><custom_label_4>Heroes of Might and Magic III The Board Game</custom_label_4><custom_score>0</custom_score></offer>
+      <custom_label_3>exclude</custom_label_3><custom_label_4>Heroes of Might and Magic III The Board Game</custom_label_4><custom_score>0</custom_score></offer>
       <offer id="791168" available="true">
         <name>Дополнение Heroes of Might and Magic III: The Board Game. Stretch Goals: Faction Units</name>
         <model>Heroes of Might and Magic III: The Board Game. Stretch Goals: Faction Units</model>
