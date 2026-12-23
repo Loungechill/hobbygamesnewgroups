@@ -4139,31 +4139,31 @@ offer_id,custom_label_3,custom_label_4
 143942,base,base
 143944,base,base
 143951,base,base
-143957,base,base
+143957,base,BattleTech
 143958,base,base
-143962,base,base
-143963,base,base
-143965,base,base
+143962,base,BattleTech
+143963,base,BattleTech
+143965,base,BattleTech
 143966,base,base
 143968,base,base
 143969,base,base
 143970,base,base
-143972,base,base
+143972,base,BattleTech
 143973,base,base
-143974,base,base
+143974,base,BattleTech
 143976,base,base
-143977,base,base
+143977,base,BattleTech
 143978,base,base
 143980,base,base
 143981,base,base
-143982,base,base
+143982,base,BattleTech
 143983,base,base
-143984,base,base
+143984,base,BattleTech
 143985,base,base
-143986,base,base
+143986,base,BattleTech
 143987,base,base
-143988,base,base
-143990,base,base
+143988,base,BattleTech
+143990,base,BattleTech
 143991,base,base
 143994,base,base
 143998,base,base
@@ -5972,11 +5972,11 @@ offer_id,custom_label_3,custom_label_4
 152400,base,Zov Ktulkhu
 152405,base,base
 152410,base,base
-152413,base,base
+152413,base,BattleTech
 152414,base,base
-152415,base,base
-152416,base,base
-152425,base,base
+152415,base,BattleTech
+152416,base,BattleTech
+152425,base,BattleTech
 152427,base,base
 152428,base,base
 152431,base,base
@@ -5984,12 +5984,12 @@ offer_id,custom_label_3,custom_label_4
 152455,base,base
 152456,base,base
 152458,base,base
-152462,base,base
+152462,base,BattleTech
 152463,base,base
 152465,base,base
-152466,base,base
-152468,base,base
-152470,base,base
+152466,base,BattleTech
+152468,base,BattleTech
+152470,base,BattleTech
 152471,base,base
 152472,base,base
 152473,base,base
@@ -6572,28 +6572,28 @@ offer_id,custom_label_3,custom_label_4
 154805,base,base
 154808,base,Modeli Bronetekhnika i avtotransport
 154809,base,base
-154817,base,base
+154817,base,BattleTech
 154818,base,base
 154821,base,base
-154822,base,base
-154823,base,base
-154824,base,base
+154822,base,BattleTech
+154823,base,BattleTech
+154824,base,BattleTech
 154825,base,base
-154827,base,base
-154829,base,base
+154827,base,BattleTech
+154829,base,BattleTech
 154830,base,base
-154831,base,base
+154831,base,BattleTech
 154832,base,base
 154833,base,base
-154835,base,base
-154838,base,base
-154839,base,base
-154840,base,base
+154835,base,BattleTech
+154838,base,BattleTech
+154839,base,BattleTech
+154840,base,BattleTech
 154841,base,base
-154842,base,base
+154842,base,BattleTech
 154847,base,base
-154849,base,base
-154853,base,base
+154849,base,BattleTech
+154853,base,BattleTech
 154855,base,base
 154858,base,base
 154877,base,base
@@ -6824,7 +6824,7 @@ offer_id,custom_label_3,custom_label_4
 176201,base,Infinity CB
 176209,Funko POP,Funko POP
 176211,Funko POP,Funko POP
-176214,base,base
+176214,base,BattleTech
 176229,base,Infinity CB
 176230,base,Infinity CB
 176231,base,Infinity CB
@@ -7176,11 +7176,11 @@ offer_id,custom_label_3,custom_label_4
 177462,base,Infinity CB
 177463,base,Infinity CB
 177464,base,Infinity CB
-177467,base,base
+177467,base,BattleTech
 177469,base,base
 177471,base,base
-177472,base,base
-177474,base,base
+177472,base,BattleTech
+177474,base,BattleTech
 177476,base,base
 177477,base,base
 177478,base,base
@@ -7458,9 +7458,9 @@ offer_id,custom_label_3,custom_label_4
 178047,Zombitsid,Zombitsid
 178048,Zombitsid,Zombitsid
 178052,base,base
-178060,base,base
-178061,base,base
-178063,base,base
+178060,base,BattleTech
+178061,base,BattleTech
+178063,base,BattleTech
 178081,base,base
 178082,Funko POP,Funko POP
 178083,Funko POP,Funko POP
@@ -7940,8 +7940,8 @@ offer_id,custom_label_3,custom_label_4
 179030,base,base
 179031,base,base
 179036,base,base
-179037,base,base
-179038,base,base
+179037,base,BattleTech
+179038,base,BattleTech
 179039,base,base
 179045,base,base
 179046,base,base
@@ -9275,7 +9275,7 @@ offer_id,custom_label_3,custom_label_4
 189212,base,base
 189233,base,base
 189251,Drevniy uzhas,Drevniy uzhas
-189272,base,base
+189272,base,BattleTech
 189276,base,base
 189277,base,base
 189305,base,base
@@ -9466,15 +9466,15 @@ offer_id,custom_label_3,custom_label_4
 190101,base,base
 190109,base,base
 190111,base,base
-190118,base,base
+190118,base,BattleTech
 190119,base,base
 190120,base,base
-190121,base,base
-190122,base,base
-190123,base,base
-190124,base,base
+190121,base,BattleTech
+190122,base,BattleTech
+190123,base,BattleTech
+190124,base,BattleTech
 190125,base,base
-190126,base,base
+190126,base,BattleTech
 190130,base,base
 190139,base,base
 190140,base,base
@@ -10145,7 +10145,7 @@ offer_id,custom_label_3,custom_label_4
 195910,base,base
 196356,base,base
 196358,base,base
-196359,base,base
+196359,base,BattleTech
 196360,base,base
 196369,base,exclude
 196399,base,base
@@ -10353,9 +10353,9 @@ offer_id,custom_label_3,custom_label_4
 198700,base,base
 198701,base,base
 198712,base,base
-198713,base,base
+198713,base,BattleTech
 198714,base,base
-198715,base,base
+198715,base,BattleTech
 198728,base,base
 198729,base,base
 198733,base,Blood Bowl
@@ -12788,7 +12788,7 @@ offer_id,custom_label_3,custom_label_4
 792193,base,exclude
 792195,base,base
 792196,base,base
-792197,base,base
+792197,base,BattleTech
 792198,base,base
 792199,base,base
 792201,base,exclude
@@ -15658,3 +15658,4 @@ offer_id,custom_label_3,custom_label_4
 807421,base,The Old World
 153180,base,The Old World
 69028,base,Strashnye skazki
+178059,base,BattleTech
