@@ -249,7 +249,7 @@ offer_id,custom_label_3,custom_label_4
 101799,base,base
 101811,base,base
 101814,base,base
-101817,base,Pathfinder
+101817,Pathfinder,Pathfinder
 101818,base,Pathfinder
 101819,base,Pathfinder
 101824,Funko POP,Funko POP
@@ -2583,7 +2583,7 @@ offer_id,custom_label_3,custom_label_4
 125916,base,Pathfinder
 125921,base,base
 125922,base,Pathfinder
-125923,base,Pathfinder
+125923,Pathfinder,Pathfinder
 125926,base,base
 125927,base,base
 125935,Uzhas Arkhema,Uzhas Arkhema
@@ -3093,7 +3093,7 @@ offer_id,custom_label_3,custom_label_4
 137119,base,base
 137129,Funko POP,Funko POP
 137140,base,base
-137141,base,Pathfinder
+137141,Pathfinder,Pathfinder
 137142,base,base
 137143,base,base
 137146,base,base
@@ -3300,13 +3300,13 @@ offer_id,custom_label_3,custom_label_4
 138516,base,base
 138528,Uzhas Arkhema,Uzhas Arkhema
 138530,base,Kraski Vallejo
-138534,base,Pathfinder
+138534,Pathfinder,Pathfinder
 138535,base,Pathfinder
 138536,base,base
-138537,base,Pathfinder
-138538,base,base
+138537,Pathfinder,Pathfinder
+138538,Pathfinder,base
 138540,base,Pathfinder
-138541,base,Pathfinder
+138541,Pathfinder,Pathfinder
 138542,base,Pathfinder
 138569,base,base
 138570,base,base
@@ -4172,7 +4172,7 @@ offer_id,custom_label_3,custom_label_4
 144032,Funko POP,Funko POP
 144033,Funko POP,Funko POP
 144034,Funko POP,Funko POP
-144037,base,Pathfinder
+144037,Pathfinder,Pathfinder
 144038,base,base
 144039,base,base
 144042,base,base
@@ -5145,7 +5145,7 @@ offer_id,custom_label_3,custom_label_4
 148670,base,Zhurnal Mir fantastiki
 148687,base,base
 148704,base,base
-148719,base,Pathfinder
+148719,Pathfinder,Pathfinder
 148728,base,base
 148730,base,base
 148732,base,base
@@ -5736,7 +5736,7 @@ offer_id,custom_label_3,custom_label_4
 151517,base,base
 151519,base,base
 151520,base,base
-151538,base,Pathfinder
+151538,Pathfinder,Pathfinder
 151542,base,base
 151546,base,base
 151547,base,base
@@ -7061,7 +7061,7 @@ offer_id,custom_label_3,custom_label_4
 177020,base,base
 177033,base,base
 177039,base,base
-177040,base,Pathfinder
+177040,Pathfinder,Pathfinder
 177041,base,Pathfinder
 177042,base,base
 177070,base,base
@@ -10331,7 +10331,7 @@ offer_id,custom_label_3,custom_label_4
 198615,base,Bushido
 198632,base,base
 198634,base,base
-198637,base,Pathfinder
+198637,Pathfinder,Pathfinder
 198638,base,base
 198658,base,base
 198677,base,base
@@ -10874,7 +10874,7 @@ offer_id,custom_label_3,custom_label_4
 59075,base,exclude
 59076,base,base
 59111,base,Pathfinder
-59112,base,Pathfinder
+59112,Pathfinder,Pathfinder
 59161,base,base
 59288,base,base
 59410,base,base
@@ -11445,7 +11445,7 @@ offer_id,custom_label_3,custom_label_4
 756642,base,base
 756646,base,base
 756647,base,base
-756648,base,exclude
+756648,Pathfinder,exclude
 756654,base,base
 756655,base,base
 756656,base,exclude
@@ -11682,7 +11682,7 @@ offer_id,custom_label_3,custom_label_4
 788427,Manchkin,exclude
 788433,Uzhas Arkhema,Uzhas Arkhema
 788434,Uzhas Arkhema,Uzhas Arkhema
-788437,base,Pathfinder
+788437,Pathfinder,Pathfinder
 788438,base,Pathfinder
 788440,base,base
 788442,base,exclude
@@ -13801,7 +13801,7 @@ offer_id,custom_label_3,custom_label_4
 82478,base,base
 82480,base,base
 82495,base,base
-82512,base,Pathfinder
+82512,Pathfinder,Pathfinder
 82518,base,base
 82522,base,base
 82612,base,base
@@ -14379,7 +14379,7 @@ offer_id,custom_label_3,custom_label_4
 89299,base,base
 89300,base,base
 89324,base,base
-89423,base,base
+89423,Pathfinder,base
 89424,base,base
 89427,base,base
 89429,exclude,base
